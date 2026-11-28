@@ -357,6 +357,97 @@ Bold marks the preferred value of each pair; ties aren't bold. Stray `web_search
 - **Stray `web_search` in tool rounds is rare in both arms.** The intent check never routed `web_search` to a line that doesn't need it. With narrowing, a tool round called it on 3 of 288 such turns, all Japanese reminder lines (`still-ja`, `cancel-ja`, `forget-ja`), beside the schedule tools. With every tool sent it was 3 of 288 (`ramen-ja` twice, `forget-ja`). Before web core these counts were 1 and 1.
 - **Narrowing still halves the prompt at 36 tools** (4,317 against 8,080 tokens per turn), and medians stay within 130 ms of each other.
 
+### Embedding top-k next to keywords (2026-11-28)
+
+Keywords miss paraphrases such as `f1-ja`, and they can't reach a module tool when the line avoids its words. This run ([MiraCeti-Benchmarks#13](https://github.com/miramocha/MiraCeti-Benchmarks/issues/13)) tests a meaning-based ranker beside the keyword matcher. Each tool's text is embedded once, each line is embedded once per check, and the non-core tools are ranked by cosine similarity. The run had two phases: tool retrieval with no chat model, then the live intent check. The files are in [`harness-embed/`](harness-embed/).
+
+**Lines.** 156 lines in all, split into a dev set used to choose configs and a test set never used to choose anything ([`harness-embed/embed_lines.py`](harness-embed/embed_lines.py)):
+
+- **Dev:** the 78 bench lines and the 20 held-out lines from the web-core run.
+- **Test:** the 40 fresh held-out lines and 18 new module-need lines ([`harness-embed/module_lines.py`](harness-embed/module_lines.py)), written before any embedding run. Each module line needs one of the first 9 fake tools that `fake_tools()` returns, so its tool is offered at 16, 36 and 66 tools, and each line avoids that tool's own keywords. No earlier line needed a fake tool, so this is the first test of recall for module tools. `joke_tell` was left out, because "make me laugh" is a fair line for the companion to answer itself.
+
+**Embedders.** Both are loaded in LM Studio beside `qwen3.5-4b`:
+
+- `text-embedding-nomic-embed-text-v1.5`, with and without its `search_query: ` and `search_document: ` prefixes.
+- `text-embedding-multilingual-e5-large-instruct` (GGUF Q8_0). Queries get `Instruct: Given a user request, retrieve the tool that handles it` plus `Query: <line>`, and tool text gets no prefix.
+
+**Doc text.** Two kinds were tested:
+
+- **Name + description:** `name: description`.
+- **With examples:** that, plus 3 English and 3 Japanese example requests per tool. `qwen3.5-4b` wrote them from the name and description alone, at temperature 0, and they were frozen before any run ([`harness-embed/tool_queries.py`](harness-embed/tool_queries.py)). A tool scores its best cosine over its vectors. The core tools' examples are never embedded, because core tools are never ranked: `current_time`'s "What time is it right now?" is a bench line.
+
+#### Retrieval, no model (Phase A)
+
+A line counts as complete when every non-core tool it needs is in the keyword matches plus the top k. The core set is the four Timer tools, so `web_search` and `http_get` are ranked too. Dev has 14 such lines per language and test has 21 (12 web and 9 module).
+
+| 66 tools, k = 5 | Dev EN | Dev JA | Test EN | Test JA |
+| --- | --- | --- | --- | --- |
+| Keywords only | 8/14 | 7/14 | 0/21 | 0/21 |
+| e5, name + description | **14/14** | **10/14** | **20/21** | **14/21** |
+| e5, with examples | 13/14 | **10/14** | **20/21** | 12/21 |
+| nomic + prefixes, name + description | **14/14** | 9/14 | 19/21 | 9/21 |
+| nomic + prefixes, with examples | 11/14 | 9/14 | 15/21 | 8/21 |
+| nomic, no prefixes, name + description | 9/14 | 9/14 | 11/21 | 3/21 |
+
+At 66 tools on the test lines, e5 reaches 13, 19, 20 and 21 of 21 English lines at k = 1, 3, 5 and 8, and 7, 12, 14 and 17 of 21 Japanese lines. nomic with prefixes reaches 12, 18, 19 and 20 English and 2, 5, 9 and 11 Japanese. Full tables for 6, 16, 36 and 66 tools are in [`run-embed-offline/summary.json`](run-embed-offline/summary.json).
+
+- **e5 is the better embedder, mostly on Japanese** (14 against 9 of 21 at k = 5).
+- **nomic needs its prefixes, and LM Studio doesn't add them.** The cosine between a text with and without `search_query: ` is 0.93 to 0.94. Without the prefixes, Japanese drops to 3 of 21.
+- **The example requests made both prefixed embedders worse.** The generated examples are loose: `http_get` got news and weather requests, and `todo_list` got add and remove requests.
+- **The top cosine can't separate requests from small talk.** Lines that need no tool score higher than lines that need one: e5's median top cosine is 0.82 on lines with no tool, against 0.81 on lines that need one, and nomic's is 0.56 against 0.52 (dev, 66 tools). So the app-visible fallback the issue's comment proposed (widen the list when the top cosine is low) can't work as specified.
+- **The union adds about k − 0.2 unneeded tools per line**, 4.8 at k = 5.
+- **The embedding call takes a median of 14 ms for nomic (p90 18 ms) and 22 ms for e5 (p90 27 ms)**, one call per line, on the same LM Studio server.
+
+#### Live intent check, 66 tools (Phase B)
+
+Phase B uses the same call as the runs above: `IntentRouter`, `qwen3.5-4b`, thinking off, temperature 0, the live intent examples, and the second fake set. All 156 lines were run, with 10 arms interleaved per line. Doc text is name + description, the Phase A pick. The arms ([`harness-embed/embed_bench.py`](harness-embed/embed_bench.py)):
+
+| Arm | First list |
+| --- | --- |
+| `full` | Every tool |
+| `strict` | The four Timer tools plus keyword matches |
+| `expand` | Strict plus `more_tools` |
+| `webexp` | Timer tools and `web_search` as core, plus keyword matches and `more_tools`, as CetiMind ships it (#159) |
+| `union_e5_k3`, `_k5`, `_k8` | Strict plus e5's top k |
+| `union_nomic_k5` | Strict plus nomic's top 5 |
+| `embed_e5_k5` | Timer tools plus e5's top 5, no keywords |
+| `webexp_union_e5_k5` | `webexp` plus e5's top 5 outside the web core |
+
+This is one repeat. A 5-repeat run was stopped at 2,313 of 7,800 checks, after the result was clear. Its repeat 1 so far (753 checks) matches its repeat 0 on every check, and its repeat 0 differs from the run below on 9 of 1,560 checks, with the same lists offered (`run-embed/tools-66/`). The 36-, 16- and 6-tool sizes weren't run.
+
+| Arm | Right of 156 | Bench /78 | Holdout 1 /20 | Fresh /40 | Module /18 | EN /78 | JA /78 | Small talk that picked a tool | Intent prompt tokens | Median ms |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Full | 133 | 72 | 14 | 32 | 15 | 69 | 64 | 18 | 1,061 | 442 |
+| Strict | 94 | 74 | 4 | 16 | 0 | 47 | 47 | 6 | **213** | **306** |
+| Expand | 107 | **76** | 8 | 19 | 4 | 56 | 51 | **4** | 241 | 325 |
+| Web core + expand | 132 | **76** | **17** | **38** | 1 | 65 | **67** | 6 | 276 | 337 |
+| Union e5, k 3 | 123 | 69 | 10 | 29 | 15 | 66 | 57 | 13 | 253 | 310 |
+| Union e5, k 5 | 124 | 71 | 11 | 28 | 14 | 67 | 57 | 15 | 281 | 309 |
+| Union e5, k 8 | 131 | 71 | 13 | 33 | 14 | **68** | 63 | 14 | 322 | 313 |
+| Union nomic, k 5 | 123 | 73 | 11 | 33 | 6 | **68** | 55 | 10 | 297 | 316 |
+| e5 top 5 alone | 126 | 71 | 11 | 28 | **16** | **68** | 58 | 15 | 281 | 307 |
+| Web core + expand + e5 top 5 | **134** | 70 | 14 | 35 | 15 | 67 | **67** | 18 | 340 | 337 |
+
+One check per line. Small talk counts the 46 lines that need no tool. Intent prompt tokens are server counts per first list, averaged over the lines. Median ms is the intent check alone. The embedding call added a median of 13 to 15 ms per check on top of it. Bold marks the best value in a column; ties are bold too.
+
+Paired by line (only this arm right / only the other right, exact McNemar):
+
+| Arm | Against web core + expand | Against strict | Against full |
+| --- | --- | --- | --- |
+| Union e5, k 5 | 14 / 22, p 0.24 | 40 / 10, p < 0.001 | 6 / 15, p 0.08 |
+| Union e5, k 8 | 14 / 15, p 1.0 | 46 / 9, p < 0.001 | 6 / 8, p 0.79 |
+| Union nomic, k 5 | 9 / 18, p 0.12 | 35 / 6, p < 0.001 | 11 / 21, p 0.11 |
+| Web core + expand + e5 top 5 | 15 / 13, p 0.85 | 53 / 13, p < 0.001 | 7 / 6, p 1.0 |
+| Web core + expand | — | 40 / 2, p < 0.001 | 14 / 15, p 1.0 |
+
+- **The ranker reaches module tools that keywords can't.** e5 arms got 14 to 16 of 18 module lines, against 0 for strict and 1 for web core + expand. nomic got 6. On `f1-ja`, e5 at k = 5 and 8 offered `web_search`, and the check picked it.
+- **It also pulls in the near-topic module tool.** Against strict, union e5 at k 5 lost `blue-ja` (picked `lights_color`), `drink-en` and `near3-en` (`plant_water_log`), `near0-ja` (`habit_log`) and `ramen-en` (`recipe_find`). That is the full list's failure mode coming back through the ranker. Small talk that picked a tool rose from 6 to 18 when e5's top 5 was added to web core + expand, the same as the full list. Most of those picks were logging tools: `mood_log` 7 times and `plant_water_log` 4 times.
+- **Against what CetiMind ships, it's a wash.** Adding e5's top 5 to web core + expand won 15 lines (the module lines and one small-talk line) and lost 13 (7 small-talk lines, the near misses `near0-ja` and `near3-en`, and the bench lines `blue-ja`, `day-ja`, `drink-en` and `ramen-en`), p 0.85. The score depends on how many module lines and how much small talk a bench holds, so the bench can't settle it. The two failures also differ in kind. A missed module request is visible: the companion says it can't help, or the user rephrases. A stray logging call is silent and writes wrong data.
+- **Web core still does the web part best.** Web core + expand got 55 of the 60 held-out lines (36 web, 24 small talk), against 39 to 46 for the union arms built on the Timer core.
+- **No time saved.** The union arms' intent check took the same time as strict's (about 310 ms), and the embedding call adds 13 to 15 ms. The 130 ms saved against the full list comes from narrowing, which strict already does.
+
+`embed_bench.py` also has a gated arm, `webexp_gate_e5_m{nn}`, written after this run and never run. It adds e5's top tool to web core + expand only when no module keyword matched the line and the top tool's cosine beats the runner-up by nn hundredths. In Phase A at 66 tools, with `web_search` treated as core, a 0.02 margin (the dev pick, from only 6 dev lines) gave the needed tool to 7 of 18 test lines and added a tool to 0 of 16 test small-talk lines. A 0.01 margin gave 13 of 18 and 2 of 16, but it was read off the test lines.
+
 ## Reading
 
 - **Narrow as first sketched isn't worth building.** It keeps every tool, but it falls back to the full list on 81% of lines, so it saves 2% of the tools block at six tools and 19% at 66. It never beat the full list.
@@ -369,6 +460,7 @@ Bold marks the preferred value of each pair; ties aren't bold. Stray `web_search
 - **Web search belongs in the core set.** Making `web_search` core got every held-out web check at 16, 36, and 66 tools, on the first set and on a fresh one written after the choice, with a significant line-level lead over expand at every size, and added no near-miss alarms, for about 33 to 37 intent tokens. Keyword categories added little on top. The cost is some small talk: on the fresh set, 2 to 4 of 16 small-talk lines picked `web_search` in the intent check alone, where expand picked nothing.
 - **In full turns web core removes narrowing's six-tool loss and keeps its 36-tool lead.** Narrowing scored 165 against 164 at 6 tools and 162 against 152 at 36 (14 turns to 4, p = 0.031; by line 4 to 0, p = 0.13, not significant). Tool rounds called `web_search` on a line that doesn't need it on 3 of 288 such turns, as often as with every tool sent.
 - **Recommendation:** strict narrowing is the supported choice, with `web_search` as a core tool beside the other core tools and `more_tools` as the catch-all. Watch for `web_search` on small talk about live topics (illness, delays): the intent check alone picked it on a few fresh lines, though full turns showed no rise in stray calls. Expand's lead over strict still isn't significant. `more_tools` was never picked in the earlier expand runs or the full-turn runs; in the web-core run it fired and the second check got `web_search` on 1 of 12 held-out web lines at 16 tools and on 2 of 12 at 36 and 66 tools, so it remains a rarely used fallback, not a proven one. Keep the core tools first in the list and add matches after them, so the start of the prompt stays the same. Test a real fallback for keyword misses next, such as a group-widening second pass, and a control arm that adds a dummy line.
+- **Embedding top-k isn't worth adding yet.** e5's top k next to the keyword matcher reaches module tools that keywords miss (14 to 16 of 18 module lines, against 1), but it also brings near-topic logging tools into small talk, tripling stray picks there. Against web core + expand the two cancel out (15 lines to 13, p 0.85), with no time saved. If module requests that avoid their tools' keywords turn out common in real use, the gated arm in `harness-embed/` is the next thing to run. Use e5 with name and description, and keep nomic's prefixes if nomic is used at all.
 
 ## Limits
 
@@ -385,6 +477,7 @@ Bold marks the preferred value of each pair; ties aren't bold. Stray `web_search
 - The first held-out web lines were written before the web-core run, but the web category's keywords were written after them (see the web-core section), and the lines were then used to choose web core.
 - In both full-turn runs every intent and miss step logs `tools_offered: 0`, so the raw steps can't show whether `more_tools` was in the intent list. No turn made a second intent call, which is what the `more_tools` claims rest on.
 - **Timing:** wall clock around non-streaming calls, so the medians include the client, with no time to first token and no p90. The full list's median at 66 tools was 332, 364 and 452 ms in three runs, so run-to-run spread for the same setup can top 100 ms, larger than most gaps between variants. Compare times only within a run.
+- **Embedding run:** Phase B is one repeat at 66 tools only; the 5-repeat run was stopped early and the other sizes weren't run. The 18 module lines and the example requests were written by the same author or model as the fake tools, and only 9 fake tools are needed by any line. The margin gate rests on 6 dev lines and was never run live.
 - **Temperature 0 isn't fully deterministic here.** Narrow on `lol-ja` at 66 tools offered the same 66 tools as the full list and still gave one different answer in 5.
 
 ## Files
@@ -404,6 +497,9 @@ Bold marks the preferred value of each pair; ties aren't bold. Stray `web_search
 - [`harness-categories/`](harness-categories/): the bench with the `cat` variant, the fake tools with `FAKE_CATEGORIES`, and the same pinned `tool_filter.py` and `tool_keywords.py`.
 - [`harness-turn/`](harness-turn/): the turn bench (`bench.py` with the `LWIDE` arm and `--fakes`, `heavy.py`, `lines.py`, `long_results.py`, `summarize.py`), `fake_tools.py`, and `turn-wiring.diff`, the change to CetiMind's `src/` these runs used: the matcher (`core/tool_filter.py`, no full-list fallback, tools with no keywords stay), the keyword lists and the turn wiring. `summarize.py` pairs `L` against `LWIDE`, by turn and by line, and `web_strays.py` counts stray `web_search` calls.
 - [`harness-turn-web-core/`](harness-turn-web-core/): `bench.py` from the #159 tree (it reads the model profiles merged into CetiMind `main` in #158), and `narrowing-web-core.diff`, the change to CetiMind's `src/` those runs used.
+- [`harness-embed/`](harness-embed/): the embedding bench. `embed_index.py` (embedders, prefixes, ranking), `embed_lines.py` (the 156 lines with the dev and test split), `module_lines.py` (the 18 module-need lines), `gen_tool_queries.py` and `tool_queries.py` (the frozen example requests), `embed_retrieval.py` (Phase A), `embed_bench.py` (Phase B, with the unrun gated arm) and `summarize_embed.py`, plus pinned copies of the matcher, keyword lists, fake tools, held-out lines and `tool_keyword_bench.py`.
+- `run-embed-offline/`: Phase A. `retrieval.jsonl` has one row per embedder, doc text, tool count and line, with the top 8 tools and their cosines. `summary.json` has the tables, and `latency.json` the embedding call times.
+- `run-embed/smoke-66/`: Phase B at 66 tools, one repeat, with `tokens.json`. `run-embed/tools-66/` is the stopped 5-repeat run, and `run-embed/summary.json` holds the tables for both, from `summarize_embed.py`.
 
 To run it again, copy the files in `harness/` into `bench/prompt_order/` of a CetiMind checkout. The bench imports the matcher and keyword lists from the copies in `harness/`, and the rest from CetiMind. The offline pass needs no model. Then:
 
@@ -449,4 +545,12 @@ The full turns with web core need CetiMind `main` at `3fa16b7` (the #159 merge),
 uv run python bench/prompt_order/bench.py --base-url http://HOST:PORT/v1 --out run-turn-web-core-36 --profile heavy --arms L,LWIDE --repeats 3 --fakes 30
 uv run python bench/prompt_order/summarize.py run-turn-web-core-36
 python harness-turn/web_strays.py run-turn-web-core-36
+```
+
+The embedding runs run from this folder, with a CetiMind checkout for `uv`, and need both embedding models loaded in LM Studio:
+
+```bash
+uv run --project CETIMIND python harness-embed/embed_retrieval.py --base-url http://HOST:PORT/v1 --out run-embed-offline
+uv run --project CETIMIND python harness-embed/embed_bench.py --base-url http://HOST:PORT/v1 --out run-embed/smoke-66 --fakes 60 --repeats 1
+python harness-embed/summarize_embed.py run-embed/summary.json run-embed/smoke-66 run-embed/tools-66
 ```
