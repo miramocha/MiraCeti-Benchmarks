@@ -3,8 +3,8 @@
     python harness-embed/summarize_embed.py OUT.json RUN_DIR [RUN_DIR ...]
 Reads RUN_DIR/calls.jsonl, RUN_DIR/config.json and RUN_DIR/tokens.json (when present) and writes one JSON object
 with a block per run: right checks by source and language, line-level counts, near-miss alarms, second checks,
-median times, mean tokens, and exact two-sided McNemar by line against strict, webexp and full. A line is right for
-a variant when most of its repeats were right, as in paired_lines.py. Runs still in progress are summarized from
+median times, mean tokens, and exact two-sided McNemar by line against strict, expand, webexp and full. A line is right for
+a variant when most of its repeats were right, as in harness/paired_lines.py. Runs still in progress are summarized from
 the rows written so far, and marked partial.
 """
 
@@ -19,7 +19,7 @@ from datetime import datetime
 from pathlib import Path
 
 SOURCES = ("bench", "hold", "fresh", "mod")
-BASES = ("strict", "webexp", "full")
+BASES = ("strict", "expand", "webexp", "full")
 
 
 def _p(a: int, b: int) -> float:
