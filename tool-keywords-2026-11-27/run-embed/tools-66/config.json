@@ -1,0 +1,20 @@
+{
+  "tools": 66,
+  "fakes": 60,
+  "variants": [
+    "full",
+    "strict",
+    "expand",
+    "webexp",
+    "union_e5_k3",
+    "union_e5_k5",
+    "union_e5_k8",
+    "union_nomic_k5",
+    "embed_e5_k5",
+    "webexp_union_e5_k5"
+  ],
+  "repeats": 5,
+  "seed": 20261126,
+  "lines": 156,
+  "model": "qwen3.5-4b"
+}
