@@ -9,7 +9,7 @@ The same data is in CetiMind #79 as experiment 15.
 ## Setup
 
 - **Date:** Nov 16 2026.
-- **Machine, server and LM Studio load settings:** as in [tool-model-split-2026-11-16](../tool-model-split-2026-11-16/README.md). That is an RTX 4070 12 GB, LM Studio, context 6144, flash attention on, K/V cache `q8_0`.
+- **Machine, server and LM Studio load settings:** as in [tool-model-split-2026-11-16](../tool-model-split-2026-11-16/README.md). That is an RTX 4070 12 GB, LM Studio, context 6144, flash attention on, K/V cache F16.
 - **Models:**
   - `qwen3.5-4b` (`Q4_K_S`).
   - `nvidia/nemotron-3-nano-4b` (`Q4_K_M`).

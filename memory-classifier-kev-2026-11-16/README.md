@@ -20,7 +20,7 @@ Run on Nov 16 2026. One run per case, hand-written cases, so treat the results a
   - `qwen3.5-4b` (GGUF `Q4_K_S`): the chat model and the judge.
   - `nvidia/nemotron-3-nano-4b` (GGUF `Q4_K_M`): the tool model.
   - `text-embedding-nomic-embed-text-v1.5`: the embedding model.
-  - Both chat models: context 6144, `parallel` 4, flash attention on, K/V cache `q8_0`.
+  - Both chat models: context 6144, `parallel` 4, flash attention on, K/V cache F16.
 - **Kev:** `jaredpalmer/kev-0.8b@bf75a6a8848ea6960ff2ed108d9ed44c2941174f` (a pointer head on `Qwen/Qwen3.5-0.8B-Base`), served by `kev.serve`, torch float32.
   - **CUDA:** the usual instance on port 8009, about 4.0 GB of dedicated GPU memory. With it loaded, the GPU used 11.2–11.4 GB of 12.3 GB.
   - **CPU:** a second instance started for this test on port 8019 (`--device cpu`).
