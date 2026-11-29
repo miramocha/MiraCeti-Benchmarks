@@ -43,6 +43,36 @@ Bolt and Gemma were then run over `127.0.0.1`, with no stalls. The first Bolt ru
 
 Every comparison is on the same lines and repeats. The 1-repeat runs meet the baseline's repeat 0, shown as its own row. "Paired" counts turns only this model got right against turns only `qwen3.5-4b` got right (exact McNemar). The 9B's 174 turns are 58 lines × 3 repeats, not independent, so its p-values are optimistic. Times are medians with the p90 in brackets: first line is the hold or the reply, whichever is spoken first; done is the finished turn. Full rows, including qwen3.5-4b's time on exactly each row's turns: [`compare.md`](compare.md), from [`harness/compare.py`](harness/compare.py). Per-run tables with Wilson intervals: `summary.md` in each run folder.
 
+### At a glance
+
+6 tools, narrowed arm (the turn as CetiMind ships it), one repeat of the 58 lines for every model: the baseline's and the 9B's repeat 0 for accuracy. The 9B's times are its rows without stalled turns. Bars are in the same order in each chart: qwen3.5-4b, qwen3.5-9b, qwen3-4b-2507, Bolt, Gemma 4 E4B.
+
+```mermaid
+xychart-beta
+    title "Right tools in the turn, of 58"
+    x-axis ["qwen3.5-4b", "qwen3.5-9b", "qwen3-4b-2507", "Bolt", "Gemma 4 E4B"]
+    y-axis "Right" 40 --> 58
+    bar [54, 50, 48, 55, 55]
+```
+
+```mermaid
+xychart-beta
+    title "First spoken line, median ms"
+    x-axis ["qwen3.5-4b", "qwen3.5-9b", "qwen3-4b-2507", "Bolt", "Gemma 4 E4B"]
+    y-axis "ms" 0 --> 1400
+    bar [1026, 1190, 709, 1304, 1055]
+```
+
+```mermaid
+xychart-beta
+    title "Finished turn, p90 ms (the slow tail)"
+    x-axis ["qwen3.5-4b", "qwen3.5-9b", "qwen3-4b-2507", "Bolt", "Gemma 4 E4B"]
+    y-axis "ms" 0 --> 14000
+    bar [7279, 7604, 3003, 12859, 11434]
+```
+
+The accuracy axis starts at 40, so the differences look larger than they are; none of the paired tests is significant. Median finished turns are 4,962, 5,271, 1,601, 6,388 and 4,969 ms in the same order.
+
 ### 6 tools
 
 | Model | Arm | Right | Paired vs 4B | False claims | Intent check thought | First line ms | Done ms | Done over 10 s |
