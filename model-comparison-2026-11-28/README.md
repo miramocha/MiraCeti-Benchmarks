@@ -51,6 +51,8 @@ Every comparison is on the same lines and repeats. The 1-repeat runs meet the ba
 ---
 config:
   xyChart:
+    width: 720
+    height: 300
     showDataLabel: true
     showDataLabelOutsideBar: true
 ---
@@ -65,6 +67,8 @@ xychart-beta horizontal
 ---
 config:
   xyChart:
+    width: 720
+    height: 300
     showDataLabel: true
     showDataLabelOutsideBar: true
 ---
@@ -79,6 +83,8 @@ xychart-beta horizontal
 ---
 config:
   xyChart:
+    width: 720
+    height: 300
     showDataLabel: true
     showDataLabelOutsideBar: true
 ---
