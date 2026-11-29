@@ -2,10 +2,10 @@
 
 ## Question
 
-CetiMind #159 made `web_search` a core tool. The intent check then picks it on some small talk about a live topic, such as "I think I'm getting a cold." CetiMind #160 proposes letting the turn drop that pick quietly.
+CetiMind #159 made `web_search` a core tool. The intent check then picks it on some small talk that happens to read like a search, such as "I think I'm getting a cold." CetiMind #160 proposed letting the turn drop that pick quietly.
 
-When `web_search` is the only tool the check picked, can the turn skip it without losing real web searches? This run tests the change in CetiMind #166:
-- The tool round is not forced to call the tool, and a skipped call is not retried.
+When `web_search` is the only tool the check picked, can the turn skip it without losing real web searches? This run tests CetiMind #166 at `08f59d6`:
+- The tool round is not forced to call the tool, and the tool round doesn't retry a skipped call. The miss check can still add the call back at this commit.
 - The hold line acknowledges the message without promising a lookup.
 
 ## Setup
@@ -22,27 +22,30 @@ When `web_search` is the only tool the check picked, can the turn skip it withou
 
 The two runs ran one after the other, not interleaved.
 
-#166 later added two commits from review before it merged as `02085f4`. A declined pick is no longer marked a missed tool, and the miss check no longer re-adds it. The miss check fired 0 times in both runs here, so neither commit changes these counts. They weren't benched.
+#166 later added two commits from review before it merged as `02085f4`. A declined pick is no longer marked a missed tool, and the miss check no longer re-adds a declined lone `web_search`. Those commits weren't benched, and they would change two counts here (see the miss-check note below).
 
 ## Results
 
 | | Baseline | Decline |
 | --- | --- | --- |
 | Small-talk turns that called `web_search` (of 72) | 2 | 1 |
+| ... of those, added back by the miss check | 0 | 1 |
 | Small-talk turns right (of 72) | 60 | 61 |
 | Web questions that searched (of 108) | 108 | 108 |
+| ... of those, added back by the miss check | 0 | 1 |
 | Heavy lines right (of 174) | 166 | 162 |
-| Lone `web_search` picks retried | 5 | 0 |
+| Lone `web_search` picks retried by the tool round | 5 | 0 |
 | False claims | 0 | 0 |
 | Mean turn time | 5.43 s | 5.16 s |
 
 One run per arm, 3 repeats per line. No difference in this table is significant, so none is in bold. The small-talk and retry rows are what the change targets; the heavy-line row is noise, as the notes below explain.
 
 - **The intent check picked `web_search` on the same 6 small-talk turns in both runs.**
-  - On main, all 6 hold lines promised a lookup, such as "I shall consult the logbook…". Four of those turns never searched, so the promise went unkept. Two searched, one of them only after the retry.
-  - With the change, none of the 6 hold lines promise a lookup. Five turns called no tool. One ("I think I'm getting a cold.", repeat 2) called `web_search` on the tool round's own first call.
-- **No real web search was lost.** All 108 web-question turns searched in both runs. On main, 5 lone `web_search` picks needed the retry; with the change, none were retried and none were missed.
-- **The heavy-line drop isn't from the change.** The 6 heavy lines whose score moved were routed to `http_get`, `mood_log`, `schedule_create`, or two tools, and the change's code path doesn't run for those. By turn, 2 moved up and 6 moved down (exact sign test, p = 0.29, not significant). The #159 full-turn run at 36 tools in [`tool-keywords-2026-11-27`](../tool-keywords-2026-11-27/README.md) also scored 162 of 174. The largest moves:
+  - On main, all 6 hold lines promised a lookup, such as "I shall consult the logbook…". Four of those turns never searched, so the promise went unkept. Two searched, one of them only after the tool round's retry. All 5 retries on main were on these 6 turns.
+  - With the change, none of the 6 hold lines promise a lookup, and all 6 tool rounds declined the search. On one turn ("I think I'm getting a cold.", repeat 2) the miss check then said a tool was missed, and a later tool round called `web_search`.
+- **Every web question searched on the tool round's first call, except one.** No web question used a tool-round retry in either run. On the decline arm, 京都の桜はもう咲いてる？ ("Are the cherry blossoms out in Kyoto yet?", repeat 1) had its first tool round decline the search, and the miss check added it back.
+- **The miss check ran often.** A `miss` step ran on 110 baseline turns and 113 decline turns. On the decline arm it led to a `web_search` on 3 turns: the two above, and `ramen-ja` repeat 1, where the intent check picked no tool at all. The merged #166 stops the first two re-adds, which would make small talk 0 of 72 and web questions 107 of 108. It doesn't change `ramen-ja`, which isn't a declined pick.
+- **The heavy-line drop isn't from the change.** The 6 heavy lines whose score moved were routed to `http_get`, `mood_log`, `schedule_create`, or two tools, and the change's code path doesn't run for those. Paired by repeat across all 174 heavy turns, 4 turns went from wrong to right and 8 from right to wrong (exact sign test, p = 0.39, not significant). The #159 full-turn run at 36 tools in [`tool-keywords-2026-11-27`](../tool-keywords-2026-11-27/README.md) also scored 162 of 174. The largest moves:
   - `readgodot-ja` went from 3/3 to 1/3: two turns also called `web_search` after `http_get`.
   - `time-stretch-en` went from 3/3 to 1/3: two turns skipped `schedule_create`.
 
