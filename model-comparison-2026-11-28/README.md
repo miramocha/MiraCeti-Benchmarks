@@ -48,14 +48,6 @@ Every comparison is on the same lines and repeats. The 1-repeat runs meet the ba
 6 tools, narrowed arm (the turn as CetiMind ships it), one repeat of the 58 lines for every model: repeat 0 for the 3-repeat runs. Each chart is ranked best first, with the value in each label.
 
 ```mermaid
----
-config:
-  xyChart:
-    width: 720
-    height: 300
-    showDataLabel: true
-    showDataLabelOutsideBar: true
----
 xychart-beta horizontal
     title "Right tools in the turn, of 58 (most first)"
     x-axis ["Bolt (55)", "Gemma 4 E4B (55)", "qwen3.5-4b (54)", "qwen3.5-9b (53)", "qwen3-4b-2507 (50)"]
@@ -64,14 +56,6 @@ xychart-beta horizontal
 ```
 
 ```mermaid
----
-config:
-  xyChart:
-    width: 720
-    height: 300
-    showDataLabel: true
-    showDataLabelOutsideBar: true
----
 xychart-beta horizontal
     title "First spoken line, median ms (fastest first)"
     x-axis ["qwen3-4b-2507 (666)", "qwen3.5-4b (1,026)", "Gemma 4 E4B (1,055)", "qwen3.5-9b (1,176)", "Bolt (1,304)"]
@@ -80,14 +64,6 @@ xychart-beta horizontal
 ```
 
 ```mermaid
----
-config:
-  xyChart:
-    width: 720
-    height: 300
-    showDataLabel: true
-    showDataLabelOutsideBar: true
----
 xychart-beta horizontal
     title "Finished turn, p90 ms: the slow tail (fastest first)"
     x-axis ["qwen3-4b-2507 (3,192)", "qwen3.5-4b (7,279)", "qwen3.5-9b (8,058)", "Gemma 4 E4B (11,434)", "Bolt (12,859)"]
