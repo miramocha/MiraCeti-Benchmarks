@@ -14,8 +14,7 @@ HERE = Path(__file__).resolve().parent.parent
 QWEN4B = HERE.parent / "tool-keywords-2026-11-27"
 REAL = {"current_time", "schedule_create", "schedule_list", "schedule_cancel", "web_search", "http_get"}
 
-# (label, folder, filter). Filters: "all", "repeat0" (qwen3.5-4b's first repeat, the one 1-repeat runs meet),
-# "no-stall" (turns whose memory lookup took 1 s or less).
+# (label, folder, filter). Filters: "all", "repeat0" (qwen3.5-4b's first repeat, the one 1-repeat runs meet).
 RUNS = {
     6: [("qwen3.5-4b", QWEN4B / "run-turn-web-core-6", "all"),
         ("qwen3.5-4b, repeat 0", QWEN4B / "run-turn-web-core-6", "repeat0"),
@@ -56,7 +55,9 @@ def mcnemar(a: int, b: int) -> float:
 
 
 def fmt_p(p: float) -> str:
-    return f"{p:.3f}" if p < 0.01 else f"{p:.2f}"
+    if p < 0.001:
+        return "< 0.001"
+    return f"{p:.3f}" if p < 0.05 else f"{p:.2f}"
 
 
 def key(row: dict) -> tuple:
@@ -74,10 +75,6 @@ def selected(folder: Path, how: str) -> tuple[list[dict], list[dict]]:
     if how == "repeat0":
         turns = [r for r in turns if r["repeat"] == 0]
         steps = [s for s in steps if s.get("repeat") == 0]
-    elif how == "no-stall":
-        stalled = {(s["case"], s["arm"], s["repeat"]) for s in steps if s["step"] == "embed" and s["ms"] > 1000}
-        turns = [r for r in turns if key(r) not in stalled]
-        steps = [s for s in steps if (s["case"], s["arm"], s["repeat"]) not in stalled]
     return turns, steps
 
 
@@ -110,9 +107,6 @@ def main() -> None:
                 over = sum(1 for r in rows if r["done_ms"] > 10_000)
                 same = "— | —" if is_base else f"{timing(pair, 'first_line_ms')} | {timing(pair, 'done_ms')}"
                 right, claims = sum(r["ok"] for r in rows), sum(1 for r in rows if r.get("false_claim"))
-                if how == "no-stall":
-                    # The stalled turns lean toward misses, so this subset is for timing only.
-                    right, paired, claims = "—", "—", "—"
                 print(f"| {name} | {arm} | {len(rows)} | {right} | {paired} | "
                       f"{claims} | {sum(1 for r in rows if r.get('stray'))} | "
                       f"{fake} | {repeated} | {leaked}/{len(intent)} | {slow} | "
