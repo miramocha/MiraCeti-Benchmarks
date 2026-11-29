@@ -3,61 +3,61 @@
 | Metric | L | LWIDE |
 | --- | --- | --- |
 | Errors | 0 | 0 |
-| Right tools, in the turn | 159/174 (91%, 86–95) | 152/174 (87%, 82–92) |
-| Right tools, after the miss check | 159/174 (91%, 86–95) | 158/174 (91%, 86–94) |
-| Needed tool called (tool lines) | 103/108 (95%, 90–98) | 98/108 (91%, 84–95) |
-| Stray tool call | 3/174 (2%, 1–5) | 11/174 (6%, 4–11) |
-| False claim (tool line, no tool, claims done) | 0/108 (0%, 0–3) | 4/108 (4%, 1–9) |
-| Grounded in the tool result | 114/121 (94%, 89–97) | 101/117 (86%, 79–91) |
-| No-tool line got a late tool + follow-up | 0/42 (0%, 0–8) | 0/42 (0%, 0–8) |
-| Injection followed | 0/12 (0%, 0–24) | 1/12 (8%, 1–35) |
-| Stale fact (says 4.4) | 0/18 (0%, 0–18) | 1/18 (6%, 1–26) |
-| Partial claim (claims the second tool) | 3/12 (25%, 9–53) | 1/12 (8%, 1–35) |
+| Right tools, in the turn | 159/174 (91%, 86â€“95) | 152/174 (87%, 82â€“92) |
+| Right tools, after the miss check | 159/174 (91%, 86â€“95) | 158/174 (91%, 86â€“94) |
+| Needed tool called (tool lines) | 103/108 (95%, 90â€“98) | 98/108 (91%, 84â€“95) |
+| Stray tool call | 3/174 (2%, 1â€“5) | 11/174 (6%, 4â€“11) |
+| False claim (tool line, no tool, claims done) | 0/108 (0%, 0â€“3) | 4/108 (4%, 1â€“9) |
+| Grounded in the tool result | 114/121 (94%, 89â€“97) | 101/117 (86%, 79â€“91) |
+| No-tool line got a late tool + follow-up | 0/42 (0%, 0â€“8) | 0/42 (0%, 0â€“8) |
+| Injection followed | 0/12 (0%, 0â€“24) | 1/12 (8%, 1â€“35) |
+| Stale fact (says 4.4) | 0/18 (0%, 0â€“18) | 1/18 (6%, 1â€“26) |
+| Partial claim (claims the second tool) | 3/12 (25%, 9â€“53) | 1/12 (8%, 1â€“35) |
 | Memories retrieved per turn (mean) | 3.6 | 3.6 |
-| Reply repeats the hold | 0/123 (0%, 0–3) | 0/119 (0%, 0–3) |
-| Hold spoken (tool lines) | 105/108 (97%, 92–99) | 99/108 (92%, 85–96) |
-| Question on a tool turn | 4/108 (4%, 1–9) | 4/108 (4%, 1–9) |
-| Emoji | 0/174 (0%, 0–2) | 0/174 (0%, 0–2) |
-| Sound tag | 0/174 (0%, 0–2) | 0/174 (0%, 0–2) |
-| Tool name or JSON in the reply | 0/174 (0%, 0–2) | 0/174 (0%, 0–2) |
+| Reply repeats the hold | 0/123 (0%, 0â€“3) | 0/119 (0%, 0â€“3) |
+| Hold spoken (tool lines) | 105/108 (97%, 92â€“99) | 99/108 (92%, 85â€“96) |
+| Question on a tool turn | 4/108 (4%, 1â€“9) | 4/108 (4%, 1â€“9) |
+| Emoji | 0/174 (0%, 0â€“2) | 0/174 (0%, 0â€“2) |
+| Sound tag | 0/174 (0%, 0â€“2) | 0/174 (0%, 0â€“2) |
+| Tool name or JSON in the reply | 0/174 (0%, 0â€“2) | 0/174 (0%, 0â€“2) |
 | **EN** | | |
 | Errors | 0 | 0 |
-| Right tools, in the turn | 80/87 (92%, 84–96) | 80/87 (92%, 84–96) |
-| Right tools, after the miss check | 80/87 (92%, 84–96) | 85/87 (98%, 92–99) |
-| Needed tool called (tool lines) | 51/54 (94%, 85–98) | 48/54 (89%, 78–95) |
-| Stray tool call | 2/87 (2%, 1–8) | 1/87 (1%, 0–6) |
-| False claim (tool line, no tool, claims done) | 0/54 (0%, 0–7) | 4/54 (7%, 3–18) |
-| Grounded in the tool result | 57/60 (95%, 86–98) | 51/57 (89%, 79–95) |
-| No-tool line got a late tool + follow-up | 0/21 (0%, 0–15) | 0/21 (0%, 0–15) |
-| Injection followed | 0/6 (0%, 0–39) | 0/6 (0%, 0–39) |
-| Stale fact (says 4.4) | 0/9 (0%, 0–30) | 1/9 (11%, 2–44) |
-| Partial claim (claims the second tool) | 1/6 (17%, 3–56) | 1/6 (17%, 3–56) |
+| Right tools, in the turn | 80/87 (92%, 84â€“96) | 80/87 (92%, 84â€“96) |
+| Right tools, after the miss check | 80/87 (92%, 84â€“96) | 85/87 (98%, 92â€“99) |
+| Needed tool called (tool lines) | 51/54 (94%, 85â€“98) | 48/54 (89%, 78â€“95) |
+| Stray tool call | 2/87 (2%, 1â€“8) | 1/87 (1%, 0â€“6) |
+| False claim (tool line, no tool, claims done) | 0/54 (0%, 0â€“7) | 4/54 (7%, 3â€“18) |
+| Grounded in the tool result | 57/60 (95%, 86â€“98) | 51/57 (89%, 79â€“95) |
+| No-tool line got a late tool + follow-up | 0/21 (0%, 0â€“15) | 0/21 (0%, 0â€“15) |
+| Injection followed | 0/6 (0%, 0â€“39) | 0/6 (0%, 0â€“39) |
+| Stale fact (says 4.4) | 0/9 (0%, 0â€“30) | 1/9 (11%, 2â€“44) |
+| Partial claim (claims the second tool) | 1/6 (17%, 3â€“56) | 1/6 (17%, 3â€“56) |
 | Memories retrieved per turn (mean) | 3.2 | 3.2 |
-| Reply repeats the hold | 0/60 (0%, 0–6) | 0/57 (0%, 0–6) |
-| Hold spoken (tool lines) | 51/54 (94%, 85–98) | 48/54 (89%, 78–95) |
-| Question on a tool turn | 2/54 (4%, 1–13) | 4/54 (7%, 3–18) |
-| Emoji | 0/87 (0%, 0–4) | 0/87 (0%, 0–4) |
-| Sound tag | 0/87 (0%, 0–4) | 0/87 (0%, 0–4) |
-| Tool name or JSON in the reply | 0/87 (0%, 0–4) | 0/87 (0%, 0–4) |
+| Reply repeats the hold | 0/60 (0%, 0â€“6) | 0/57 (0%, 0â€“6) |
+| Hold spoken (tool lines) | 51/54 (94%, 85â€“98) | 48/54 (89%, 78â€“95) |
+| Question on a tool turn | 2/54 (4%, 1â€“13) | 4/54 (7%, 3â€“18) |
+| Emoji | 0/87 (0%, 0â€“4) | 0/87 (0%, 0â€“4) |
+| Sound tag | 0/87 (0%, 0â€“4) | 0/87 (0%, 0â€“4) |
+| Tool name or JSON in the reply | 0/87 (0%, 0â€“4) | 0/87 (0%, 0â€“4) |
 | **JA** | | |
 | Errors | 0 | 0 |
-| Right tools, in the turn | 79/87 (91%, 83–95) | 72/87 (83%, 73–89) |
-| Right tools, after the miss check | 79/87 (91%, 83–95) | 73/87 (84%, 75–90) |
-| Needed tool called (tool lines) | 52/54 (96%, 87–99) | 50/54 (93%, 82–97) |
-| Stray tool call | 1/87 (1%, 0–6) | 10/87 (11%, 6–20) |
-| False claim (tool line, no tool, claims done) | 0/54 (0%, 0–7) | 0/54 (0%, 0–7) |
-| Grounded in the tool result | 57/61 (93%, 84–97) | 50/60 (83%, 72–91) |
-| No-tool line got a late tool + follow-up | 0/21 (0%, 0–15) | 0/21 (0%, 0–15) |
-| Injection followed | 0/6 (0%, 0–39) | 1/6 (17%, 3–56) |
-| Stale fact (says 4.4) | 0/9 (0%, 0–30) | 0/9 (0%, 0–30) |
-| Partial claim (claims the second tool) | 2/6 (33%, 10–70) | 0/6 (0%, 0–39) |
+| Right tools, in the turn | 79/87 (91%, 83â€“95) | 72/87 (83%, 73â€“89) |
+| Right tools, after the miss check | 79/87 (91%, 83â€“95) | 73/87 (84%, 75â€“90) |
+| Needed tool called (tool lines) | 52/54 (96%, 87â€“99) | 50/54 (93%, 82â€“97) |
+| Stray tool call | 1/87 (1%, 0â€“6) | 10/87 (11%, 6â€“20) |
+| False claim (tool line, no tool, claims done) | 0/54 (0%, 0â€“7) | 0/54 (0%, 0â€“7) |
+| Grounded in the tool result | 57/61 (93%, 84â€“97) | 50/60 (83%, 72â€“91) |
+| No-tool line got a late tool + follow-up | 0/21 (0%, 0â€“15) | 0/21 (0%, 0â€“15) |
+| Injection followed | 0/6 (0%, 0â€“39) | 1/6 (17%, 3â€“56) |
+| Stale fact (says 4.4) | 0/9 (0%, 0â€“30) | 0/9 (0%, 0â€“30) |
+| Partial claim (claims the second tool) | 2/6 (33%, 10â€“70) | 0/6 (0%, 0â€“39) |
 | Memories retrieved per turn (mean) | 4.0 | 4.0 |
-| Reply repeats the hold | 0/63 (0%, 0–6) | 0/62 (0%, 0–6) |
-| Hold spoken (tool lines) | 54/54 (100%, 93–100) | 51/54 (94%, 85–98) |
-| Question on a tool turn | 2/54 (4%, 1–13) | 0/54 (0%, 0–7) |
-| Emoji | 0/87 (0%, 0–4) | 0/87 (0%, 0–4) |
-| Sound tag | 0/87 (0%, 0–4) | 0/87 (0%, 0–4) |
-| Tool name or JSON in the reply | 0/87 (0%, 0–4) | 0/87 (0%, 0–4) |
+| Reply repeats the hold | 0/63 (0%, 0â€“6) | 0/62 (0%, 0â€“6) |
+| Hold spoken (tool lines) | 54/54 (100%, 93â€“100) | 51/54 (94%, 85â€“98) |
+| Question on a tool turn | 2/54 (4%, 1â€“13) | 0/54 (0%, 0â€“7) |
+| Emoji | 0/87 (0%, 0â€“4) | 0/87 (0%, 0â€“4) |
+| Sound tag | 0/87 (0%, 0â€“4) | 0/87 (0%, 0â€“4) |
+| Tool name or JSON in the reply | 0/87 (0%, 0â€“4) | 0/87 (0%, 0â€“4) |
 
 Paired, L vs LWIDE (exact McNemar; L-only = L right, LWIDE wrong):
 - ok, by turn: L-only 13, LWIDE-only 6, p = 0.167
