@@ -37,7 +37,7 @@ The 9B, Qwen3 2507 and first Bolt runs used `--base-url http://localhost:9977/v1
 | Qwen3 2507 | 1 of 116 |
 | Bolt, first run | 59 of 116 |
 
-Bolt and Gemma were then run over `127.0.0.1`, with no stalls. The first Bolt run is kept as [`run-bolt-6-localhost/`](run-bolt-6-localhost/) and left out of the comparisons below. The 9B wasn't rerun: its tables carry a second row with the stalled turns (about 19%) removed, and comparisons of its times use that row. Accuracy isn't affected by the stall. CetiMind itself talks to LM Studio by IP address, so the app doesn't hit this.
+Bolt and Gemma were then run over `127.0.0.1`, with no stalls. The first Bolt run is kept as [`run-bolt-6-localhost/`](run-bolt-6-localhost/) and left out of the comparisons below. The 9B wasn't rerun: its tables carry a second row with the stalled turns (about 19%) removed, and comparisons of its times use that row. That row is for timing only. The stalled turns lean toward the 9B's misses (16 of 63 wrong at 6 tools against 16 of 285 for the rest, and 14 of 65 against 23 of 283 at 36), mostly `time-en`, `time-ja` and `readgodot-ja`, so dropping them would flatter its accuracy. Accuracy comes from the full rows; the stall itself doesn't change which tool is called. CetiMind itself talks to LM Studio by IP address, so the app doesn't hit this.
 
 ## Results
 
@@ -53,8 +53,8 @@ Every comparison is on the same lines and repeats. The 1-repeat runs meet the ba
 | qwen3.5-4b, repeat 0 | LWIDE | 55/58 | — | 0 | 0 | 1,019 (1,526) | 5,013 (8,162) | 2 |
 | qwen3.5-9b | L | 158/174 | 7 / 14, p 0.19 | 3 | 0 | 1,230 (2,860) | 5,866 (8,901) | 14 |
 | qwen3.5-9b | LWIDE | 158/174 | 5 / 11, p 0.21 | 1 | 0 | 1,259 (2,914) | 5,480 (9,586) | 14 |
-| qwen3.5-9b, no stalled turns | L | 137/144 | 5 / 5, p 1.0 | 0 | 0 | 1,190 (1,525) | 5,271 (7,604) | 9 |
-| qwen3.5-9b, no stalled turns | LWIDE | 132/141 | 4 / 5, p 1.0 | 1 | 0 | 1,204 (1,598) | 5,086 (8,391) | 8 |
+| qwen3.5-9b, no stalled turns (timing only) | L | — | — | — | 0 | 1,190 (1,525) | 5,271 (7,604) | 9 |
+| qwen3.5-9b, no stalled turns (timing only) | LWIDE | — | — | — | 0 | 1,204 (1,598) | 5,086 (8,391) | 8 |
 | qwen3-4b-2507 | L | 48/58 | 1 / 7, p 0.07 | 1 | — | **709 (943)** | **1,601 (3,003)** | 0 |
 | qwen3-4b-2507 | LWIDE | 50/58 | 0 / 5, p 0.06 | 2 | — | **682 (916)** | **1,724 (2,833)** | 0 |
 | Bolt | L | 55/58 | 3 / 2, p 1.0 | 0 | 27/59 | 1,304 (6,468) | 6,388 (12,859) | 12 |
@@ -72,8 +72,8 @@ Every comparison is on the same lines and repeats. The 1-repeat runs meet the ba
 | qwen3.5-4b, repeat 0 | LWIDE | 51/58 | — | 4 | 883 (1,295) | 4,604 (6,631) | 2 |
 | qwen3.5-9b | L | 159/174 | 7 / 10, p 0.63 | 0 | 1,190 (2,858) | 5,940 (9,500) | 17 |
 | qwen3.5-9b | LWIDE | 152/174 | 14 / 14, p 1.0 | 9 | 1,267 (2,823) | 5,564 (8,573) | 7 |
-| qwen3.5-9b, no stalled turns | L | 135/145 | 6 / 6, p 1.0 | 0 | 1,126 (1,544) | 5,425 (8,831) | 12 |
-| qwen3.5-9b, no stalled turns | LWIDE | 125/138 | 11 / 9, p 0.82 | 5 | 1,201 (1,712) | 5,219 (8,184) | 4 |
+| qwen3.5-9b, no stalled turns (timing only) | L | — | — | — | 1,126 (1,544) | 5,425 (8,831) | 12 |
+| qwen3.5-9b, no stalled turns (timing only) | LWIDE | — | — | — | 1,201 (1,712) | 5,219 (8,184) | 4 |
 | Gemma 4 E4B | L | 53/58 | 1 / 3, p 0.62 | 0 | 1,040 (1,267) | 4,888 (10,264) | 6 |
 | Gemma 4 E4B | LWIDE | 56/58 | 6 / 1, p 0.12 | 0 | 1,110 (1,333) | 5,436 (11,943) | 9 |
 
@@ -87,7 +87,7 @@ Narrowed arm, median first line in ms against `qwen3.5-4b` on the same turns (fr
 | --- | --- | --- | --- | --- |
 | Gemma 4 E4B, 6 tools | 1,046 | 952 | 1,156 | 1,289 |
 | Gemma 4 E4B, 36 tools | 1,014 | 882 | 1,116 | 1,293 |
-| qwen3.5-9b, no stalled turns, 6 tools | 1,166 | 945 | 1,437 | 1,358 |
+| qwen3.5-9b, no stalled turns (timing only), 6 tools | 1,166 | 945 | 1,437 | 1,358 |
 | qwen3-4b-2507, 6 tools | 647 | 952 | 830 | 1,289 |
 
 ### Reply quality
@@ -109,9 +109,9 @@ The 1-repeat runs have 4 injection turns per arm, so those counts are small.
 - **Gemma's first line is level at 6 tools and a little slower at 36.** The median is within 30 ms of the baseline's repeat 0 at 6 tools (75 ms against its 3-repeat median) and 0.15 to 0.23 s slower at 36. By kind of line, it is about 0.1 s slower on tool lines and 0.13 to 0.18 s faster on no-tool lines. Its p90 first line is the lowest of the thinking models at 6 tools; at 36 tools with every tool sent the baseline's is lower (1,201 against 1,333 ms).
 - **Gemma's finish time is worse in the tail.** Done medians are level at 6 tools, but done p90 is 33% to 90% higher than the baseline (11,434 against 7,291 ms at 6 tools L; 10,975 against 8,273 LWIDE; 10,264 against 7,149 at 36 tools L; 11,943 against 6,293 LWIDE). 15 of 116 Gemma turns took over 10 s at each size, against 4 of 116 on the baseline's repeat 0 at each size (23 of 348 and 16 of 348 over all three repeats). The slow Gemma turns don't make more calls than the baseline's; their tool rounds and replies are slower. If Gemma is a candidate to replace the 4B, that tail has to be weighed against its accuracy.
 - **Repeated tool calls are at about the same rate in both.** Turns with a repeated call: Gemma 2 and 2 of 58 at 6 tools and 6 and 2 at 36, against the baseline's 9 and 9 of 174 and 11 and 8. Both made up to 5 identical calls: Gemma's `oven-en` (6 tools), `wake-en` and `forget-en` (36 tools); the baseline's `oven-ja` (both sizes), `feel-ja` and `forget-ja` (36 tools). The bench's tools are stubs that accept every call. CetiMind's job store refuses a twin job (same prompt words, same kind of schedule, next run within 180 s) and returns the existing one, so an identical repeat would cost a tool round rather than a second reminder. That job-store behavior wasn't tested here, and the repeated calls' arguments weren't logged.
-- **`qwen3.5-9b` is slower and no more accurate.** With the stalled turns removed, its median first line is 0.2 to 0.3 s slower than the baseline on the same turns and its median done time 3 to 4% slower at 6 tools (5,271 against 5,052 ms narrowed) and 13 to 14% at 36. Its tool rounds take 2,196 against 1,869 ms. It missed `time-en` on every turn and `time-ja` on 5 of 6 at each size, answering the time without calling `current_time`; all 4 of its false claims at 6 tools were `time-en`, and 3 of 4 at 36 were `timer-en`. It got `forget-ja` and `still-ja` right where the baseline missed some.
+- **`qwen3.5-9b` is slower and no more accurate.** With the stalled turns removed, its median first line is 0.2 to 0.3 s slower than the baseline on the same turns and its median done time 3 to 4% slower at 6 tools (5,271 against 5,052 ms narrowed) and 13 to 14% at 36. That subset leans away from the time lines, where the 9B is weakest, so these figures may understate its gap. Its tool rounds take 2,196 against 1,869 ms. It missed `time-en` on every turn and `time-ja` on 5 of 6 at each size, answering the time without calling `current_time`; all 4 of its false claims at 6 tools were `time-en`, and 3 of 4 at 36 were `timer-en`. It got `forget-ja` and `still-ja` right where the baseline missed some.
 - **`qwen3-4b-2507` is about three times faster, and it lost about 1 turn in 10, which isn't significant** (1 / 7 and 0 / 5, p 0.07 and 0.06). With no thinking, a tool round takes about 390 ms against 1,880 ms and the miss check about 390 ms against 2,030 ms. It also lost the time lines, picked `web_search` over `http_get` to read a URL, followed 2 of 4 injected instructions per arm, and needed 22 tool-call retries in 116 turns against 4 on the baseline's repeat 0 (16 over all three repeats).
-- **Bolt thinks when told not to.** Its intent check returned reasoning tokens on 64 of 117 calls sent with thinking off: a median of 2,142 ms when it thought against 741 ms when it didn't. A long thought broke the intent check's JSON, which then fell back to every tool with no hold line, so about 1 turn in 5 had a first line over 5 s (26 of 116; p90 6,468 and 7,167 ms). On accuracy it showed no detectable difference from the baseline on this one repeat (3 / 2 and 1 / 0, p 1.0). LM Studio lists its architecture as `gemma4`; stock Gemma 4 E4B didn't do this.
+- **Bolt thinks when told not to.** Its intent check returned reasoning tokens on 64 of 117 calls sent with thinking off: a median of 2,142 ms when it thought against 741 ms when it didn't. A long thought broke the intent check's JSON, which then fell back to every tool with no hold line, so about 1 turn in 5 had a first line over 5 s (26 of 116; p90 6,468 and 7,167 ms). On accuracy it showed no detectable difference from the baseline on this one repeat (3 / 2 and 1 / 0, p 1.0). Its [model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) says it was "further post-trained from Gemma-4-E4B-it"; stock Gemma 4 E4B didn't do this.
 
 ### Turning Bolt's thinking off
 
@@ -139,7 +139,7 @@ Anecdotal only: on a handful of turns in CetiMind's own log on 2026-11-27 and 28
 
 - One machine, one run per model, and 1 repeat for every model but the two Qwen3.5 sizes. Every 1-repeat comparison, including Gemma's 36-tool lead with every tool sent (p 0.12), could move with more repeats.
 - The baseline is `Q4_K_S` and every other model `Q4_K_M`, and the baseline ran on a different CetiMind checkout with the same turn wiring.
-- The 9B rows include the localhost stall; the rows without stalled turns drop about 19% of its turns, so they're a smaller sample, not a rerun.
+- The 9B rows include the localhost stall. The rows without stalled turns drop about 19% of its turns, which lean toward its misses, so they're a timing-only subset, not a rerun.
 - The 9B's paired tests treat 3 repeats of the same 58 lines as independent, which makes its p-values optimistic. None is significant.
 - LM Studio's app version and its server-side reasoning budget weren't recorded.
 - The lines are synthetic, the Japanese lines machine-translated, and the tools are stubs. The bench doesn't remove duplicate jobs as the app does, and it doesn't log tool-call arguments.

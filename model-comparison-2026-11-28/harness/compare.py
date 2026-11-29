@@ -20,7 +20,7 @@ RUNS = {
     6: [("qwen3.5-4b", QWEN4B / "run-turn-web-core-6", "all"),
         ("qwen3.5-4b, repeat 0", QWEN4B / "run-turn-web-core-6", "repeat0"),
         ("qwen3.5-9b", HERE / "run-9b-6", "all"),
-        ("qwen3.5-9b, no stalled turns", HERE / "run-9b-6", "no-stall"),
+        ("qwen3.5-9b, no stalled turns (timing only)", HERE / "run-9b-6", "no-stall"),
         ("qwen3-4b-2507", HERE / "run-qwen3-2507-6", "all"),
         ("bolt (localhost)", HERE / "run-bolt-6-localhost", "all"),
         ("bolt", HERE / "run-bolt-6", "all"),
@@ -28,7 +28,7 @@ RUNS = {
     36: [("qwen3.5-4b", QWEN4B / "run-turn-web-core-36", "all"),
          ("qwen3.5-4b, repeat 0", QWEN4B / "run-turn-web-core-36", "repeat0"),
          ("qwen3.5-9b", HERE / "run-9b-36", "all"),
-         ("qwen3.5-9b, no stalled turns", HERE / "run-9b-36", "no-stall"),
+         ("qwen3.5-9b, no stalled turns (timing only)", HERE / "run-9b-36", "no-stall"),
          ("gemma-4-e4b", HERE / "run-gemma-36", "all")],
 }
 
@@ -103,8 +103,12 @@ def main() -> None:
                 slow = sum(1 for s in steps if s["arm"] == arm and s["step"] == "embed" and s["ms"] > 1000)
                 over = sum(1 for r in rows if r["done_ms"] > 10_000)
                 same = "— | —" if is_base else f"{timing(pair, 'first_line_ms')} | {timing(pair, 'done_ms')}"
-                print(f"| {name} | {arm} | {len(rows)} | {sum(r['ok'] for r in rows)} | {paired} | "
-                      f"{sum(1 for r in rows if r.get('false_claim'))} | {sum(1 for r in rows if r.get('stray'))} | "
+                right, claims = sum(r["ok"] for r in rows), sum(1 for r in rows if r.get("false_claim"))
+                if how == "no-stall":
+                    # The stalled turns lean toward misses, so this subset is for timing only.
+                    right, paired, claims = "—", "—", "—"
+                print(f"| {name} | {arm} | {len(rows)} | {right} | {paired} | "
+                      f"{claims} | {sum(1 for r in rows if r.get('stray'))} | "
                       f"{fake} | {repeated} | {leaked}/{len(intent)} | {slow} | "
                       f"{timing(rows, 'first_line_ms')} | {timing(rows, 'done_ms')} | {over} | {same} |")
         print()
