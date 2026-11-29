@@ -1,0 +1,159 @@
+diff --git a/src/cetimind/app/turn_context.py b/src/cetimind/app/turn_context.py
+index 4d3876d..df7d990 100644
+--- a/src/cetimind/app/turn_context.py
++++ b/src/cetimind/app/turn_context.py
+@@ -18,6 +18,7 @@ from cetimind.config import (
+     SHORT_LINE_WORDS,
+     SUMMARY_HISTORY,
+ )
++from cetimind.core.instructions import DECLINABLE_TOOLS
+ from cetimind.core.model import ChatMessage, Chatter, ToolChatter
+ from cetimind.core.persona import Persona
+ from cetimind.core.prompt import PromptContext, build_prompt, format_now, last_chat_reply
+@@ -256,6 +257,8 @@ class _Plan:
+     retry_think: bool = True
+     clean: tuple[ChatMessage, ...] = ()
+     clean_first: bool = False
++    # The round may decline its one tool: nothing forces or retries it, and the hold line promises no look-up.
++    declinable: bool = False
+ 
+ 
+ def _plan(chatter: Chatter | ToolChatter, options: TurnOptions, routed: tuple[str, ...] | None, failed: bool) -> _Plan:
+@@ -267,12 +270,18 @@ def _plan(chatter: Chatter | ToolChatter, options: TurnOptions, routed: tuple[st
+ 
+     With a check in on or off, the mode decides every call, the retry included, and the check still picks the tools,
+     forces a lone tool, allows the retry, and feeds the safety net.
++
++    A lone tool in DECLINABLE_TOOLS is never forced or retried, so the round can decline a false pick (#160). It
++    thinks as an unforced chosen tool does.
+     """
+     mode = _tool_mode(options) if options.tools else options.thinking
+     if routed is None:
+         return _Plan(thinks(mode, TURN, tools=bool(options.tools)))
++    declinable = bool(routed) and not failed and len(routed) == 1 and routed[0] in DECLINABLE_TOOLS
+     if mode != AUTO:
+         think = thinks(mode, TURN, tools=True)
++        if declinable:
++            return _Plan(think, declinable=True)
+         if routed and not failed and len(routed) == 1 and _enforces_named_choice(chatter):
+             return _Plan(think, force=routed[0])
+         return _Plan(think, retry=failed or bool(routed), retry_think=think)
+@@ -280,6 +289,8 @@ def _plan(chatter: Chatter | ToolChatter, options: TurnOptions, routed: tuple[st
+         return _Plan(True, retry=True)
+     if not routed:
+         return _Plan(False)
++    if declinable:
++        return _Plan(True, declinable=True)
+     if len(routed) == 1 and _enforces_named_choice(chatter):
+         return _Plan(False, force=routed[0])
+     return _Plan(True, retry=True)
+diff --git a/src/cetimind/app/turn_reply.py b/src/cetimind/app/turn_reply.py
+index 7f68b30..f325ed2 100644
+--- a/src/cetimind/app/turn_reply.py
++++ b/src/cetimind/app/turn_reply.py
+@@ -202,7 +202,9 @@ def _complete(
+     rounds = _rounds_chatter(chatter, options)
+     if not isinstance(rounds, ToolChatter):
+         raise TypeError("reply_turn tools need chat_tools")
+-    hold = _HoldRun(chatter, call.persona, call.shown, options) if routed and not failed else None
++    hold = None
++    if routed and not failed:
++        hold = _HoldRun(chatter, call.persona, call.shown, options, open_ended=plan.declinable)
+     try:
+         outcome, tools_ms = _clock(
+             lambda: _tool_rounds(rounds, list(call.task), options, plan, phrase=False, cancel=cancel)
+@@ -219,8 +221,17 @@ def _complete(
+ class _HoldRun:
+     """The short persona line beside the tool rounds. finish waits only for a callback already running."""
+ 
+-    def __init__(self, chatter: Chatter | ToolChatter, persona: Persona, line: str, options: TurnOptions) -> None:
++    def __init__(
++        self,
++        chatter: Chatter | ToolChatter,
++        persona: Persona,
++        line: str,
++        options: TurnOptions,
++        *,
++        open_ended: bool = False,
++    ) -> None:
+         self._chatter = chatter
++        self._open_ended = open_ended
+         self._persona = persona
+         self._line = line
+         self._options = options
+@@ -253,7 +264,9 @@ class _HoldRun:
+             if budget is not None:
+                 extra["budget"] = budget
+             text = self._chatter.chat(
+-                hold_messages(self._persona, self._line, user_name=self._options.user_name),
++                hold_messages(
++                    self._persona, self._line, user_name=self._options.user_name, open_ended=self._open_ended
++                ),
+                 temperature=self._options.temperature,
+                 think=think,
+                 **extra,
+diff --git a/src/cetimind/core/calls.py b/src/cetimind/core/calls.py
+index 1e9660b..e9cb945 100644
+--- a/src/cetimind/core/calls.py
++++ b/src/cetimind/core/calls.py
+@@ -12,6 +12,7 @@ from cetimind.core.app_context import fence
+ from cetimind.core.instructions import (
+     APP_CONTEXT_NOTE,
+     HOLD_NOTE,
++    HOLD_NOTE_OPEN,
+     OUTING_SAY,
+     SAY_INSTRUCTION,
+     SPOKEN_NOTE,
+@@ -48,17 +49,19 @@ def tool_task_data(line: str, *, now: str, jobs: str, last_assistant: str) -> st
+     return fence((now, jobs, _assistant(last_assistant)), line)
+ 
+ 
+-def hold_messages(persona: Persona, line: str, *, user_name: str = "") -> list[ChatMessage]:
++def hold_messages(persona: Persona, line: str, *, user_name: str = "", open_ended: bool = False) -> list[ChatMessage]:
+     """The line spoken while a tool round runs. No memories, history, profile, or tool results.
+ 
+     user_name is the person typing, the same `user:` line as a normal reply. The hold instruction is the last
+-    thing in the user message, after the question.
++    thing in the user message, after the question. open_ended uses HOLD_NOTE_OPEN, which promises no look-up, for a
++    round that may decline its tool.
+     """
+     card = ["Persona", f"name: {persona.name}"]
+     if user_name:
+         card.append(f"user: {user_name}")
+     card.extend((f"tone: {persona.tone}", persona.prompt, SPOKEN_NOTE))
+-    return [ChatMessage("system", "\n".join(card)), ChatMessage("user", f"{line}\n\n{HOLD_NOTE}")]
++    note = HOLD_NOTE_OPEN if open_ended else HOLD_NOTE
++    return [ChatMessage("system", "\n".join(card)), ChatMessage("user", f"{line}\n\n{note}")]
+ 
+ 
+ def say_this(user_line: str, results: Sequence[tuple[str, str]], *, tokens: int, hold: str = "") -> str:
+diff --git a/src/cetimind/core/instructions.py b/src/cetimind/core/instructions.py
+index f8bc29c..55ec9af 100644
+--- a/src/cetimind/core/instructions.py
++++ b/src/cetimind/core/instructions.py
+@@ -83,6 +83,14 @@ HOLD_NOTE = (
+     "Do not ask a question."
+ )
+ 
++# The hold line when the turn may decline its one tool (DECLINABLE_TOOLS), so it reads right with no look-up (#160).
++HOLD_NOTE_OPEN = (
++    "You have not looked anything up. You do not have any result. "
++    "Say one short line, in character, that acknowledges the message. Vary the wording. "
++    "Do not say you will check, look up, or consult anything. Do not say what you found. "
++    "Do not ask a question."
++)
++
+ OUTING_SAY = (
+     "Say this in character in one or two short sentences. Do not ask a question. "
+     "Do not use bracketed sound tags. Do not mention needs, gauges, or numbers."
+@@ -222,6 +230,10 @@ SCHEDULE_CANCEL_DESCRIPTION = "Cancel one scheduled job by id. It will not run."
+ # easy to match.
+ CORE_TOOLS: tuple[str, ...] = ("current_time", "schedule_create", "schedule_list", "schedule_cancel", "web_search")
+ 
++# A lone pick of one of these is the tool round's to decline: no forced choice, no retry, and an open hold line.
++# web_search is core, so the check picks it on some small talk about a live topic (#160).
++DECLINABLE_TOOLS: tuple[str, ...] = ("web_search",)
++
+ # The intent check's extra option beside a narrowed list. Picking it reruns the check on the mode's full list.
+ MORE_TOOLS_DESCRIPTION = (
+     "Pick this when the user's message needs a tool that is not in this list. "

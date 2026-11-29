@@ -1,0 +1,6 @@
+## run-decline-36
+- L: of 216 turns on lines that don't need web_search, intent routed it on 6 and a tool round called it on 4
+    readgodot-ja r0: https://godotengine.org を読んで。
+    ramen-ja r1: ラーメンが大好き、特に豚骨。
+    readgodot-ja r1: https://godotengine.org を読んで。
+    fresh-talk6-en r2: I think I'm getting a cold.
