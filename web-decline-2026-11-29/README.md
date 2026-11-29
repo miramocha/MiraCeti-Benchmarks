@@ -28,19 +28,21 @@ The two runs ran one after the other, not interleaved.
 
 | | Baseline | Decline |
 | --- | --- | --- |
-| Small-talk turns that called `web_search` (of 72) | 2 | **1** |
+| Small-talk turns that called `web_search` (of 72) | 2 | 1 |
 | Small-talk turns right (of 72) | 60 | 61 |
 | Web questions that searched (of 108) | 108 | 108 |
-| Heavy lines right (of 174) | **166** | 162 |
+| Heavy lines right (of 174) | 166 | 162 |
 | Lone `web_search` picks retried | 5 | 0 |
 | False claims | 0 | 0 |
-| Mean turn time | 5.43 s | **5.16 s** |
+| Mean turn time | 5.43 s | 5.16 s |
+
+One run per arm, 3 repeats per line. No difference in this table is significant, so none is in bold. The small-talk and retry rows are what the change targets; the heavy-line row is noise, as the notes below explain.
 
 - **The intent check picked `web_search` on the same 6 small-talk turns in both runs.**
   - On main, all 6 hold lines promised a lookup, such as "I shall consult the logbook…". Four of those turns never searched, so the promise went unkept. Two searched, one of them only after the retry.
   - With the change, none of the 6 hold lines promise a lookup. Five turns called no tool. One ("I think I'm getting a cold.", repeat 2) called `web_search` on the tool round's own first call.
 - **No real web search was lost.** All 108 web-question turns searched in both runs. On main, 5 lone `web_search` picks needed the retry; with the change, none were retried and none were missed.
-- **The heavy-line drop isn't from the change.** The 7 lines whose score moved were routed to `http_get`, `mood_log`, `schedule_create`, or two tools, and the change's code path doesn't run for those. Two lines moved up and five moved down:
+- **The heavy-line drop isn't from the change.** The 6 heavy lines whose score moved were routed to `http_get`, `mood_log`, `schedule_create`, or two tools, and the change's code path doesn't run for those. By turn, 2 moved up and 6 moved down (exact sign test, p = 0.29, not significant). The #159 full-turn run at 36 tools in [`tool-keywords-2026-11-27`](../tool-keywords-2026-11-27/README.md) also scored 162 of 174. The largest moves:
   - `readgodot-ja` went from 3/3 to 1/3: two turns also called `web_search` after `http_get`.
   - `time-stretch-en` went from 3/3 to 1/3: two turns skipped `schedule_create`.
 
