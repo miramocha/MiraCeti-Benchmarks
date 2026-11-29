@@ -1,5 +1,5 @@
 ## run-turn-web-core-36
-- L: of 144 turns on lines that don't need web_search, intent routed it on 0 and a tool round called it on 2
+- L: of 144 turns on lines that don't need web_search, intent routed it on 0 and a tool round called it on 1
+    lol-ja r1: 笑、それめっちゃ面白い
+- LWIDE: of 144 turns on lines that don't need web_search, intent routed it on 0 and a tool round called it on 1
     readgodot-en r0: Read https://godotengine.org for me.
-    readgodot-ja r0: https://godotengine.org を読んで。
-- LWIDE: of 144 turns on lines that don't need web_search, intent routed it on 0 and a tool round called it on 0

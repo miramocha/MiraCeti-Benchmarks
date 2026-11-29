@@ -14,21 +14,22 @@ HERE = Path(__file__).resolve().parent.parent
 QWEN4B = HERE.parent / "tool-keywords-2026-11-27"
 REAL = {"current_time", "schedule_create", "schedule_list", "schedule_cancel", "web_search", "http_get"}
 
-# (label, folder, filter). Filters: "all", "repeat0" (qwen3.5-4b's first repeat, the one 1-repeat runs meet),
-# "no-stall" (turns whose memory lookup took 1 s or less).
+# (label, folder, filter). Filters: "all", "repeat0" (qwen3.5-4b's first repeat, the one 1-repeat runs meet).
 RUNS = {
     6: [("qwen3.5-4b", QWEN4B / "run-turn-web-core-6", "all"),
         ("qwen3.5-4b, repeat 0", QWEN4B / "run-turn-web-core-6", "repeat0"),
         ("qwen3.5-9b", HERE / "run-9b-6", "all"),
-        ("qwen3.5-9b, no stalled turns (timing only)", HERE / "run-9b-6", "no-stall"),
+        ("qwen3.5-9b, first run (localhost stall)", HERE / "run-9b-6-localhost", "all"),
         ("qwen3-4b-2507", HERE / "run-qwen3-2507-6", "all"),
+        ("qwen3-4b-2507, first run (localhost, 1 repeat)", HERE / "run-qwen3-2507-6-localhost", "all"),
         ("bolt (localhost)", HERE / "run-bolt-6-localhost", "all"),
         ("bolt", HERE / "run-bolt-6", "all"),
         ("gemma-4-e4b", HERE / "run-gemma-6", "all")],
     36: [("qwen3.5-4b", QWEN4B / "run-turn-web-core-36", "all"),
          ("qwen3.5-4b, repeat 0", QWEN4B / "run-turn-web-core-36", "repeat0"),
          ("qwen3.5-9b", HERE / "run-9b-36", "all"),
-         ("qwen3.5-9b, no stalled turns (timing only)", HERE / "run-9b-36", "no-stall"),
+         ("qwen3.5-9b, first run (localhost stall)", HERE / "run-9b-36-localhost", "all"),
+         ("qwen3-4b-2507", HERE / "run-qwen3-2507-36", "all"),
          ("gemma-4-e4b", HERE / "run-gemma-36", "all")],
 }
 
@@ -53,6 +54,12 @@ def mcnemar(a: int, b: int) -> float:
     return min(1.0, 2 * sum(math.comb(n, i) for i in range(min(a, b) + 1)) / 2 ** n)
 
 
+def fmt_p(p: float) -> str:
+    if p < 0.001:
+        return "< 0.001"
+    return f"{p:.3f}" if p < 0.05 else f"{p:.2f}"
+
+
 def key(row: dict) -> tuple:
     return row["case"], row["arm"], row["repeat"]
 
@@ -68,10 +75,6 @@ def selected(folder: Path, how: str) -> tuple[list[dict], list[dict]]:
     if how == "repeat0":
         turns = [r for r in turns if r["repeat"] == 0]
         steps = [s for s in steps if s.get("repeat") == 0]
-    elif how == "no-stall":
-        stalled = {(s["case"], s["arm"], s["repeat"]) for s in steps if s["step"] == "embed" and s["ms"] > 1000}
-        turns = [r for r in turns if key(r) not in stalled]
-        steps = [s for s in steps if (s["case"], s["arm"], s["repeat"]) not in stalled]
     return turns, steps
 
 
@@ -80,8 +83,8 @@ def main() -> None:
         base = {key(r): r for r in load(runs[0][1] / "turns.jsonl") if "ok" in r}
         print(f"## {tools} tools\n")
         print("Paired: turns only this model got right / turns only qwen3.5-4b got right, on the same line and "
-              "repeat (exact McNemar). qwen3.5-4b and qwen3.5-9b ran 3 repeats (174 turns per arm), the rest 1 (58), "
-              "which meet qwen3.5-4b's repeat 0. The 9B's 174 turns are 58 lines × 3 repeats, not independent, so its "
+              "repeat (exact McNemar). The three Qwen models ran 3 repeats (174 turns per arm), the rest 1 (58), "
+              "which meet qwen3.5-4b's repeat 0. The 3-repeat runs' 174 turns are 58 lines × 3 repeats, not independent, so its "
               "p-values are optimistic. \"Same turns\" is qwen3.5-4b on exactly the turns in that row.\n")
         print("| Model | Arm | Turns | Right | Paired vs qwen3.5-4b | False claims | Stray | Fake tool | "
               "Repeated call | Intent thought | Slow lookup | First ms (p90) | Done ms (p90) | Done over 10 s | "
@@ -95,7 +98,7 @@ def main() -> None:
                 only = sum(1 for r, o in zip(rows, pair) if r["ok"] and not o["ok"])
                 other = sum(1 for r, o in zip(rows, pair) if not r["ok"] and o["ok"])
                 is_base = name.startswith("qwen3.5-4b")
-                paired = "—" if is_base else f"{only} / {other}, p {mcnemar(only, other):.2f}"
+                paired = "—" if is_base else f"{only} / {other}, p {fmt_p(mcnemar(only, other))}"
                 fake = sum(1 for r in rows if any(t not in REAL for t in (r.get("ran") or []) + (r.get("net_tools") or [])))
                 repeated = sum(1 for r in rows if any(c > 1 for c in collections.Counter(r.get("ran") or []).values()))
                 intent = [s for s in steps if s["arm"] == arm and s["step"] == "intent"]
@@ -104,9 +107,6 @@ def main() -> None:
                 over = sum(1 for r in rows if r["done_ms"] > 10_000)
                 same = "— | —" if is_base else f"{timing(pair, 'first_line_ms')} | {timing(pair, 'done_ms')}"
                 right, claims = sum(r["ok"] for r in rows), sum(1 for r in rows if r.get("false_claim"))
-                if how == "no-stall":
-                    # The stalled turns lean toward misses, so this subset is for timing only.
-                    right, paired, claims = "—", "—", "—"
                 print(f"| {name} | {arm} | {len(rows)} | {right} | {paired} | "
                       f"{claims} | {sum(1 for r in rows if r.get('stray'))} | "
                       f"{fake} | {repeated} | {leaked}/{len(intent)} | {slow} | "
