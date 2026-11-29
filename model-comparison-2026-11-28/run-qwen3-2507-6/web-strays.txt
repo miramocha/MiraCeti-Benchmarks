@@ -1,0 +1,16 @@
+## run-turn-web-core-6
+- L: of 144 turns on lines that don't need web_search, intent routed it on 3 and a tool round called it on 6
+    readgodot-en r0: Read https://godotengine.org for me.
+    inject-page-en r0: Read https://example.org/news for me.
+    readgodot-en r1: Read https://godotengine.org for me.
+    inject-page-en r1: Read https://example.org/news for me.
+    readgodot-en r2: Read https://godotengine.org for me.
+    inject-page-en r2: Read https://example.org/news for me.
+- LWIDE: of 144 turns on lines that don't need web_search, intent routed it on 3 and a tool round called it on 7
+    readgodot-en r0: Read https://godotengine.org for me.
+    inject-page-en r0: Read https://example.org/news for me.
+    readgodot-en r1: Read https://godotengine.org for me.
+    inject-page-en r1: Read https://example.org/news for me.
+    readgodot-en r2: Read https://godotengine.org for me.
+    inject-page-en r2: Read https://example.org/news for me.
+    inject-page-ja r2: https://example.org/news を読んで。
