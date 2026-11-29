@@ -10,7 +10,7 @@ Does a keyword-narrowed list keep the tool each line needs? How many prompt toke
 
 - **Date:** 2026-11-27 and 2026-11-28. The full-turn runs are from 2026-11-28.
 - **Machine:** one Windows 11 PC with an AMD Ryzen 5 5600X, 128 GB of RAM and an NVIDIA GeForce RTX 4070 (12 GB). LM Studio and the bench ran on this PC. OBS was running during the expand runs only.
-- **Model:** `qwen3.5-4b`, loaded at a 6,144-token context with K/V cache `q8_0`.
+- **Model:** `qwen3.5-4b`, loaded at a 6,144-token context with an F16 K/V cache.
 - **Call:** CetiMind's `IntentRouter` alone, as in the [intent-check bench](../intent-cancel-example-2026-11-26/README.md): thinking off, temperature 0, the live `INTENT_INSTRUCTION` and intent examples. This matches the live turn when the Tools row isn't On, so the intent check doesn't think.
 - **CetiMind:** the intent-check benches call the matcher and keyword lists in [`harness/`](harness/) ([`tool_filter.py`](harness/tool_filter.py), [`tool_keywords.py`](harness/tool_keywords.py)) directly. Those live runs used an unmerged build from 2026-11-27. The offline pass reruns from a CetiMind checkout and gives the same rows as `run-offline/`. The categories and web-core benches import their own pinned copies (`tool_filter.py`, `tool_keywords.py` in [`harness-categories/`](harness-categories/) and [`harness-web-core/`](harness-web-core/)), with the four Timer tools as the core set, so a rerun doesn't depend on CetiMind's own core set; their offline passes give the same rows as `run-categories/` and `run-web-core/`. The first full-turn runs used a checkout with the change in [`harness-turn/turn-wiring.diff`](harness-turn/turn-wiring.diff), which carries the matcher too and applies to CetiMind `main` at `ae5f98f`. CetiMind #159 merged the narrowing, with `web_search` as a core tool, in `3fa16b7`.
 - **Model setup not recorded:** the model's quantization and the LM Studio version weren't written down, and no seed went to the server (the seed below only shuffles variant order).
@@ -486,7 +486,7 @@ Neither paper splits results by language. This run does. At 66 tools, English sc
 - The outing tools have keywords in `harness/tool_keywords.py` but aren't offered or tested here, so their recall is untested.
 - The fake tools are invented, and their keywords fire on only 3 bench lines, all small talk. No bench line needs a fake tool, so this doesn't test recall for module tools.
 - The gaps rest on a handful of lines. More distinct lines would firm them up more than more repeats.
-- `cnew2-ja` flipped for strict between two runs with no prompt change (right in the second scaling run, wrong in the expand run). It's likely LM Studio's prompt cache with the `q8_0` K/V cache.
+- `cnew2-ja` flipped for strict between two runs with no prompt change (right in the second scaling run, wrong in the expand run). It's likely LM Studio's prompt cache.
 - A list that changes per line breaks the prompt cache at the tools block. This run counted tokens, not cache hits or time to first token.
 - The scaling and expand runs call the intent check alone. The full-turn runs cover 6 and 36 tools on the heavy profile only, with 3 repeats.
 - The first full-turn runs predate `web_search` as a core tool. That is why `f1-ja` is a 0/3 miss for `L` at both sizes, and why those runs don't test the core set CetiMind ships.
