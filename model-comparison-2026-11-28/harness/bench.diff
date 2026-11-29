@@ -1,0 +1,11 @@
+--- harness-turn-web-core/bench.py
++++ harness/bench.py
+@@ -67,7 +67,7 @@
+ from cetimind.llm.client import LlmClient  # noqa: E402
+ from cetimind.memory.store import Store  # noqa: E402
+ 
+-MODEL = "qwen3.5-4b"
++MODEL = "google/gemma-4-e4b"
+ EMBED_MODEL = "nomic-embed-text-v1.5"
+ EMBED_DIM = 768
+ # The live settings on 2026-11-26, pinned. tool_model and judge_model are empty, so one model does everything.

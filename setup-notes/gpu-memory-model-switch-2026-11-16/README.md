@@ -19,6 +19,7 @@ The same data is in CetiMind #79 as experiments 16 and 17.
   1. **Card nearly full:** context 8192, flash attention on, no K/V quantization.
   2. **After freeing GPU memory:** other apps closed, same settings.
   3. **After K/V q8_0 and context 6144:** one reload of both chat models changed both settings at once.
+- **K/V cache elsewhere:** `q8_0` was a test setting for this note only. Every other run in this repo loaded its models with an F16 K/V cache.
 - **CetiMind:** branch `feat/tool-model-77` (merged as `75f69b3`).
 
 ## Method

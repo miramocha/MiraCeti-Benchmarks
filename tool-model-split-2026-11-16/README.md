@@ -19,7 +19,7 @@ The same data is in CetiMind #79 as experiments 13 and 14.
   - `nvidia/nemotron-3-nano-4b`, GGUF `Q4_K_M`.
   - `text-embedding-nomic-embed-text-v1.5`, `Q4_K_M`.
 - **LM Studio load settings,** for both chat models:
-  - Context 6144, flash attention on, K and V cache quantization `q8_0`, `parallel` 4.
+  - Context 6144, flash attention on, K and V cache F16, `parallel` 4.
   - Each model's capability probe: thinking switch `reasoning_effort`, tools yes, named `tool_choice` not enforced.
 - **CetiMind:** branch `feat/tool-model-77`, `551a62c` to `569ff09` (merged as `75f69b3`). Question 2's rows need `569ff09`, where the intent check runs in every thinking mode.
 - **Turn settings:**
