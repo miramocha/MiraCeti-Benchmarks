@@ -1,0 +1,75 @@
+diff --git a/src/cetimind/app/turn.py b/src/cetimind/app/turn.py
+index 90724c7..fcb87e2 100644
+--- a/src/cetimind/app/turn.py
++++ b/src/cetimind/app/turn.py
+@@ -176,7 +176,8 @@ def reply_turn(chatter: Chatter | ToolChatter, persona: Persona, text: str, opti
+         ),
+     )
+     reply = outcome.text
+-    missed = bool(routed) and not failed and not outcome.uses
++    # A declinable plan may leave its one tool unused on purpose. That reply is not a miss.
++    missed = bool(routed) and not failed and not outcome.uses and not plan.declinable
+     pending = PendingTurn(
+         memory,
+         safe,
+@@ -194,7 +195,9 @@ def reply_turn(chatter: Chatter | ToolChatter, persona: Persona, text: str, opti
+         images=options.images,
+     )
+     net = None
+-    if options.net is not None and routed is not None and not failed and not outcome.uses and not outcome.hold:
++    # A declined lone web_search is the intended result, so the miss check does not add it back (#160).
++    checked = routed is not None and not failed and not plan.declinable
++    if options.net is not None and checked and not outcome.uses and not outcome.hold:
+         net = NetCandidate(task, shown, reply, options, task_clean, routed, persona, voice)
+     return Reply(reply, pending, report, net, outcome.hold)
+ 
+diff --git a/src/cetimind/app/turn_context.py b/src/cetimind/app/turn_context.py
+index df7d990..7318c7d 100644
+--- a/src/cetimind/app/turn_context.py
++++ b/src/cetimind/app/turn_context.py
+@@ -269,10 +269,10 @@ def _plan(chatter: Chatter | ToolChatter, options: TurnOptions, routed: tuple[st
+     the turn has one tool. Otherwise a chosen tool thinks, and a reply that skips the call is retried once.
+ 
+     With a check in on or off, the mode decides every call, the retry included, and the check still picks the tools,
+-    forces a lone tool, allows the retry, and feeds the safety net.
++    forces a lone tool, allows the retry, and feeds the safety net, except for a declinable pick.
+ 
+     A lone tool in DECLINABLE_TOOLS is never forced or retried, so the round can decline a false pick (#160). It
+-    thinks as an unforced chosen tool does.
++    thinks as an unforced chosen tool does, and the miss check leaves a declined pick alone.
+     """
+     mode = _tool_mode(options) if options.tools else options.thinking
+     if routed is None:
+diff --git a/src/cetimind/app/turn_reply.py b/src/cetimind/app/turn_reply.py
+index f325ed2..efda9f3 100644
+--- a/src/cetimind/app/turn_reply.py
++++ b/src/cetimind/app/turn_reply.py
+@@ -373,11 +373,13 @@ def _held_answer(
+ ) -> tuple[str, tuple[ToolUse, ...]]:
+     """The persona line, or the miss-check follow-up when a hold was delivered and nothing ran.
+ 
++    A declinable plan skips the check: its round declined the one tool on purpose, so nothing adds it back.
++
+     The persona line is built first because the check reads it. A yes throws that line away. The check is not
+     written here. finish_turn stores whichever line is kept, after the user line. A cancel, or a line already
+     queued, keeps the persona line so this turn does not block the next one.
+     """
+-    if not delivered or failed or options.net is None:
++    if not delivered or failed or options.net is None or plan.declinable:
+         return persona_text, ()
+     waiting = options.waiting if options.waiting is not None else (lambda: False)
+     candidate = NetCandidate(
+diff --git a/src/cetimind/app/turn_types.py b/src/cetimind/app/turn_types.py
+index 5df0deb..44fac24 100644
+--- a/src/cetimind/app/turn_types.py
++++ b/src/cetimind/app/turn_types.py
+@@ -219,7 +219,8 @@ class PendingTurn:
+     speech_tags: tuple[str, ...] = ()
+     continues: bool = False
+     outing: bool = False
+-    # True when the check chose a tool and no tool ran. The reply then says nothing lasting about the persona.
++    # True when a chosen tool went unused and the plan did not allow declining it.
++    # The reply then says nothing lasting about the persona.
+     missed_tool: bool = False
+     # The short line spoken while tools ran. Stored ahead of the answer. Empty when none was delivered.
+     hold: str = ""
