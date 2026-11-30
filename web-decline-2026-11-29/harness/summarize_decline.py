@@ -1,6 +1,6 @@
 """Counts for the #160 bench from turns.jsonl: searches on held-out small talk and web lines, and the heavy lines.
 
-Usage: python summarize_160.py RUN_DIR [RUN_DIR ...]
+Usage: python summarize_decline.py RUN_DIR [RUN_DIR ...]
 """
 
 from __future__ import annotations
