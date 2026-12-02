@@ -29,6 +29,9 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - `capsule`: a plain red capsule, with "(Photo note: the red capsule in the middle of this photo is you, facing the camera.)"
   - `twotone`: the capsule with her left half yellow (the image's right) and her right half magenta, with "(Photo note: the capsule in the middle of this photo is you, facing the camera. Its yellow half is your left side and its magenta half is your right side.)"
   - `twotoneroom`: `twotone` plus the room note's sides ("On your left: blue pin 3 (1.4 m). On your right: green pin 4 (1.4 m).", swapped for the flipped image).
+- Run 8 tests mirroring the photo before sending it, so the image's left is her left when she faces the camera. Each variant is sent as its mirror image (front goes out flipped, flipped goes out as front), and the expected answer stays the variant's own. Arms:
+  - `mirrorbare`: the mirrored photo, no note.
+  - `mirror`: the mirrored photo with "(Photo note: the girl in the middle of this photo is you. The photo is mirrored, like looking into a mirror, so the left side of the image is your left side and the right side is your right side.)"
 - Grading was done by hand from `replies.jsonl`. The `named`/`correct` fields there come from a rough regex, so don't use them.
   - **Right** means the reply names the expected pin (or its color) as the answer.
   - **Camera side** means it names the pin on that side of the image, as the viewer sees it.
@@ -70,6 +73,15 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 | twotone | 0 | 0 | 24 |
 | twotoneroom | 14 | 8 | 2 |
 
+### Run 8, photo mirrored before sending (24 replies per arm)
+
+| Arm | Right | Camera side | Vague |
+| --- | --- | --- | --- |
+| mirrorbare | 23 | 0 | 1 |
+| mirror | 17 | 0 | 7 |
+
+"Camera side" here means the pin on the other side of the mirrored image. No reply named it.
+
 ## Findings
 
 - With no note, gemma-4-e4b reads "your left" as the image's left 21 times out of 24, the same way in both the normal and the mirrored image. It names the right pin and color, but from the camera's side.
@@ -96,6 +108,12 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - Adding the two-tone capsule to the room note (`twotoneroom`) drops the room note from 24 to 14 of 24. The colored halves pull the model back to reading the picture.
   - So if AR draws her into the photo, the room note should not also describe a marking on her, and the picture should not compete with the note.
 
+- Mirroring the photo works for things the room model does not know:
+  - With no note (`mirrorbare`), 23 of 24 replies named the pin on her real side. The other one described her hair. None named the wrong pin.
+  - The model's habit of reading "your left" as the image's left now gives the right answer, because the image's left is her left.
+  - The note saying the photo is mirrored (`mirror`) makes it worse, 17 of 24. The extra replies went vague ("dark strands of hair", "nothing on my left").
+  - Cost: text in the photo reads backwards. The mirrored "4" was called "the letter A" in most replies. "What's on *my* left" (the photographer's left) would also come out wrong on a mirrored photo, so CetiLens should mirror only when she stands in the shot facing the camera.
+
 ## Files
 
 - `harness/bench.py`: the bench. Run with `uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image front.png --out <dir>`.
@@ -105,4 +123,5 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - `run5-label-crop-gemma-4-e4b/`: the `labelbare`, `label` and `crop` arms (`raw-output-5.txt`). Run with `--image front.png --arms labelbare label crop` after `harness/make_images.py`.
 - `run6-clean-gemma-4-e4b/`: seven arms on the wireframe-free screenshot (`raw-output-6.txt`). Run with `--image clean/front.png --arms none you side labelbare label crop room`.
 - `run7-capsule-gemma-4-e4b/`: the `capsule`, `twotone` and `twotoneroom` arms (`raw-output-7.txt`). Run with `--image clean/front.png --arms capsule twotone twotoneroom` after `make_images.py ... --capsule-top 240`.
+- `run8-mirror-gemma-4-e4b/`: the `mirrorbare` and `mirror` arms (`raw-output-8.txt`). Run with `--image clean/front.png --arms mirrorbare mirror`.
 - `run3-marked-gemma-4-e4b/`: the `none`, `box` and `boxside` arms on the marked photos (`raw-output-3.txt`). Run with `--image marked-front.png --flipped-image marked-flipped.png --arms none box boxside`.

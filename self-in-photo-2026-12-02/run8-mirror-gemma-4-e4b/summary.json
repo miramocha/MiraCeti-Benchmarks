@@ -1,0 +1,64 @@
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "mirrorbare": {
+    "correct": "23/24",
+    "front_left": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "front_right": {
+      "correct": "5/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    }
+  },
+  "mirror": {
+    "correct": "18/24",
+    "front_left": {
+      "correct": "5/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "5/6",
+      "named": {
+        "neither": 1,
+        "pin4": 5
+      }
+    },
+    "flipped_left": {
+      "correct": "3/6",
+      "named": {
+        "neither": 3,
+        "pin4": 3
+      }
+    },
+    "flipped_right": {
+      "correct": "5/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    }
+  }
+}

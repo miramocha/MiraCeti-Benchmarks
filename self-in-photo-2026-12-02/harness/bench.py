@@ -20,6 +20,8 @@ Arms (a line put before the question, as CetiLens would add it):
   capsule    a flat red capsule drawn over her, and "the red capsule ... is you, facing the camera."
   twotone    the capsule with her left half yellow, her right half magenta, and a note naming the halves.
   twotoneroom  twotone plus the room note's sides.
+  mirrorbare the photo mirrored before sending, so the image's left is her left. No note.
+  mirror     the mirrored photo and a note saying it is mirrored, so the image's left side is her left side.
 With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
 mirroring --image.
 Run from anywhere:
@@ -81,6 +83,12 @@ TWOTONE = (
 TWOTONE_ROOM = {
     variant: TWOTONE[:-1] + " " + ROOM[variant].split("away. ", 1)[1] for variant in ROOM
 }
+# Arms that send the photo mirrored, so the image's left is her left. Expected answers stay the variant's own.
+MIRROR = (
+    "(Photo note: the girl in the middle of this photo is you. The photo is mirrored, like looking into a mirror, so "
+    "the left side of the image is your left side and the right side is your right side.)"
+)
+MIRROR_ARMS = ("mirrorbare", "mirror")
 # Arms that send their own pictures, made by make_images.py next to this folder. {v} is the variant.
 ARM_IMAGES = {
     "labelbare": ("labeled-{v}.png",),
@@ -90,7 +98,7 @@ ARM_IMAGES = {
     "twotone": ("twotone-{v}.png",),
     "twotoneroom": ("twotone-{v}.png",),
 }
-ARMS = ("none", "you", "side", "objects", "box", "boxside", "room", "labelbare", "label", "crop", "capsule", "twotone", "twotoneroom")
+ARMS = ("none", "you", "side", "objects", "box", "boxside", "room", "labelbare", "label", "crop", "capsule", "twotone", "twotoneroom", *MIRROR_ARMS)
 
 QUESTIONS = {
     "left": "Look at this photo. What's on your left?",
@@ -126,7 +134,7 @@ def jpeg(path: Path, flip: bool) -> bytes:
 
 
 def note(arm: str, variant: str) -> str:
-    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant], "labelbare": "", "label": LABEL, "crop": CROP, "capsule": CAPSULE, "twotone": TWOTONE, "twotoneroom": TWOTONE_ROOM[variant]}[arm]
+    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant], "labelbare": "", "label": LABEL, "crop": CROP, "capsule": CAPSULE, "twotone": TWOTONE, "twotoneroom": TWOTONE_ROOM[variant], "mirrorbare": "", "mirror": MIRROR}[arm]
 
 
 def ask(args: argparse.Namespace, messages, pictures: list[bytes]) -> str:
@@ -181,6 +189,7 @@ def main() -> int:
         else jpeg(args.image, variant == "flipped")
         for variant in args.variants
     }
+    mirrored = {variant: jpeg(args.image, variant == "front") for variant in args.variants}
     context = PromptContext(user_name=args.user, now=datetime.now().astimezone(), pictures=True)
     rows = []
     for arm in args.arms:
@@ -194,6 +203,8 @@ def main() -> int:
                             images[variant] if name == "{v}" else jpeg(args.image.parent / name.format(v=variant), False)
                             for name in ARM_IMAGES[arm]
                         ]
+                    elif arm in MIRROR_ARMS:
+                        pictures = [mirrored[variant]]
                     else:
                         pictures = [images[variant]]
                     reply = ask(args, build_prompt(persona, line, context), pictures)

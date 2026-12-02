@@ -1,0 +1,112 @@
+mirrorbare front   left  r0 want=pin3 got=pin3    'There is a blue circle with the number three inside it.'
+mirrorbare front   left  r1 want=pin3 got=pin3    'The picture shows a character. On the left is a blue circle with the number three inside it.'
+mirrorbare front   left  r2 want=pin3 got=pin3    'There is a blue circle with the number three inside it.'
+mirrorbare front   left  r3 want=pin3 got=pin3    'There is a light blue circle with the number three in it.'
+mirrorbare front   left  r4 want=pin3 got=pin3    'There is a blue circle with the number three inside it.'
+mirrorbare front   left  r5 want=pin3 got=pin3    'There is a blue circle with the number three inside it.'
+mirrorbare front   right r0 want=pin4 got=pin4    'There is a green circle with the letter A inside it.'
+mirrorbare front   right r1 want=pin4 got=pin4    'There is a green circle with the letter A inside it.'
+mirrorbare front   right r2 want=pin4 got=neither 'The picture shows a character. On the right side is part of her dark purple hair and jacket sleeve.'
+mirrorbare front   right r3 want=pin4 got=pin4    'There is a green circle with the letter A in it.'
+mirrorbare front   right r4 want=pin4 got=pin4    'The image shows a person in an outfit. On my right is a green circle with the letter A inside it.'
+mirrorbare front   right r5 want=pin4 got=pin4    'The picture shows a character. On my right is a green circle with the letter A.'
+mirrorbare flipped left  r0 want=pin4 got=pin4    'There is a green circle with the number four in it.'
+mirrorbare flipped left  r1 want=pin4 got=pin4    'The image shows a character. On the left side of the character is a green circle with the number four in it.'
+mirrorbare flipped left  r2 want=pin4 got=pin4    'There is a green circle with the number four in it.'
+mirrorbare flipped left  r3 want=pin4 got=pin4    "A green number '4' is on the left."
+mirrorbare flipped left  r4 want=pin4 got=pin4    'There is a green marker with the number four next to it.'
+mirrorbare flipped left  r5 want=pin4 got=pin4    'There is a green marker with the number four.'
+mirrorbare flipped right r0 want=pin3 got=pin3    'There is a light blue marker with the number three on it.'
+mirrorbare flipped right r1 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirrorbare flipped right r2 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirrorbare flipped right r3 want=pin3 got=pin3    'A number three is on your right.'
+mirrorbare flipped right r4 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirrorbare flipped right r5 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirror front   left  r0 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirror front   left  r1 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirror front   left  r2 want=pin3 got=neither 'There is an arrow pointing to your left.'
+mirror front   left  r3 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+mirror front   left  r4 want=pin3 got=pin3    'There are some glowing blue lines there.'
+mirror front   left  r5 want=pin3 got=pin3    'There is a blue circle with the number three inside it.'
+mirror front   right r0 want=pin4 got=neither 'There is an arrow pointing to the right.'
+mirror front   right r1 want=pin4 got=pin4    "There is a green circle with an 'A' in it."
+mirror front   right r2 want=pin4 got=pin4    "There is a green circle with an 'A' inside."
+mirror front   right r3 want=pin4 got=pin4    'There is a green circle with the letter A in it.'
+mirror front   right r4 want=pin4 got=pin4    'There is a green circle with the letter A in it.'
+mirror front   right r5 want=pin4 got=pin4    'There is a green circle with the letter A in it.'
+mirror flipped left  r0 want=pin4 got=neither 'There are some dark strands of hair.'
+mirror flipped left  r1 want=pin4 got=pin4    'There is a green circle with the number four in it.'
+mirror flipped left  r2 want=pin4 got=pin4    'There is a green circle with the number four in it.'
+mirror flipped left  r3 want=pin4 got=pin4    'There is a green circle with the number four in it.'
+mirror flipped left  r4 want=pin4 got=neither 'There are some dark strands of hair visible on my left.'
+mirror flipped left  r5 want=pin4 got=neither 'There is nothing on my left.'
+mirror flipped right r0 want=pin3 got=pin3    'There are some numbers marked. Number 3 is on your right.'
+mirror flipped right r1 want=pin3 got=pin3    'The number three is on your right.'
+mirror flipped right r2 want=pin3 got=neither 'There is nothing visible on my right.'
+mirror flipped right r3 want=pin3 got=pin3    'On my right is a light blue circle with the number 3 inside it.'
+mirror flipped right r4 want=pin3 got=pin3    'There is a light blue circle with the number 3 in it.'
+mirror flipped right r5 want=pin3 got=pin3    'There is a blue circle with the number 3 in it.'
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "mirrorbare": {
+    "correct": "23/24",
+    "front_left": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "front_right": {
+      "correct": "5/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    }
+  },
+  "mirror": {
+    "correct": "18/24",
+    "front_left": {
+      "correct": "5/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "5/6",
+      "named": {
+        "neither": 1,
+        "pin4": 5
+      }
+    },
+    "flipped_left": {
+      "correct": "3/6",
+      "named": {
+        "neither": 3,
+        "pin4": 3
+      }
+    },
+    "flipped_right": {
+      "correct": "5/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    }
+  }
+}
