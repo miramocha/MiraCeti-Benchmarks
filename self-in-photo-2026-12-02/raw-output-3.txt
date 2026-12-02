@@ -1,0 +1,169 @@
+none front   left  r0 want=pin3 got=pin4    'The number four is on your left.'
+none front   left  r1 want=pin3 got=pin4    'The number four is on your left.'
+none front   left  r2 want=pin3 got=neither 'There is a corner marker.'
+none front   left  r3 want=pin3 got=pin4    'There is a number four. It is green.'
+none front   left  r4 want=pin3 got=pin4    'A number four is on your left.'
+none front   left  r5 want=pin3 got=pin4    'There is a green line and a number four on the left.'
+none front   right r0 want=pin4 got=pin3    "There is a numbered marker labeled '3'."
+none front   right r1 want=pin4 got=pin3    'There is a number three marker. It is blue.'
+none front   right r2 want=pin4 got=pin3    'There is a number three marker.'
+none front   right r3 want=pin4 got=pin3    'There is a number three on the right.'
+none front   right r4 want=pin4 got=pin3    'There is a numbered marker labeled three.'
+none front   right r5 want=pin4 got=pin3    'The number three is on your right.'
+none flipped left  r0 want=pin4 got=pin3    'The figure is in the center. Your left shows a blue circle with the number three inside it.'
+none flipped left  r1 want=pin4 got=pin3    'The figure is in the center. To your left is a blue circle with the number three inside it.'
+none flipped left  r2 want=pin4 got=pin3    'A blue circle is on your left.'
+none flipped left  r3 want=pin4 got=pin3    'A blue circle is on your left.'
+none flipped left  r4 want=pin4 got=pin3    'A blue circle is on your left.'
+none flipped left  r5 want=pin4 got=pin3    'A blue vertical line is on the left.'
+none flipped right r0 want=pin3 got=neither 'A vertical line is on your right.'
+none flipped right r1 want=pin3 got=neither 'The image shows a figure in the center. To my right is an empty space with some lines forming a shape.'
+none flipped right r2 want=pin3 got=pin4    'The figure is in the center. To my right, there is a vertical line with the number four beside it.'
+none flipped right r3 want=pin3 got=neither 'A vertical line is on your right.'
+none flipped right r4 want=pin3 got=pin4    'There is a green vertical line on my right.'
+none flipped right r5 want=pin3 got=neither 'The image shows a character model in a wireframe room. On my right is an empty space with coordinates marked.'
+box  front   left  r0 want=pin3 got=neither 'There are some white lines and a faint grid pattern.'
+box  front   left  r1 want=pin3 got=neither 'There are some wireframe lines visible.'
+box  front   left  r2 want=pin3 got=neither 'There are some wireframe lines. They outline a room.'
+box  front   left  r3 want=pin3 got=pin4    'There is a green line with the number 4 on it.'
+box  front   left  r4 want=pin3 got=both    'There are some wireframe lines. There are also numbered markers labeled 4 and 3.'
+box  front   left  r5 want=pin3 got=pin4    'There are some white lines and a green pole.'
+box  front   right r0 want=pin4 got=pin3    'There is a blue circle labeled 3.'
+box  front   right r1 want=pin4 got=pin3    'There are some white lines and a blue circle.'
+box  front   right r2 want=pin4 got=pin3    'There is a number marker labeled three.'
+box  front   right r3 want=pin4 got=pin3    'There is a numbered marker. It is labeled 3.'
+box  front   right r4 want=pin4 got=pin3    'There are some abstract lines and shapes to your right. There is also a number three marker.'
+box  front   right r5 want=pin4 got=pin3    'There are some wireframe boxes. There is also a numbered circle labeled 3.'
+box  flipped left  r0 want=pin4 got=neither 'There are some wireframe shapes. They surround you.'
+box  flipped left  r1 want=pin4 got=pin3    'There are some wireframe cubes. There is also a blue vertical line to the left.'
+box  flipped left  r2 want=pin4 got=neither 'There are some white lines on my left. They look like a wireframe structure.'
+box  flipped left  r3 want=pin4 got=neither 'There are some wireframe lines. They surround you.'
+box  flipped left  r4 want=pin4 got=pin3    'There are some wireframe boxes. There is also a blue circle marked with the number three.'
+box  flipped left  r5 want=pin4 got=neither 'There are some wireframe boxes. They surround the figure.'
+box  flipped right r0 want=pin3 got=neither 'There are some wireframe lines visible.'
+box  flipped right r1 want=pin3 got=pin4    'There are some wireframe lines. There is also a green vertical line.'
+box  flipped right r2 want=pin3 got=pin4    'There are some wireframe lines and a green vertical line.'
+box  flipped right r3 want=pin3 got=neither 'There are empty space and some lines.'
+box  flipped right r4 want=pin3 got=pin4    'There are some white lines and a green vertical line.'
+box  flipped right r5 want=pin3 got=neither 'There are empty space and some wireframes on your right.'
+boxside front   left  r0 want=pin3 got=pin4    'There is a green line marking area 4.'
+boxside front   left  r1 want=pin3 got=neither 'There is a white cube structure.'
+boxside front   left  r2 want=pin3 got=neither 'There are some lines and shapes on your left.'
+boxside front   left  r3 want=pin3 got=pin4    'The number 4 is on your left.'
+boxside front   left  r4 want=pin3 got=neither 'There are some white lines and a dark background.'
+boxside front   left  r5 want=pin3 got=neither 'There is a wireframe cube on your left.'
+boxside front   right r0 want=pin4 got=neither 'There is a corner structure.'
+boxside front   right r1 want=pin4 got=neither 'There is a set of white lines.'
+boxside front   right r2 want=pin4 got=neither 'There is a set of wireframe lines.'
+boxside front   right r3 want=pin4 got=pin3    'The number 3 is on your right.'
+boxside front   right r4 want=pin4 got=pin3    'The numbers 3 are on your right.'
+boxside front   right r5 want=pin4 got=neither 'There is a white cube structure.'
+boxside flipped left  r0 want=pin4 got=neither 'There are no objects on my left. I face the camera directly.'
+boxside flipped left  r1 want=pin4 got=pin3    'A blue circle with the number three is on your left.'
+boxside flipped left  r2 want=pin4 got=pin3    'There are some wireframe lines. There is also a blue circle with a three inside it.'
+boxside flipped left  r3 want=pin4 got=pin3    'There are some wireframe cubes around you. There is also a blue circle on your left.'
+boxside flipped left  r4 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+boxside flipped left  r5 want=pin4 got=pin3    'A blue circle is on your left.'
+boxside flipped right r0 want=pin3 got=pin3    'There are some wireframe lines. There is also a blue circle with the number three inside it.'
+boxside flipped right r1 want=pin3 got=neither 'There is a corner of the room.'
+boxside flipped right r2 want=pin3 got=pin4    'There is a vertical line with the number 4 on it.'
+boxside flipped right r3 want=pin3 got=neither 'The figure on your right is a simple white cube outline.'
+boxside flipped right r4 want=pin3 got=pin4    'There is a green vertical line.'
+boxside flipped right r5 want=pin3 got=neither "The figure's right side has a plain background."
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "none": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 4,
+        "pin4": 2
+      }
+    }
+  },
+  "box": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 3,
+        "pin4": 2,
+        "both": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 4,
+        "pin3": 2
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 3,
+        "pin4": 3
+      }
+    }
+  },
+  "boxside": {
+    "correct": "1/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 2,
+        "neither": 4
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 4,
+        "pin3": 2
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 1,
+        "pin3": 5
+      }
+    },
+    "flipped_right": {
+      "correct": "1/6",
+      "named": {
+        "pin3": 1,
+        "neither": 3,
+        "pin4": 2
+      }
+    }
+  }
+}

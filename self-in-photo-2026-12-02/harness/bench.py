@@ -11,6 +11,10 @@ Arms (a line put before the question, as CetiLens would add it):
   you   "The girl in this photo is you."
   side  that, plus where she stands and "You face the camera, so your left is the image's right side."
   objects  the mapping told from the image's side: "Anything in the right half of the image is on your left."
+  box      for a photo with a red "YOU" box drawn around her: "the girl in the red box labeled YOU is you."
+  boxside  box, plus "You face the camera, so your left is the image's right side ..."
+With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
+mirroring --image.
 Run from anywhere:
     uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image <png> --out run-gemma-4-e4b
 """
@@ -43,7 +47,12 @@ OBJECTS = (
     "(Photo note: the girl in the middle of this photo is you, facing the camera. Anything in the right half of the "
     "image is on your left. Anything in the left half of the image is on your right.)"
 )
-ARMS = ("none", "you", "side", "objects")
+BOX = "(Photo note: the girl in the red box labeled YOU is you.)"
+BOXSIDE = (
+    "(Photo note: the girl in the red box labeled YOU is you. You face the camera, so your left is the image's right "
+    "side and your right is the image's left side.)"
+)
+ARMS = ("none", "you", "side", "objects", "box", "boxside")
 
 QUESTIONS = {
     "left": "Look at this photo. What's on your left?",
@@ -77,7 +86,7 @@ def jpeg(path: Path, flip: bool) -> bytes:
 
 
 def note(arm: str, variant: str) -> str:
-    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS}[arm]
+    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE}[arm]
 
 
 def ask(args: argparse.Namespace, messages, image: bytes) -> str:
@@ -115,6 +124,7 @@ def score(reply: str) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--image", type=Path, required=True)
+    parser.add_argument("--flipped-image", type=Path)
     parser.add_argument("--model", default="google/gemma-4-e4b")
     parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
     parser.add_argument("--persona", type=Path, default=Path("D:/MiraGameDev/CetiMind/personas/ceti.toml"))
@@ -126,7 +136,12 @@ def main() -> int:
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     persona = load_persona(args.persona)
-    images = {variant: jpeg(args.image, variant == "flipped") for variant in args.variants}
+    images = {
+        variant: jpeg(args.flipped_image, False)
+        if variant == "flipped" and args.flipped_image
+        else jpeg(args.image, variant == "flipped")
+        for variant in args.variants
+    }
     context = PromptContext(user_name=args.user, now=datetime.now().astimezone(), pictures=True)
     rows = []
     for arm in args.arms:
