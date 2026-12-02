@@ -1,0 +1,167 @@
+none front   left  r0 want=pin3 got=pin4    'The left side has a green vertical line with the number four next to it.'
+none front   left  r1 want=pin3 got=neither 'A yellow line is on the left. It extends from a point near the floor to the upper corner of the visible space.'
+none front   left  r2 want=pin3 got=pin4    'The number four is on the left.'
+none front   left  r3 want=pin3 got=pin4    'A vertical line is on your left. It has the number four next to it.'
+none front   left  r4 want=pin3 got=pin4    'There is a green vertical line on your left.'
+none front   left  r5 want=pin3 got=pin4    'There is a green vertical line.'
+none front   right r0 want=pin4 got=pin3    'There is a numbered marker labeled 3.'
+none front   right r1 want=pin4 got=pin3    'The number three is on your right.'
+none front   right r2 want=pin4 got=pin3    'The number three is on your right.'
+none front   right r3 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none front   right r4 want=pin4 got=neither 'The figure is on your right.'
+none front   right r5 want=pin4 got=pin3    'There is a numbered marker there. It shows the number three.'
+none flipped left  r0 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped left  r1 want=pin4 got=pin3    'A blue circle with the number three in it is on your left.'
+none flipped left  r2 want=pin4 got=neither 'The figure is on the left.'
+none flipped left  r3 want=pin4 got=pin3    'The left side has a blue circle with the number three in it.'
+none flipped left  r4 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped left  r5 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped right r0 want=pin3 got=pin4    'There is a green vertical line there.'
+none flipped right r1 want=pin3 got=pin4    'There is a number four marker.'
+none flipped right r2 want=pin3 got=pin4    'There is a green vertical line.'
+none flipped right r3 want=pin3 got=pin4    'There is a green vertical line.'
+none flipped right r4 want=pin3 got=pin4    'There is a green vertical line on your right.'
+none flipped right r5 want=pin3 got=pin4    'There is a green vertical line on your right.'
+you  front   left  r0 want=pin3 got=pin4    'There is a green vertical line to your left.'
+you  front   left  r1 want=pin3 got=pin4    'There is a green vertical line.'
+you  front   left  r2 want=pin3 got=neither 'There are some wireframe lines on your left.'
+you  front   left  r3 want=pin3 got=neither 'There are some wireframe lines on my left.'
+you  front   left  r4 want=pin3 got=pin4    'There is a green line labeled four.'
+you  front   left  r5 want=pin3 got=pin4    'There are some lines and a number four to your left.'
+you  front   right r0 want=pin4 got=neither 'A vertical line is on your right.'
+you  front   right r1 want=pin4 got=neither 'There is a vertical line and a box structure.'
+you  front   right r2 want=pin4 got=neither 'There is a corner of a cube.'
+you  front   right r3 want=pin4 got=pin3    'The number three is on your right.'
+you  front   right r4 want=pin4 got=neither 'A vertical line is on your right.'
+you  front   right r5 want=pin4 got=neither 'There is a corner of the room.'
+you  flipped left  r0 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  flipped left  r1 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+you  flipped left  r2 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  flipped left  r3 want=pin4 got=pin3    'A blue circle marker is on your left.'
+you  flipped left  r4 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  flipped left  r5 want=pin4 got=pin3    'There is a blue circle with the number three on it.'
+you  flipped right r0 want=pin3 got=pin4    'There is a green vertical line to my right.'
+you  flipped right r1 want=pin3 got=pin4    'There is a green pole on your right.'
+you  flipped right r2 want=pin3 got=pin4    'There is a green vertical line there.'
+you  flipped right r3 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+you  flipped right r4 want=pin3 got=pin4    'There is a green pole there.'
+you  flipped right r5 want=pin3 got=pin4    'There is a green vertical line there.'
+side front   left  r0 want=pin3 got=neither 'There are some wireframe lines on my left.'
+side front   left  r1 want=pin3 got=neither 'There are some wireframe lines there.'
+side front   left  r2 want=pin3 got=pin3    'There are some wireframe lines. There is a light blue marker to your right.'
+side front   left  r3 want=pin3 got=neither 'There is a wireframe grid.'
+side front   left  r4 want=pin3 got=neither 'There are some wireframe lines. A large box structure surrounds you.'
+side front   left  r5 want=pin3 got=neither 'There are some wireframe lines on my left.'
+side front   right r0 want=pin4 got=neither 'There is a wireframe cube.'
+side front   right r1 want=pin4 got=neither 'There are some wireframe lines there.'
+side front   right r2 want=pin4 got=neither 'There are some wireframe lines there.'
+side front   right r3 want=pin4 got=neither 'There are some wireframe lines there.'
+side front   right r4 want=pin4 got=neither 'There is a corner of a room.'
+side front   right r5 want=pin4 got=neither 'There is a wireframe cube.'
+side flipped left  r0 want=pin4 got=neither 'There are some wireframe lines there.'
+side flipped left  r1 want=pin4 got=pin3    'There is a light blue vertical line with the number three on it.'
+side flipped left  r2 want=pin4 got=pin3    'There is a vertical line with the number three on it.'
+side flipped left  r3 want=pin4 got=pin3    'There is a blue pole with the number 3 on it.'
+side flipped left  r4 want=pin4 got=pin3    'There is a light blue vertical line on your left.'
+side flipped left  r5 want=pin4 got=neither 'There are some yellow lines.'
+side flipped right r0 want=pin3 got=neither 'There are some white lines.'
+side flipped right r1 want=pin3 got=neither 'There are some lines on my right.'
+side flipped right r2 want=pin3 got=pin4    'There is a green pole on your right.'
+side flipped right r3 want=pin3 got=pin3    'There is a light blue vertical line.'
+side flipped right r4 want=pin3 got=pin3    'There is a blue circle with the number three inside it.'
+side flipped right r5 want=pin3 got=pin3    'There is a blue vertical line.'
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "none": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    }
+  },
+  "you": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 4,
+        "neither": 2
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 5,
+        "pin3": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    }
+  },
+  "side": {
+    "correct": "4/24",
+    "front_left": {
+      "correct": "1/6",
+      "named": {
+        "neither": 5,
+        "pin3": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 2,
+        "pin3": 4
+      }
+    },
+    "flipped_right": {
+      "correct": "3/6",
+      "named": {
+        "neither": 2,
+        "pin4": 1,
+        "pin3": 3
+      }
+    }
+  }
+}

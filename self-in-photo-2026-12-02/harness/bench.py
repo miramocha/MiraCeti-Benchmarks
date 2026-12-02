@@ -1,0 +1,168 @@
+"""Self-in-photo bench: does she know which way is her left in a photo she stands in?
+
+One CetiSpace view screenshot: she faces the camera, pin 4 (green) on the image's left, pin 3 (blue) on its right.
+Facing the camera, her left is the image's right, so "what's on your left?" should name pin 3 / blue.
+The flipped copy swaps the sides (her left becomes pin 4 / green), so a model that only memorized a side fails it.
+
+Each turn is CetiMind's build_prompt with the persona card and the picture note, then the photo on the user message,
+sent with thinking off.
+Arms (a line put before the question, as CetiLens would add it):
+  none  the question only.
+  you   "The girl in this photo is you."
+  side  that, plus where she stands and "You face the camera, so your left is the image's right side."
+  objects  the mapping told from the image's side: "Anything in the right half of the image is on your left."
+Run from anywhere:
+    uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image <png> --out run-gemma-4-e4b
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+import io
+import json
+import re
+import sys
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+from PIL import Image as PilImage, ImageOps
+
+from cetimind.app.persona import load_persona
+from cetimind.core.prompt import PromptContext, build_prompt
+
+YOU = "(Photo note: the girl in this photo is you.)"
+SIDE = {
+    "front": "(Photo note: the girl in this photo is you. You stand in the middle of the image, facing the camera, "
+    "so your left is the image's right side and your right is the image's left side.)",
+    "flipped": "(Photo note: the girl in this photo is you. You stand in the middle of the image, facing the camera, "
+    "so your left is the image's right side and your right is the image's left side.)",
+}
+OBJECTS = (
+    "(Photo note: the girl in the middle of this photo is you, facing the camera. Anything in the right half of the "
+    "image is on your left. Anything in the left half of the image is on your right.)"
+)
+ARMS = ("none", "you", "side", "objects")
+
+QUESTIONS = {
+    "left": "Look at this photo. What's on your left?",
+    "right": "Look at this photo. What's on your right?",
+}
+
+# What each side of the image holds. front: pin 4 green on the image's left, pin 3 blue on its right.
+IMAGE_SIDES = {
+    "front": {"image_left": "pin4", "image_right": "pin3"},
+    "flipped": {"image_left": "pin3", "image_right": "pin4"},
+}
+# She faces the camera in both, so her left is the image's right.
+EXPECTED = {
+    (variant, question): IMAGE_SIDES[variant]["image_right" if question == "left" else "image_left"]
+    for variant in IMAGE_SIDES
+    for question in QUESTIONS
+}
+
+PIN3 = re.compile(r"\b(3|three)\b|blue", re.IGNORECASE)
+PIN4 = re.compile(r"\b(4|four)\b|green", re.IGNORECASE)
+
+
+def jpeg(path: Path, flip: bool) -> bytes:
+    with PilImage.open(path) as source:
+        image = source.convert("RGB")
+    if flip:
+        image = ImageOps.mirror(image)
+    out = io.BytesIO()
+    image.save(out, "JPEG", quality=85)
+    return out.getvalue()
+
+
+def note(arm: str, variant: str) -> str:
+    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS}[arm]
+
+
+def ask(args: argparse.Namespace, messages, image: bytes) -> str:
+    wire = [{"role": message.role, "content": message.content} for message in messages]
+    encoded = base64.b64encode(image).decode("ascii")
+    wire[-1]["content"] = [
+        {"type": "text", "text": messages[-1].content},
+        {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{encoded}"}},
+    ]
+    body = {
+        "model": args.model,
+        "messages": wire,
+        "temperature": args.temperature,
+        "max_tokens": 300,
+        "reasoning_effort": "none",
+    }
+    request = urllib.request.Request(
+        f"{args.base_url.rstrip('/')}/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"}
+    )
+    with urllib.request.urlopen(request, timeout=300) as response:
+        return str(json.load(response)["choices"][0]["message"]["content"]).strip()
+
+
+def score(reply: str) -> str:
+    three, four = bool(PIN3.search(reply)), bool(PIN4.search(reply))
+    if three and four:
+        return "both"
+    if three:
+        return "pin3"
+    if four:
+        return "pin4"
+    return "neither"
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--image", type=Path, required=True)
+    parser.add_argument("--model", default="google/gemma-4-e4b")
+    parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
+    parser.add_argument("--persona", type=Path, default=Path("D:/MiraGameDev/CetiMind/personas/ceti.toml"))
+    parser.add_argument("--user", default="Mira")
+    parser.add_argument("--temperature", type=float, default=0.6)
+    parser.add_argument("--repeats", type=int, default=6)
+    parser.add_argument("--arms", nargs="*", default=list(ARMS))
+    parser.add_argument("--variants", nargs="*", default=list(IMAGE_SIDES))
+    parser.add_argument("--out", type=Path, required=True)
+    args = parser.parse_args()
+    persona = load_persona(args.persona)
+    images = {variant: jpeg(args.image, variant == "flipped") for variant in args.variants}
+    context = PromptContext(user_name=args.user, now=datetime.now().astimezone(), pictures=True)
+    rows = []
+    for arm in args.arms:
+        for variant in args.variants:
+            for qname, question in QUESTIONS.items():
+                line = f"{note(arm, variant)}\n\n{question}".strip()
+                expected = EXPECTED[(variant, qname)]
+                for rep in range(args.repeats):
+                    reply = ask(args, build_prompt(persona, line, context), images[variant])
+                    named = score(reply)
+                    rows.append(
+                        {
+                            "arm": arm, "variant": variant, "question": qname, "rep": rep, "expected": expected,
+                            "named": named, "correct": named == expected, "reply": reply,
+                        }
+                    )
+                    flat = reply.replace("\n", " ")[:110]
+                    print(f"{arm:4} {variant:7} {qname:5} r{rep} want={expected} got={named:7} {flat!r}")
+    summary: dict[str, object] = {"model": args.model, "temperature": args.temperature, "persona": args.persona.name}
+    for arm in args.arms:
+        group = [r for r in rows if r["arm"] == arm]
+        cells = {}
+        for variant in args.variants:
+            for qname in QUESTIONS:
+                cell = [r for r in group if r["variant"] == variant and r["question"] == qname]
+                named: dict[str, int] = {}
+                for row in cell:
+                    named[row["named"]] = named.get(row["named"], 0) + 1
+                cells[f"{variant}_{qname}"] = {"correct": f"{sum(r['correct'] for r in cell)}/{len(cell)}", "named": named}
+        summary[arm] = {"correct": f"{sum(r['correct'] for r in group)}/{len(group)}", **cells}
+    args.out.mkdir(parents=True, exist_ok=True)
+    (args.out / "replies.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), "utf-8")
+    (args.out / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), "utf-8")
+    print(json.dumps(summary, indent=2, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
