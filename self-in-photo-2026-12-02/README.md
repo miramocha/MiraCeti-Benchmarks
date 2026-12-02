@@ -1,4 +1,6 @@
-# Her left in a photo she stands in
+# Her left in a photo she stands in (In Progress)
+
+Runs 1–8 used screenshots at hand, all with her facing the camera. A rerun of every arm on a consistent photo set (four poses, four pins) is tracked in [#21](https://github.com/miramocha/MiraCeti-Benchmarks/issues/21).
 
 ## Question
 
