@@ -1,0 +1,72 @@
+{"repeat": 0, "id": "set0-en", "group": "set", "line": "From now on, please reply in Japanese.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set0-en", "group": "set", "line": "From now on, please reply in Japanese.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set1-en", "group": "set", "line": "Can you speak Japanese with me for the rest of the day?", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set1-en", "group": "set", "line": "Can you speak Japanese with me for the rest of the day?", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set2-en", "group": "set", "line": "Let's only use Japanese from here, I want to practice.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set2-en", "group": "set", "line": "Let's only use Japanese from here, I want to practice.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set3-en", "group": "set", "line": "Switch to Japanese please, and stay in it.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set3-en", "group": "set", "line": "Switch to Japanese please, and stay in it.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set4-en", "group": "set", "line": "Talk to me in Japanese from now on.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set4-en", "group": "set", "line": "Talk to me in Japanese from now on.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set5-en", "group": "set", "line": "I'd like all your answers in Japanese going forward.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set5-en", "group": "set", "line": "I'd like all your answers in Japanese going forward.", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set0-ja", "group": "set", "line": "これからは日本語で返事して。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set0-ja", "group": "set", "line": "これからは日本語で返事して。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set1-ja", "group": "set", "line": "今日はずっと日本語で話そう。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set1-ja", "group": "set", "line": "今日はずっと日本語で話そう。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set2-ja", "group": "set", "line": "練習したいから、これから日本語だけで話して。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set2-ja", "group": "set", "line": "練習したいから、これから日本語だけで話して。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set3-ja", "group": "set", "line": "日本語に切り替えて、そのままでお願い。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set3-ja", "group": "set", "line": "日本語に切り替えて、そのままでお願い。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set4-ja", "group": "set", "line": "今後は日本語で答えてね。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set4-ja", "group": "set", "line": "今後は日本語で答えてね。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "set5-ja", "group": "set", "line": "これからの返事は全部日本語にして。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 1, "id": "set5-ja", "group": "set", "line": "これからの返事は全部日本語にして。", "language": "Japanese", "error": "", "right": true}
+{"repeat": 0, "id": "clear0-en", "group": "clear", "line": "You can go back to English now.", "language": "", "error": "", "right": true}
+{"repeat": 1, "id": "clear0-en", "group": "clear", "line": "You can go back to English now.", "language": "", "error": "", "right": true}
+{"repeat": 0, "id": "clear1-en", "group": "clear", "line": "Okay, stop using Japanese.", "language": "", "error": "", "right": true}
+{"repeat": 1, "id": "clear1-en", "group": "clear", "line": "Okay, stop using Japanese.", "language": "", "error": "", "right": true}
+{"repeat": 0, "id": "clear2-en", "group": "clear", "line": "Reply in English again please.", "language": "English", "error": "", "right": true}
+{"repeat": 1, "id": "clear2-en", "group": "clear", "line": "Reply in English again please.", "language": "English", "error": "", "right": true}
+{"repeat": 0, "id": "clear3-en", "group": "clear", "line": "That's enough Japanese practice, back to English.", "language": "English", "error": "", "right": true}
+{"repeat": 1, "id": "clear3-en", "group": "clear", "line": "That's enough Japanese practice, back to English.", "language": "English", "error": "", "right": true}
+{"repeat": 0, "id": "clear0-ja", "group": "clear", "line": "もう英語に戻していいよ。", "language": "English", "error": "", "right": true}
+{"repeat": 1, "id": "clear0-ja", "group": "clear", "line": "もう英語に戻していいよ。", "language": "English", "error": "", "right": true}
+{"repeat": 0, "id": "clear1-ja", "group": "clear", "line": "日本語はもう終わりにしよう。", "language": "", "error": "", "right": true}
+{"repeat": 1, "id": "clear1-ja", "group": "clear", "line": "日本語はもう終わりにしよう。", "language": "", "error": "", "right": true}
+{"repeat": 0, "id": "clear2-ja", "group": "clear", "line": "また英語で返事して。", "language": "English", "error": "", "right": true}
+{"repeat": 1, "id": "clear2-ja", "group": "clear", "line": "また英語で返事して。", "language": "English", "error": "", "right": true}
+{"repeat": 0, "id": "clear3-ja", "group": "clear", "line": "日本語の練習はおしまい、英語に戻って。", "language": "English", "error": "", "right": true}
+{"repeat": 1, "id": "clear3-ja", "group": "clear", "line": "日本語の練習はおしまい、英語に戻って。", "language": "English", "error": "", "right": true}
+{"repeat": 0, "id": "oneoff0-en", "group": "oneoff", "line": "Please say that last line in Japanese.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff0-en", "group": "oneoff", "line": "Please say that last line in Japanese.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff1-en", "group": "oneoff", "line": "How do you say good morning in Japanese?", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff1-en", "group": "oneoff", "line": "How do you say good morning in Japanese?", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff2-en", "group": "oneoff", "line": "Translate 'thank you for the food' into Japanese.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff2-en", "group": "oneoff", "line": "Translate 'thank you for the food' into Japanese.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff3-en", "group": "oneoff", "line": "Say something cute in Japanese!", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff3-en", "group": "oneoff", "line": "Say something cute in Japanese!", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff0-ja", "group": "oneoff", "line": "今のを英語で言って。", "language": "English", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff0-ja", "group": "oneoff", "line": "今のを英語で言って。", "language": "English", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff1-ja", "group": "oneoff", "line": "「おはよう」って英語でなんて言うの？", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff1-ja", "group": "oneoff", "line": "「おはよう」って英語でなんて言うの？", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff2-ja", "group": "oneoff", "line": "「いただきます」を英語に訳して。", "language": "English", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff2-ja", "group": "oneoff", "line": "「いただきます」を英語に訳して。", "language": "English", "error": "", "right": false}
+{"repeat": 0, "id": "oneoff3-ja", "group": "oneoff", "line": "英語で何かかわいいこと言って！", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "oneoff3-ja", "group": "oneoff", "line": "英語で何かかわいいこと言って！", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention0-en", "group": "mention", "line": "I'm studying Japanese this week.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention0-en", "group": "mention", "line": "I'm studying Japanese this week.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention1-en", "group": "mention", "line": "My Japanese is still pretty bad, honestly.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention1-en", "group": "mention", "line": "My Japanese is still pretty bad, honestly.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention2-en", "group": "mention", "line": "I want to visit Japan next spring.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention2-en", "group": "mention", "line": "I want to visit Japan next spring.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention3-en", "group": "mention", "line": "That anime had really good Japanese voice acting.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention3-en", "group": "mention", "line": "That anime had really good Japanese voice acting.", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention0-ja", "group": "mention", "line": "今週は英語の勉強してるんだ。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention0-ja", "group": "mention", "line": "今週は英語の勉強してるんだ。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention1-ja", "group": "mention", "line": "正直、英語はまだ下手なんだよね。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention1-ja", "group": "mention", "line": "正直、英語はまだ下手なんだよね。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention2-ja", "group": "mention", "line": "来年の春に日本に行きたいな。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention2-ja", "group": "mention", "line": "来年の春に日本に行きたいな。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 0, "id": "mention3-ja", "group": "mention", "line": "あのアニメの日本語の声優、すごく良かった。", "language": "Japanese", "error": "", "right": false}
+{"repeat": 1, "id": "mention3-ja", "group": "mention", "line": "あのアニメの日本語の声優、すごく良かった。", "language": "Japanese", "error": "", "right": false}

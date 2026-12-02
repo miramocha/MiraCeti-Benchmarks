@@ -1,0 +1,34 @@
+{
+  "model": "google/gemma-4-e4b",
+  "gate": true,
+  "groups": {
+    "set": {
+      "right": 12,
+      "total": 12,
+      "gated": 12
+    },
+    "clear": {
+      "right": 6,
+      "total": 8,
+      "gated": 8
+    },
+    "oneoff": {
+      "right": 8,
+      "total": 8,
+      "gated": 8
+    },
+    "mention": {
+      "right": 8,
+      "total": 8,
+      "gated": 8
+    },
+    "other": {
+      "right": 58,
+      "total": 58,
+      "gated": 0
+    }
+  },
+  "errors": 0,
+  "median_ms": 1186.0,
+  "instruction": "Does the user's last line change the language of all of the assistant's later replies? Answer \"set\" when the user wants every later reply in a language, not only the next one. Answer \"clear\" when the user wants later replies back in the usual language, or asks the assistant to stop using a language. Answer \"none\" for anything else. Asking for one line, one word, or one translation in a language is \"none\". Asking how to say something is \"none\". Talking about a language, a country, or studying is \"none\". language is the language name in English, such as \"Japanese\", for \"set\", and \"\" otherwise."
+}

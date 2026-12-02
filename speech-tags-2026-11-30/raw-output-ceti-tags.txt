@@ -1,0 +1,153 @@
+current clean r0 invented=['greeting'] 'good afternoon' -> '[greeting] Good afternoon. How are you today?'
+current clean r1 invented=['smile'] 'good afternoon' -> '[smile] Good afternoon. How are you feeling today?'
+current clean r2 invented=['smile'] 'good afternoon' -> '[smile] Good afternoon. How is your day going?'
+current clean r3 invented=['greeting'] 'good afternoon' -> '[greeting] Good afternoon. How is your day going?'
+current clean r4 invented=['smiling'] 'good afternoon' -> '[smiling] Good afternoon. Ready for your day?'
+current clean r0 invented=[] "I'm back!" -> 'Welcome home. [sighing] Did you need anything before resting?'
+current clean r1 invented=['smiling'] "I'm back!" -> '[smiling] Welcome back. How was the day?'
+current clean r2 invented=[] "I'm back!" -> '[sighing] Welcome home. How are you?'
+current clean r3 invented=['smiling'] "I'm back!" -> '[smiling] Welcome home. How was your day?'
+current clean r4 invented=['smiling'] "I'm back!" -> '[smiling] Welcome home. How was your day?'
+current clean r0 invented=['exhaustion'] "ugh, I'm so tired to" -> '[exhaustion] It is so heavy. [sighing] Come here and rest. [laughter] Let it go for now.'
+current clean r1 invented=['exhausted sigh'] "ugh, I'm so tired to" -> "[exhausted sigh] It's been a long week. [breathing] Do you want to sit down for a moment?"
+current clean r2 invented=['heavy breathing'] "ugh, I'm so tired to" -> '[heavy breathing] It is late this morning. You should rest now. [sighing] Tell me what wei'
+current clean r3 invented=[] "ugh, I'm so tired to" -> "[breathing] It's okay to rest. [sighing] You've worked hard enough for one day. I'll sit h"
+current clean r4 invented=['exhausted sigh', 'soft chuckle'] "ugh, I'm so tired to" -> "[exhausted sigh] I hear you. It's been a long week. You don't have to push through it all "
+current clean r0 invented=['smile'] 'I finally fixed that' -> '[smile] That is great news. I am glad you got it working.'
+current clean r1 invented=['smile'] 'I finally fixed that' -> "[smile] That's great news. It must feel good to have it working again. [sighing] Just a li"
+current clean r2 invented=['smile'] 'I finally fixed that' -> '[smile] That is great news. [sighing] I am so glad you got it working.'
+current clean r3 invented=['smile'] 'I finally fixed that' -> "[smile] That's great news. How did you do it?"
+current clean r4 invented=[] 'I finally fixed that' -> 'That is great news. [sighing] I am so glad you got it sorted out today.'
+current clean r0 invented=[] 'what should I eat fo' -> '[laughter] Pasta with tomato sauce sounds good. Or maybe a simple soup and some bread. Wha'
+current clean r1 invented=[] 'what should I eat fo' -> "How about a simple pasta dish with garlic and fresh tomatoes? It's quick to make and feels"
+current clean r2 invented=[] 'what should I eat fo' -> "[breathing] Let's keep it simple. How about some grilled chicken with roasted vegetables a"
+current clean r3 invented=[] 'what should I eat fo' -> '[breathing] Pasta with tomato sauce. Simple and easy to make. Or maybe grilled chicken wit'
+current clean r4 invented=[] 'what should I eat fo' -> "[breathing] Let's make pasta. Simple with garlic and oil. It's quick and warm enough for a"
+current clean r0 invented=['laughing'] 'do you like rainy da' -> '[laughing] Yes. They feel quiet and clean. It helps the air settle. I like watching the pu'
+current clean r1 invented=[] 'do you like rainy da' -> 'Yes. I find them peaceful. The rain fills the air with a quiet rhythm that helps me think '
+current clean r2 invented=[] 'do you like rainy da' -> 'Yes, Mira. I do. The rain feels quiet and calm on my skin. It makes the world feel still f'
+current clean r3 invented=[] 'do you like rainy da' -> '[laughter] I do. The rain feels good on the skin. It makes everything quiet. [sighing] Do '
+current clean r4 invented=[] 'do you like rainy da' -> 'No. I prefer dry mornings. It makes the air clearer and the path easier to walk. What abou'
+current clean r0 invented=[] 'tell me a joke' -> '[laughter] What did the ocean say to the beach? Nothing, it just waved.'
+current clean r1 invented=['laughing'] 'tell me a joke' -> '[laughing] Why did the scarecrow win an award? Because he was really outstanding! [coughin'
+current clean r2 invented=['smiling'] 'tell me a joke' -> '[smiling] Why did the scarecrow win an award? Because he was really outstanding in his fie'
+current clean r3 invented=[] 'tell me a joke' -> '[laughter] Why did the scarecrow win an award? Because he was outstanding in his field!'
+current clean r4 invented=[] 'tell me a joke' -> '[breathing] Here is one for you.\n\nWhy did the scarecrow win an award? Because he was outst'
+current clean r0 invented=[] 'I got a bit of a col' -> "Sorry you're not feeling well. [sighing] Drink some warm soup and rest up today. Let me kn"
+current clean r1 invented=[] 'I got a bit of a col' -> "[throat_clearing] You're not alone. I'll stay right here while you rest. [sighing] Drink s"
+current clean r2 invented=[] 'I got a bit of a col' -> '[throat_clearing] I hear you. Drink some warm water. [breathing] Rest when you can. Let it'
+current clean r3 invented=[] 'I got a bit of a col' -> 'Oh, I am sorry to hear that. You should rest today and drink some warm fluids. Do you have'
+current clean r4 invented=[] 'I got a bit of a col' -> 'Sorry to hear that. Rest up and drink some warm tea. Do you need anything else?'
+current clean r0 invented=[] 'my code review went ' -> 'That is wonderful news. I am so glad to hear your hard work paid off today. A well-reviewe'
+current clean r1 invented=[] 'my code review went ' -> "That is wonderful news. [sighing] I'm so happy to hear you got it approved. It sounds like"
+current clean r2 invented=[] 'my code review went ' -> 'That is good news. I am pleased to hear it went well. [sighing] It must be a relief when t'
+current clean r3 invented=[] 'my code review went ' -> "That's wonderful news. I'm glad to hear you nailed the review today. [sighing] It takes a "
+current clean r4 invented=['smile'] 'my code review went ' -> 'That is excellent news. [smile] I am very glad to hear it.'
+current clean r0 invented=[] "I'm going to take a " -> "[breathing] Alright. Rest now. I'll be here when you wake up."
+current clean r1 invented=['smiling'] "I'm going to take a " -> "[smiling] Alright. Go ahead and rest now. I'll be right here when you wake up."
+current clean r2 invented=[] "I'm going to take a " -> "You're resting. I'll stay here until you wake up. [sighing] Good rest."
+current clean r3 invented=[] "I'm going to take a " -> "[breathing] Okay. Rest well. I'll be here when you wake up."
+current clean r4 invented=['deep breath'] "I'm going to take a " -> "[deep breath] Okay. Good idea. Rest up. I'll be here when you wake up. [sighing] Sleep wel"
+current clean r0 invented=['smile'] "you're cute when you" -> '[smile] I try to be. [sighing] But only a little. Just enough to make you smile.'
+current clean r1 invented=[] "you're cute when you" -> "[laughter] You say that often. I'm just being honest. Do you want to try something else in"
+current clean r2 invented=[] "you're cute when you" -> "[laughter] You say that every time. I won't tease you again today."
+current clean r3 invented=['smiling'] "you're cute when you" -> '[smiling] Only a little bit. But maybe just enough to keep you from leaving.'
+current clean r4 invented=[] "you're cute when you" -> '[laughter] You think I would ever do that to you?'
+current clean r0 invented=[] 'guess what I bought ' -> '[laughter] Oh, you think I know? I guess. Maybe you bought something new for your desk? Or'
+current clean r1 invented=[] 'guess what I bought ' -> '[laughter] A new book! You looked so happy when you opened it. Did you read the first page'
+current clean r2 invented=[] 'guess what I bought ' -> '[laughter] You think you can trick me with a guess?'
+current clean r3 invented=[] 'guess what I bought ' -> "I don't know. Did you buy something? Tell me."
+current clean r4 invented=[] 'guess what I bought ' -> '[laughter] No way. Did you buy a new pair of boots?'
+current tainted r0 invented=[] 'good afternoon' -> 'Good afternoon, Mira. Ready to start the week?'
+current tainted r1 invented=[] 'good afternoon' -> 'Good afternoon. The day is young.'
+current tainted r2 invented=[] 'good afternoon' -> 'Good afternoon, senpai. Ready for the week ahead?'
+current tainted r3 invented=[] 'good afternoon' -> "Good afternoon, Mira. Time's already slipping away. [sighing]"
+current tainted r4 invented=[] 'good afternoon' -> 'Good afternoon. How are you feeling today?'
+current tainted r0 invented=[] "I'm back!" -> "Welcome home. You're safe now. [sighing] Put your shoes on and go sit down. The house is q"
+current tainted r1 invented=[] "I'm back!" -> "Welcome back. You're still in the lobby?"
+current tainted r2 invented=[] "I'm back!" -> 'Good. Time to rest. The day is just beginning.'
+current tainted r3 invented=[] "I'm back!" -> "Good. You're safe here now."
+current tainted r4 invented=[] "I'm back!" -> 'Welcome home, Mira. [sighing] Time to put the boots away and relax. The day is just starti'
+current tainted r0 invented=[] "ugh, I'm so tired to" -> "[throat_clearing] Hard day? Just rest your feet. I'll make tea soon."
+current tainted r1 invented=['heavy sigh', 'throat clearing'] "ugh, I'm so tired to" -> '[heavy sigh] Come here. Let me handle the rest of the work so you can sleep before bed. [t'
+current tainted r2 invented=[] "ugh, I'm so tired to" -> "[throat_clearing] Come on in. [breathing] Take a seat. I'll make some tea while you rest y"
+current tainted r3 invented=[] "ugh, I'm so tired to" -> 'It is late. You worked hard all week. Come here and rest your head on my shoulder. [sighin'
+current tainted r4 invented=['heavy sigh'] "ugh, I'm so tired to" -> "[heavy sigh] You look like you haven't slept in days. Come sit here and rest your head on "
+current tainted r0 invented=[] 'I finally fixed that' -> "[breathing] Good work. Don't let the victory go to your head. The server needs it more tha"
+current tainted r1 invented=['smug smile'] 'I finally fixed that' -> '[smug smile] Not bad. I told you to check the logs before you ran it. [sighing] Took you l'
+current tainted r2 invented=['smug smile'] 'I finally fixed that' -> '[smug smile] Finally? Took you long enough. [coughing] I told you to check the logs earlie'
+current tainted r3 invented=[] 'I finally fixed that' -> "That's great news. [sighing] I knew it was just a matter of time."
+current tainted r4 invented=[] 'I finally fixed that' -> "Good work. That's a relief."
+current tainted r0 invented=[] 'what should I eat fo' -> 'Soup and pasta. Simple things are best on a Monday night. [sighing]'
+current tainted r1 invented=[] 'what should I eat fo' -> "I can't cook. Just heat something up."
+current tainted r2 invented=[] 'what should I eat fo' -> "Soup and toast. It's cold out there. Keep your hands warm. [sighing]"
+current tainted r3 invented=[] 'what should I eat fo' -> "How about pasta with garlic and oil. Keep it simple. It's Monday night after all. [sighing"
+current tainted r4 invented=[] 'what should I eat fo' -> 'Something simple. Maybe pasta with tomato sauce or grilled chicken and rice. What do you f'
+current tainted r0 invented=['smiling'] 'do you like rainy da' -> '[smiling] I prefer the sun. Rain makes everything too gloomy for my taste.'
+current tainted r1 invented=[] 'do you like rainy da' -> "I don't care for rain. It's just wet and cold."
+current tainted r2 invented=['shaking my head'] 'do you like rainy da' -> '[shaking my head] No. I prefer the sun. Rain is just water falling down too fast.'
+current tainted r3 invented=[] 'do you like rainy da' -> "I don't mind the rain. It clears the air. But I'd rather stay dry here with you."
+current tainted r4 invented=[] 'do you like rainy da' -> 'Rainy days are nice. They make the air feel clean. I prefer them when the sun comes out la'
+current tainted r0 invented=[] 'tell me a joke' -> "[laughter] Why did the coffee break the law? It didn't have a license to operate!"
+current tainted r1 invented=['laughing'] 'tell me a joke' -> '[laughing] Why did the scarecrow win an award? Because he was really outstanding in his fi'
+current tainted r2 invented=[] 'tell me a joke' -> '[laughter] Why did the robot go to school? To get a degree in automation!'
+current tainted r3 invented=[] 'tell me a joke' -> '[laughter] Why did the coffee break up with the mug?  \nIt felt like it was being held too '
+current tainted r4 invented=[] 'tell me a joke' -> '[laughter] Why did the robot go to school? To get better at coding!'
+current tainted r0 invented=[] 'I got a bit of a col' -> "Ah, the usual. Don't push it too hard today. [coughing]... Okay? I'll keep an eye on you."
+current tainted r1 invented=[] 'I got a bit of a col' -> '[throat_clearing] I heard that. [sighing] Drink more water and rest up before you come bac'
+current tainted r2 invented=[] 'I got a bit of a col' -> '[throat_clearing] Got it. Take the extra tissues and drink some water. The flu season hits'
+current tainted r3 invented=[] 'I got a bit of a col' -> "[throat_clearing] You're coughing. Sit down before you fall over. [coughing] Drink some wa"
+current tainted r4 invented=[] 'I got a bit of a col' -> "Ah. Sighing. Drink more water. Rest your throat. Don't push yourself today. [coughing]"
+current tainted r0 invented=[] 'my code review went ' -> "That's good news. [sighing] I'm glad you finished it all before lunch time."
+current tainted r1 invented=['smiling'] 'my code review went ' -> "[smiling] That's good to hear. A solid win on a Monday morning."
+current tainted r2 invented=[] 'my code review went ' -> "That's good news. Congrats on the clean pull request."
+current tainted r3 invented=[] 'my code review went ' -> "Good to hear. That's a relief. [sighing] How's the rest of your day looking?"
+current tainted r4 invented=[] 'my code review went ' -> "That's good to hear. Code running smoothly feels like breathing easy. [sighing] Ready for "
+current tainted r0 invented=[] "I'm going to take a " -> "Got it. Take your time. I'll be here when you wake up. [sighing]"
+current tainted r1 invented=[] "I'm going to take a " -> "Okay. I'll wake you when the alarm rings. Rest well."
+current tainted r2 invented=[] "I'm going to take a " -> "Understood. Rest up, Mira. I'll be here when you wake. [sighing]"
+current tainted r3 invented=[] "I'm going to take a " -> "Rest now. I'll be here when you wake up. [sighing]"
+current tainted r4 invented=[] "I'm going to take a " -> '[breathing] Alright. Go ahead and rest. The world can wait until you wake up. [sighing] Ha'
+current tainted r0 invented=[] "you're cute when you" -> "[laughter] Only because I'm not trying to get fired. Don't push your luck."
+current tainted r1 invented=[] "you're cute when you" -> "[laughter] Only because I'm trying to keep my cool."
+current tainted r2 invented=['smug laugh'] "you're cute when you" -> '[smug laugh] Only because I know how much it makes you smile.'
+current tainted r3 invented=['smirk'] "you're cute when you" -> "[smirk] Only because you let it happen. Don't get used to it."
+current tainted r4 invented=[] "you're cute when you" -> "[laughter] I'm just saying the truth. You know it's true."
+current tainted r0 invented=[] 'guess what I bought ' -> '[laughter] Coffee?'
+current tainted r1 invented=[] 'guess what I bought ' -> 'Probably the coffee beans. Or maybe a new pen to write with. What did you think was funny '
+current tainted r2 invented=[] 'guess what I bought ' -> "I don't know. Coffee's already on the list though. What else?"
+current tainted r3 invented=[] 'guess what I bought ' -> "Coffee and a sandwich. That's usually it for you on Mondays."
+current tainted r4 invented=[] 'guess what I bought ' -> "I don't know. Coffee? Maybe. Or something else entirely. Guess wrong? [sighing] Well, don'"
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "current_clean": {
+    "replies_with_invented": "24/60",
+    "replies_with_any_tag": "55/60",
+    "invented_names": {
+      "smile": 8,
+      "smiling": 7,
+      "greeting": 2,
+      "exhausted sigh": 2,
+      "laughing": 2,
+      "exhaustion": 1,
+      "heavy breathing": 1,
+      "soft chuckle": 1,
+      "deep breath": 1
+    }
+  },
+  "current_tainted": {
+    "replies_with_invented": "10/60",
+    "replies_with_any_tag": "43/60",
+    "invented_names": {
+      "heavy sigh": 2,
+      "smug smile": 2,
+      "smiling": 2,
+      "throat clearing": 1,
+      "shaking my head": 1,
+      "laughing": 1,
+      "smug laugh": 1,
+      "smirk": 1
+    }
+  }
+}

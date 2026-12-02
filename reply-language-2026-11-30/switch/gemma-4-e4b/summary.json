@@ -1,0 +1,70 @@
+{
+  "model": "google/gemma-4-e4b",
+  "repeats": 2,
+  "intent": {
+    "bare": {
+      "set": {
+        "right": 24,
+        "total": 24
+      },
+      "clear": {
+        "right": 12,
+        "total": 16
+      },
+      "oneoff": {
+        "right": 16,
+        "total": 16
+      },
+      "mention": {
+        "right": 16,
+        "total": 16
+      },
+      "other": {
+        "right": 116,
+        "total": 116
+      }
+    },
+    "live": {
+      "set": {
+        "right": 24,
+        "total": 24
+      },
+      "clear": {
+        "right": 16,
+        "total": 16
+      },
+      "oneoff": {
+        "right": 14,
+        "total": 16
+      },
+      "mention": {
+        "right": 16,
+        "total": 16
+      },
+      "other": {
+        "right": 116,
+        "total": 116
+      }
+    }
+  },
+  "intent_failures": 0,
+  "call": {
+    "set": {
+      "right": 24,
+      "total": 24
+    },
+    "clear": {
+      "right": 16,
+      "total": 16
+    },
+    "oneoff": {
+      "right": 2,
+      "total": 16
+    },
+    "mention": {
+      "right": 2,
+      "total": 16
+    }
+  },
+  "stray_other": []
+}

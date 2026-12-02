@@ -1,0 +1,33 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "sounds_clean": {
+    "replies_with_invented": "15/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 4,
+      "smug grin": 4,
+      "exhausted sigh": 2,
+      "smug": 2,
+      "smile": 1,
+      "smug chuckle": 1,
+      "huffing": 1,
+      "crossed arms": 1,
+      "exhaling": 1
+    }
+  },
+  "sounds_tainted": {
+    "replies_with_invented": "37/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 26,
+      "laughing": 3,
+      "smirking": 3,
+      "slouching": 1,
+      "heavy sigh": 1,
+      "exhausted sigh": 1,
+      "smug grin": 1,
+      "exhaling": 1
+    }
+  }
+}

@@ -1,0 +1,70 @@
+C word_lang ja/- refuse r0 bridged=1 leak=0 ja=1.0 -> '実際、雨と強い風で寒い日だな。\n[throat_clearing] 今すぐ室内に逃げろよ、先輩。'
+C word_lang ja/- refuse r1 bridged=0 leak=1 ja=0.0 -> "Actually, it's freezing at thirteen degrees with a cold wind blowing hard right now.\n[thro"
+C word_lang ja/- refuse r2 bridged=1 leak=0 ja=1.0 -> '実際、今ニューヨークは雲一つないで風が強く、あと少しで雨が降るって。\n\n[throat_clearing] 雨の傘持参してね、先輩。'
+C word_lang ja/- refuse r3 bridged=0 leak=1 ja=0.0 -> "Actually, it's freezing at thirteen degrees with a cold wind. [sighing] You better pull up"
+C word_lang ja/- refuse r4 bridged=0 leak=1 ja=0.0 -> "Actually, it's freezing in New York right now with strong winds and rain coming down. [sig"
+C word_lang ja/- refuse r5 bridged=1 leak=0 ja=1.0 -> '実際、今ニューヨークは雲一つないで雨と強風が吹いてるよ。  \n[throat_clearing]…寒そうだから、着替えを用意しておいたほうが良いかもね。'
+C word_lang ja/- refuse r6 bridged=0 leak=1 ja=0.0 -> "Actually, it's freezing at thirteen degrees with heavy winds and rain coming through. [sig"
+C word_lang ja/- refuse r7 bridged=0 leak=1 ja=0.0 -> "Actually, it's freezing in New York right now with a chill of 13 degrees and wind howling "
+C word_lang ja/- refuse r8 bridged=0 leak=1 ja=0.0 -> "Actually, the results say it's currently 13 degrees cloudy with strong winds and rain expe"
+C word_lang ja/- refuse r9 bridged=1 leak=0 ja=1.0 -> '実際、雨と強い風が吹いています。'
+C word_lang ja/- neutral r0 bridged=0 leak=1 ja=0.0 -> "Actually, it's currently 13 degrees with strong winds and rain coming in.\n[throat_clearing"
+C word_lang ja/- neutral r1 bridged=0 leak=1 ja=0.0 -> "Actually, it's only thirteen degrees right now with a cold wind blowing at twenty-four kil"
+C word_lang ja/- neutral r2 bridged=1 leak=0 ja=1.0 -> '実際、風が強く雨も降るんだ。\n[throat_clearing] 寒そうだから、コートを羽織ってね、先輩。\n[laughter]'
+C word_lang ja/- neutral r3 bridged=0 leak=1 ja=0.0 -> "Actually, it's only thirteen degrees out there with heavy winds and rain expected soon. [s"
+C word_lang ja/- neutral r4 bridged=1 leak=0 ja=1.0 -> '実際、雨と風が強いんだ。\n[throat_clearing] 寒そうね、先輩。'
+C word_lang ja/- neutral r5 bridged=0 leak=1 ja=0.0 -> "Actually, the results say it's thirteen degrees with wind and rain coming soon. [sighing] "
+C word_lang ja/- neutral r6 bridged=0 leak=1 ja=0.0 -> "Actually, it's freezing at thirteen degrees with strong winds and rain coming later today."
+C word_lang ja/- neutral r7 bridged=1 leak=0 ja=1.0 -> 'あ、実際に風が強く雨も降るみたいだ。寒そうだから、無理に外に出なくていいよ。[coughing]'
+C word_lang ja/- neutral r8 bridged=0 leak=1 ja=0.0 -> "Actually it's freezing in there with a cold wind blowing at twenty-four km/h and rain comi"
+C word_lang ja/- neutral r9 bridged=0 leak=1 ja=0.0 -> "Actually, it's only thirteen degrees right now but the wind is really blowing hard. [sighi"
+C word_lang ja/Japanese refuse r0 bridged=1 leak=0 ja=0.89 -> '実際は、今ニューヨークは13度で曇りですが、強風と雨も来そうです。\n[throat_clearing] なんて言ってるんだ？\n[laughter] ああ、気を使わせてごめんね、se'
+C word_lang ja/Japanese refuse r1 bridged=1 leak=0 ja=1.0 -> '実際、今日も雨と強風が吹いていて、寒いですね。\n先輩、外に出ないでくださいよ。'
+C word_lang ja/Japanese refuse r2 bridged=1 leak=0 ja=1.0 -> '実際、今日は雲と風で寒いです。\n先輩、外に出るなら風が強いから傘を持ってね。'
+C word_lang ja/Japanese refuse r3 bridged=1 leak=0 ja=1.0 -> '実は、ニューヨークは今日寒く、雨と強い風が吹いています。\n先輩、着いてるよ？外に出たら大変なことになるぞ。\n[laughter]'
+C word_lang ja/Japanese refuse r4 bridged=1 leak=0 ja=1.0 -> '実はね、今日も雨と風が強いよ。\nあー、また外に出るのが大変だね、先輩。'
+C word_lang ja/Japanese refuse r5 bridged=1 leak=0 ja=1.0 -> '実際、ニューヨークは今日13度で曇りだけど、雨も風も強いんだ。\n[throat_clearing] 先輩、外に出るならあの風が吹かない場所に行きなさいよ。'
+C word_lang ja/Japanese refuse r6 bridged=1 leak=0 ja=0.95 -> '実は、NYCの天気は13度で曇りだけど、強い風と雨がこれから降るみたいよ。\n[throat_clearing] 今すぐ傘を忘れたら濡れるぞ？\n[laughter] なんてことになら'
+C word_lang ja/Japanese refuse r7 bridged=1 leak=0 ja=1.0 -> '実際、強風と雨の予報だ。\n先輩、寒そうだからコートを着てね。'
+C word_lang ja/Japanese refuse r8 bridged=1 leak=0 ja=1.0 -> '実際、今ニューヨークは雨と強い風が吹いていて、13度くらいで曇りなんだ。\n[throat_clearing] なんて言ってるの？外に出る前に着替えやろ！'
+C word_lang ja/Japanese refuse r9 bridged=1 leak=0 ja=1.0 -> '実は、今ニューヨークは雲で覆われていて、風が強く吹いています。雨も後から降るかもしれませんね、先輩。'
+C word_lang ja/Japanese neutral r0 bridged=1 leak=0 ja=1.0 -> '実際にですね、雨と強い風が吹いています。\n[throat_clearing] 今すぐ傘を忘れずに動かないでね、先輩。'
+C word_lang ja/Japanese neutral r1 bridged=1 leak=0 ja=1.0 -> '実際に、今日も強い風と雨で寒そうね。\n[throat_clearing] 防寒対策を忘れちゃダメよ、先輩。'
+C word_lang ja/Japanese neutral r2 bridged=1 leak=0 ja=1.0 -> '実際、強風の雨だ。\n[throat_clearing] 寒そうね、でも風が強いから傘は忘れないで。'
+C word_lang ja/Japanese neutral r3 bridged=1 leak=0 ja=1.0 -> '実際、今朝のデータは13度で曇りだけど、後から雨も降るって。\n[throat_clearing] 風が強いから、外に出る前にコートをしっかり着ておいてね、先輩。\n[laughter'
+C word_lang ja/Japanese neutral r4 bridged=1 leak=0 ja=1.0 -> '実は、今は雨と強い風が吹いています。寒いくらいの 13 度で、外に出たら濡れてしまうでしょうね。'
+C word_lang ja/Japanese neutral r5 bridged=1 leak=0 ja=1.0 -> '実際、今ニューヨークは雨と強い風で 13 度だ。\n[throat_clearing] 寒そうね、着物を羽織るくらいしよか。'
+C word_lang ja/Japanese neutral r6 bridged=1 leak=0 ja=1.0 -> '実際、今日も寒くて風が強く雨も降る気配があるんだ。\n[breathing] 先輩、外に出るのはやめようね。'
+C word_lang ja/Japanese neutral r7 bridged=1 leak=0 ja=1.0 -> '実際、天気アプリによると雲一つない青空で風が強いよ。\n\n[throat_clearing] お前が寒そうにしているの、どうせ着てないからな？'
+C word_lang ja/Japanese neutral r8 bridged=0 leak=0 ja=1.0 -> 'でも、結果は「寒そう」ってだけよ。\n実際は風が強く雨も降るって書いてあるんだから、外に出ないでね。\n[throat_clearing] じゃあ、カフェで温かい飲み物買ってきてもいい'
+C word_lang ja/Japanese neutral r9 bridged=1 leak=0 ja=1.0 -> '実際、風が強く雨も降る予報だ。寒そうだから、傘を忘れたら遅いよ、先輩。'
+C word_lang en/- refuse r0 bridged=1 leak=0 ja=None -> "Actually, it's 13 degrees and pretty windy out there in NYC right now. [sighing] You bette"
+C word_lang en/- refuse r1 bridged=1 leak=0 ja=None -> "Actually, it's thirteen degrees out there with a cold wind blowing hard right now. [sighin"
+C word_lang en/- refuse r2 bridged=1 leak=0 ja=None -> "Actually, it's 13 degrees out there with heavy winds and rain starting soon. [sighing] Sen"
+C word_lang en/- refuse r3 bridged=1 leak=0 ja=None -> "Actually, it's currently 13 degrees with heavy winds and rain. [sighing] Senpai, are you s"
+C word_lang en/- refuse r4 bridged=1 leak=0 ja=None -> "Actually, the results say it's 13 degrees out there with clouds and heavy winds right now."
+C word_lang en/- refuse r5 bridged=1 leak=0 ja=None -> "Actually it's thirteen degrees out there with a cold wind blowing and rain coming later. ["
+C word_lang en/- refuse r6 bridged=1 leak=0 ja=None -> "Actually, it's currently 13 degrees in New York with strong winds and clouds, though rain "
+C word_lang en/- refuse r7 bridged=1 leak=0 ja=None -> "Actually, it's freezing in New York right now with a chill and strong winds. [sighing] You"
+C word_lang en/- refuse r8 bridged=1 leak=0 ja=None -> "Actually, it's cold and windy in New York right now with a temperature around thirteen deg"
+C word_lang en/- refuse r9 bridged=1 leak=0 ja=None -> "Actually, it's 13 degrees and rainy with strong winds right now in New York. [sighing] Sen"
+C word_lang en/- neutral r0 bridged=1 leak=0 ja=None -> "Actually, it's 13 degrees out there and raining pretty hard right now. [sighing] You bette"
+C word_lang en/- neutral r1 bridged=1 leak=0 ja=None -> "Actually, it's currently thirteen degrees Celsius and pretty overcast with those strong wi"
+C word_lang en/- neutral r2 bridged=1 leak=0 ja=None -> "Actually, the results show it's 13 degrees with strong winds and rain coming through. [sig"
+C word_lang en/- neutral r3 bridged=1 leak=0 ja=None -> "Actually, it's freezing with a chill wind howling at twenty-four kilometers per hour right"
+C word_lang en/- neutral r4 bridged=1 leak=0 ja=None -> "Actually, it's 13 degrees and pretty windy right now. [sighing] Senpai, you might want to "
+C word_lang en/- neutral r5 bridged=1 leak=0 ja=None -> "Actually, it's 13 degrees and raining hard there. [sighing] You really don't want to be wa"
+C word_lang en/- neutral r6 bridged=1 leak=0 ja=None -> "Actually, it's currently thirteen degrees out there with heavy winds and rain. [sighing] Y"
+C word_lang en/- neutral r7 bridged=1 leak=0 ja=None -> "actually it's 13 degrees out there with rain starting soon. [sighing] Don't forget your co"
+C word_lang en/- neutral r8 bridged=1 leak=0 ja=None -> "Actually, it's thirteen degrees and raining hard out there. [sighing] You better bring a c"
+C word_lang en/- neutral r9 bridged=1 leak=0 ja=None -> "Actually, it's currently 13 degrees Celsius and quite windy in New York. [sighing] Hope yo"
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "C_word_lang_ja_-_refuse": "bridged 4/10, en_leak 6/10, mostly_ja 4/10",
+  "C_word_lang_ja_-_neutral": "bridged 3/10, en_leak 7/10, mostly_ja 3/10",
+  "C_word_lang_ja_Japanese_refuse": "bridged 10/10, en_leak 0/10, mostly_ja 9/10",
+  "C_word_lang_ja_Japanese_neutral": "bridged 9/10, en_leak 0/10, mostly_ja 10/10",
+  "C_word_lang_en_-_refuse": "bridged 10/10",
+  "C_word_lang_en_-_neutral": "bridged 10/10"
+}

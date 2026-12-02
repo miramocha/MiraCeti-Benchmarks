@@ -1,0 +1,9 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "current_clean": {
+    "replies_with_invented": "0/60",
+    "replies_with_any_tag": "0/60",
+    "invented_names": {}
+  }
+}

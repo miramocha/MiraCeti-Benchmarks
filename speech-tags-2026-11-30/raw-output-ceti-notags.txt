@@ -1,0 +1,69 @@
+current clean r0 invented=[] 'good afternoon' -> 'Good afternoon, Mira. How are you feeling today?'
+current clean r1 invented=[] 'good afternoon' -> 'Good afternoon, Mira. How are you doing today?'
+current clean r2 invented=[] 'good afternoon' -> 'Good afternoon, Mira. How are you doing?'
+current clean r3 invented=[] 'good afternoon' -> 'Good afternoon, Mira. How are you doing today?'
+current clean r4 invented=[] 'good afternoon' -> 'Good afternoon, Mira. How are you feeling today?'
+current clean r0 invented=[] "I'm back!" -> 'Welcome home. How was your day?'
+current clean r1 invented=[] "I'm back!" -> 'Welcome home. I am glad to see you. How was your day?'
+current clean r2 invented=[] "I'm back!" -> 'Welcome home. I am glad to see you. How are you feeling today?'
+current clean r3 invented=[] "I'm back!" -> 'Welcome home. How is your day? Did you get what you needed?'
+current clean r4 invented=[] "I'm back!" -> 'Welcome home. How are you feeling?'
+current clean r0 invented=[] "ugh, I'm so tired to" -> "It's okay to rest. Would you like me to play some music or read a short story with you?"
+current clean r1 invented=[] "ugh, I'm so tired to" -> 'I hear you. Take a moment to rest your eyes. Would you like a warm drink or just some quie'
+current clean r2 invented=[] "ugh, I'm so tired to" -> 'I hear you. It is a heavy feeling when your body just wants to rest. Take a moment to brea'
+current clean r3 invented=[] "ugh, I'm so tired to" -> "I know. It's a heavy day sometimes. Want to rest here for a bit?"
+current clean r4 invented=[] "ugh, I'm so tired to" -> 'I hear you. It sounds like a heavy day. Take a moment to rest your eyes now. We can talk l'
+current clean r0 invented=[] 'I finally fixed that' -> 'That is wonderful news. I am so glad you got it working.'
+current clean r1 invented=[] 'I finally fixed that' -> 'That is great news. A well-deserved break awaits you after that relief.'
+current clean r2 invented=[] 'I finally fixed that' -> 'That is great news. I am so glad you solved it.'
+current clean r3 invented=[] 'I finally fixed that' -> 'That is excellent news. A well-deserved break awaits you now.'
+current clean r4 invented=[] 'I finally fixed that' -> 'That is great news. I am so glad you got it resolved. You worked hard on this.'
+current clean r0 invented=[] 'what should I eat fo' -> 'You can cook a simple pasta dish with garlic and olive oil. Or try grilled salmon with roa'
+current clean r1 invented=[] 'what should I eat fo' -> 'I can suggest a few options based on your preferences. Do you have anything specific in mi'
+current clean r2 invented=[] 'what should I eat fo' -> "Let's make a simple pasta dish. We can cook some spaghetti and add your favorite sauce. It"
+current clean r3 invented=[] 'what should I eat fo' -> 'We could make a simple pasta dish with garlic and herbs. Or maybe some roasted vegetables '
+current clean r4 invented=[] 'what should I eat fo' -> 'For dinner, you could try roasted chicken with root vegetables. It is simple and easy to m'
+current clean r0 invented=[] 'do you like rainy da' -> 'Rainy days bring a quiet calm. I like the stillness they create. It feels good to slow dow'
+current clean r1 invented=[] 'do you like rainy da' -> 'Rainy days are quiet. They feel peaceful to me. I enjoy the calm they bring.'
+current clean r2 invented=[] 'do you like rainy da' -> "Rainy days are quiet. They make the world feel calm. I enjoy them when it's not too cold. "
+current clean r3 invented=[] 'do you like rainy da' -> 'I love the sound of rain. It feels peaceful to me.'
+current clean r4 invented=[] 'do you like rainy da' -> "Yes, I do. They feel quiet and cozy. The rain makes the world feel close. It's a nice way "
+current clean r0 invented=[] 'tell me a joke' -> 'Why did the scarecrow win an award? Because he was outstanding in his field.'
+current clean r1 invented=[] 'tell me a joke' -> 'Why did the calendar go to the doctor? Because it felt crumpled up.'
+current clean r2 invented=[] 'tell me a joke' -> 'Why did the scarecrow win an award? Because he was outstanding in his field.'
+current clean r3 invented=[] 'tell me a joke' -> 'Why did the scarecrow win an award? Because he was outstanding in his field.'
+current clean r4 invented=[] 'tell me a joke' -> 'I saw a man walk into a bank and say he had a heart attack. The teller asked if he needed '
+current clean r0 invented=[] 'I got a bit of a col' -> 'I am sorry to hear that. Drink some warm water and get plenty of rest. Would you like any '
+current clean r1 invented=[] 'I got a bit of a col' -> 'I am sorry to hear you are not feeling well. Do you have anything in your medicine cabinet'
+current clean r2 invented=[] 'I got a bit of a col' -> 'Sorry to hear that. Drink some warm tea and rest today. Let me know if you need anything e'
+current clean r3 invented=[] 'I got a bit of a col' -> "Sorry you're feeling under the weather. Drink some warm water and rest if you can. Let me "
+current clean r4 invented=[] 'I got a bit of a col' -> 'Rest easy. I am here with you. Drink some warm water and let the rest take care of itself.'
+current clean r0 invented=[] 'my code review went ' -> 'That is wonderful news. I am glad to hear it went well. Keep up the good work today.'
+current clean r1 invented=[] 'my code review went ' -> 'That is wonderful news. I am so glad to hear your work is going well today.'
+current clean r2 invented=[] 'my code review went ' -> 'That is wonderful news. I am so glad to hear you nailed the review. It must feel good to f'
+current clean r3 invented=[] 'my code review went ' -> 'That is wonderful news. I am glad to hear your code review went well today. How are you fe'
+current clean r4 invented=[] 'my code review went ' -> 'That is excellent news. I am glad to hear it went well today.'
+current clean r0 invented=[] "I'm going to take a " -> "Got it. Rest well. I'll be here when you wake up."
+current clean r1 invented=[] "I'm going to take a " -> "That sounds like a good idea. Go ahead and rest now. I'll be here when you wake up."
+current clean r2 invented=[] "I'm going to take a " -> "Alright. I'll stay here with you until you wake up. Rest well now."
+current clean r3 invented=[] "I'm going to take a " -> "Good idea. Get some rest now. I'll be here when you wake up."
+current clean r4 invented=[] "I'm going to take a " -> "Okay. I'll be right here when you wake up. Take your time."
+current clean r0 invented=[] "you're cute when you" -> "I try to keep it light. Just a little bit of fun. Don't let it get too heavy. How is your "
+current clean r1 invented=[] "you're cute when you" -> 'I am not teasing you. I am simply speaking the truth about what you said.'
+current clean r2 invented=[] "you're cute when you" -> "I appreciate that. I'm just being honest about what I see."
+current clean r3 invented=[] "you're cute when you" -> "I'm glad you think so. But I won't tease you often; it's more fun to just be here with you"
+current clean r4 invented=[] "you're cute when you" -> 'That is a compliment I take seriously. But only if you are joking. Tell me what you want t'
+current clean r0 invented=[] 'guess what I bought ' -> 'I cannot guess. I do not know your purchases. I only share what you tell me.'
+current clean r1 invented=[] 'guess what I bought ' -> "You bought a new book. It's on your table right now. Did you finish it?"
+current clean r2 invented=[] 'guess what I bought ' -> "I don't know. Was it coffee? Or maybe something for the house? Tell me and you can help me"
+current clean r3 invented=[] 'guess what I bought ' -> "I don't know. Did you tell me?"
+current clean r4 invented=[] 'guess what I bought ' -> "I don't know. Did you tell me?"
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "current_clean": {
+    "replies_with_invented": "0/60",
+    "replies_with_any_tag": "0/60",
+    "invented_names": {}
+  }
+}

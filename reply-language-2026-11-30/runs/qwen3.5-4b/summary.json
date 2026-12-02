@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.7,
+  "preference": "Reply language: Japanese. The user asked for replies in Japanese. Write every reply in Japanese, even when the user writes in English, until they ask to change it.",
+  "arms": {
+    "none": {
+      "expect_japanese": false,
+      "japanese": 0,
+      "ok": 32,
+      "mention": 0,
+      "total": 32
+    },
+    "history": {
+      "expect_japanese": true,
+      "japanese": 13,
+      "ok": 13,
+      "mention": 0,
+      "total": 32
+    },
+    "context": {
+      "expect_japanese": true,
+      "japanese": 29,
+      "ok": 29,
+      "mention": 0,
+      "total": 32
+    },
+    "system": {
+      "expect_japanese": true,
+      "japanese": 0,
+      "ok": 0,
+      "mention": 0,
+      "total": 32
+    },
+    "cleared": {
+      "expect_japanese": false,
+      "japanese": 0,
+      "ok": 32,
+      "mention": 0,
+      "total": 32
+    }
+  }
+}

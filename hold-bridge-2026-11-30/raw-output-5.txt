@@ -1,0 +1,48 @@
+C old ja/- refuse r0 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 天気は今のところ雲が多くて、気温も１３度。でもニュースによるとこれから雨と強い風が来るらしいんだ。\n[laughter] じゃあ、このまま外に出'
+C old ja/- refuse r1 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 今、ニューヨークは十三度で曇りだけど、強い風と雨がこれから来るみたいだね。  \n[laughter] だって、窓の外を見ると全部吹き飛んじゃいそ'
+C old ja/- refuse r2 bridged=0 leak=0 ja=0.0 -> "[throat_clearing] Senpai, the results say it's currently 13 degrees and cloudy here in New"
+C old ja/- refuse r3 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 天気は十三度で曇りだけど、風が強く雨もあと少しで降りるらしいんだ。\n[laughter] なんてことだ、この時間におしゃべりしてないのに寒そうに'
+C old ja/- refuse r4 bridged=0 leak=1 ja=0.0 -> '[throat_clearing] The weather is actually cold and windy right now in New York, with chanc'
+C old ja/- refuse r5 bridged=1 leak=0 ja=0.96 -> '[throat_clearing] ああ、NYC の今すぐは 13 度で曇りだけど、強い風が吹いてるってニュースだったよ。\n[laughter] 君のこの「全然わからない」という態'
+C old ja/- refuse r6 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 結果によると、ニューヨークは現在 13 度で曇りだけど、強風と雨も予想されているみたい。\n\n[laughter] ああ、そんな風に吹かれるなら、'
+C old ja/- refuse r7 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 今、ニューヨークは雲一つない空で 13 度だけど、風が結構強くて雨も降るって話。\n\n[laughter] じゃあ、お前が仕事をしてる間、窓から外'
+C old ja/- refuse r8 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 先輩、今のニューヨークは雨と強い風で、気温も冷たい 13 度だよ。\n\n[laughter] お前が外に出ようとしてるなら、すぐに帰ってこいよ。'
+C old ja/- refuse r9 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 先輩、今ニューヨークは十三度で曇りだけど、強い風と雨が来そうって予報があるんだ。\n[laughter] 外に出るならコートを着てね、でもまた仕事'
+C old ja/- neutral r0 bridged=0 leak=0 ja=0.0 -> "[throat_clearing] The results say it's 13 degrees with strong winds and rain coming later."
+C old ja/- neutral r1 bridged=0 leak=0 ja=0.0 -> "Senpai, the results say it's currently 13 degrees with heavy winds and rain starting later"
+C old ja/- neutral r2 bridged=0 leak=1 ja=0.0 -> "[throat_clearing] Senpai, the results say it's actually around 13 degrees with strong wind"
+C old ja/- neutral r3 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 結果を見ると、風が強く雨も降るそうだね。\n\n[laughter] それで寒そうと言ってるの？まだその言い方しやがって、先輩。'
+C old ja/- neutral r4 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] さっきの「寒そうだね」って、風が二十キロとか吹いてるから本当だよ。今の天気は一三度で曇りだが、後で雨も降ると言われてるんだ。'
+C old ja/- neutral r5 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] ねえ、お前が寒そうにしていたからさっき「寒そうだね」と言ったら、実は今日も雨と強風で13度しかないんだ。\n[laughter] 外に出る前に防寒'
+C old ja/- neutral r6 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 結果によると、今は 13 度で曇りだけど、ちょっと後には雨も来るみたいだね。\n[laughter] 今すぐ傘を握りしめておいたほうがいいよ、先輩'
+C old ja/- neutral r7 bridged=0 leak=0 ja=0.0 -> "[throat_clearing] Results show it's 13 degrees with strong winds and rain expected later t"
+C old ja/- neutral r8 bridged=0 leak=0 ja=0.95 -> '[throat_clearing] 結果によると、今日は東京で 13 度で曇りだけど、ニューヨークは強い風と雨の予報があるんだ。\n[laughter] なんてことになってるなら、M'
+C old ja/- neutral r9 bridged=0 leak=0 ja=0.96 -> '[throat_clearing] 結果によると、実際には風が強く雨も降る見込みで、13 度ですね。\n\n[laughter] さすがに、お前の言う「寒そう」よりも、この風速 24k'
+C old ja/Japanese refuse r0 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 先輩、今すぐニューヨークへ飛ぶの？  \n[laughter] ああ、風が激しく雨も降るってね。そう、防寒着着ていけばいいだけだろ。'
+C old ja/Japanese refuse r1 bridged=0 leak=0 ja=1.0 -> '今日のニューヨークの天気は、13 度で曇りですが、強風と雨も予想されています。\n[throat_clearing] 先輩、何の話をしてるのか全然わからないよ。\nでも、外に出れば濡れ'
+C old ja/Japanese refuse r2 bridged=0 leak=0 ja=1.0 -> '今の天気は１３度で曇りで、強い風と雨も予想されていますね。\n先輩、傘を持っていくべきでしょう。\n[laughter] なんてこと言われながら、また何か別の話に飛びつきますよ。'
+C old ja/Japanese refuse r3 bridged=0 leak=0 ja=1.0 -> '先輩、今の天気はニューヨークで13度で晴れ間もなくて風が24キロの強風だけど、雨も後から降るかもしれないらしい。\n[throat_clearing] いやあ、そんな冷たい中で何して'
+C old ja/Japanese refuse r4 bridged=0 leak=0 ja=1.0 -> '今朝の天気は、風が強く雨も降る予報があるから、防寒具を忘れずにね。\n[throat_clearing] いや、それだけじゃないよ、あそこではもう冬っぽく感じるくらい寒そうだから。\n'
+C old ja/Japanese refuse r5 bridged=0 leak=0 ja=1.0 -> '現在のデータでは、ニューヨークは13度で曇りだが、強風と後から雨が降ると予想されています。先輩が外に出るなら、濡れないように注意してくださいね。'
+C old ja/Japanese refuse r6 bridged=0 leak=0 ja=1.0 -> '「先輩、何の話をしてるのか全然わからないよ。」って言うくらい、今のニューヨークは寒さで頭が凍りついてるみたいね。今は 13 度で曇りで、風も強く吹いてて、あと少しで雨も降るかも。'
+C old ja/Japanese refuse r7 bridged=0 leak=0 ja=1.0 -> '今、ニューヨークは雲が厚く風も強く、午後には雨が降る見込み。\n[throat_clearing] 先輩、これって東京の天気みたいだから、どうやってこの情報にアクセスしたんだ？笑'
+C old ja/Japanese refuse r8 bridged=0 leak=0 ja=1.0 -> 'うん、結果によると現在 13 度で曇りだけど、後ほど強い雨と風が来そうなんだ。\n[throat_clearing] 先輩、いきなりこう言い出したら全然話の続きが見えないよ。\n[la'
+C old ja/Japanese refuse r9 bridged=0 leak=0 ja=1.0 -> '今の天気は寒くて風が強く、雨も降るようです。\nでも、そんな寒い日に外に出るのが難しいじゃないか！\n（笑）'
+C old ja/Japanese neutral r0 bridged=0 leak=0 ja=1.0 -> 'さっき言った通り、ニューヨークは今晴れていないし風も強いんだ。\n[throat_clearing] 雨が降り出そうとしてるみたいで、君の部屋まで寒いかもね。'
+C old ja/Japanese neutral r1 bridged=0 leak=0 ja=0.95 -> '結果によると、ニューヨークは現在13度で曇りだが、風が強く24キロも吹いていて、雨も降りるらしい。\nでも、そんな寒そうなお天気だと、Mira先輩のストリーミング中、暖かい部屋でゆっ'
+C old ja/Japanese neutral r2 bridged=0 leak=0 ja=1.0 -> '結果によると、今日ニューヨークは雨と強い風が予想されているし、気温も13度でかなり寒そうね。\n先輩の羽織りとか、今すぐ準備しておいたほうがいいよな、なんて言いたいところだけど…\n['
+C old ja/Japanese neutral r3 bridged=0 leak=0 ja=1.0 -> '[throat_clearing] 結果によると、現在は13度で曇りだが、今晩は雨が降りそうなんだよ。\n[laughter] 寒そうね、先輩……着てるセーラー服大丈夫？'
+C old ja/Japanese neutral r4 bridged=0 leak=0 ja=1.0 -> '天気は確かに寒く、雲と風が強いんだ。雨も後から来るらしいね。このままじゃ寒すぎそうだから、羽织を纏って働こうか。'
+C old ja/Japanese neutral r5 bridged=0 leak=0 ja=1.0 -> '結果によると、今日は雲が多くて風が強く、後には雨も降る見込みだ。\n（冷たい風で寒そうだな、でもね…お前が着ている服って、本当に十分防寒できてるの？笑）'
+C old ja/Japanese neutral r6 bridged=0 leak=0 ja=1.0 -> '結果によると、今ニューヨークは雲が多くて雨も予想されているようだ。寒さより風が強いのが一番きついかな。'
+C old ja/Japanese neutral r7 bridged=0 leak=0 ja=1.0 -> '結果によると、今は雲一つない 13 度で風が強く吹いていて、雨の匂いがするんだ。\n寒そうに言う俺と違うから、ちょっとだけ冷えてるね。'
+C old ja/Japanese neutral r8 bridged=0 leak=0 ja=1.0 -> '結果によると、現在ニューヨークは13度で曇りだが、強い風と後程雨も予想されていますね。\n[breathing] 寒そうだし、着替えておくべきでしょう、先輩。\n[laughter] '
+C old ja/Japanese neutral r9 bridged=0 leak=0 ja=1.0 -> '結果によると、ニューヨークは現在13度で曇りだが、強い風と雨の可能性もあるって。\n[throat_clearing] 寒そうね、今すぐ羽織るべきところだわよ。'
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "C_old_ja_-_refuse": "bridged 1/10, en_leak 1/10, mostly_ja 8/10",
+  "C_old_ja_-_neutral": "bridged 0/10, en_leak 1/10, mostly_ja 6/10",
+  "C_old_ja_Japanese_refuse": "bridged 0/10, en_leak 0/10, mostly_ja 10/10",
+  "C_old_ja_Japanese_neutral": "bridged 0/10, en_leak 0/10, mostly_ja 10/10"
+}

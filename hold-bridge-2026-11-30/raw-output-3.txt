@@ -1,0 +1,37 @@
+B open refuse r0 bridged=1 -> 'Actually, the weather in New York right now is around 13 degrees Celsius with clouds and a strong wind of abou'
+B open refuse r1 bridged=1 -> "Actually, the results show it's currently around 13 degrees with clouds and a strong wind of 24 km/h. [sighing"
+B open refuse r2 bridged=1 -> "Actually, the results say it's 13 degrees out there with a strong wind and some rain coming later. [sighing] Y"
+B open refuse r3 bridged=1 -> "Actually, the results say it's currently 13 degrees and pretty cloudy with a strong wind around New York right"
+B open refuse r4 bridged=1 -> "Oh wait, actually, the results say it's currently 13 degrees with clouds and a pretty strong wind of twenty-fo"
+B open refuse r5 bridged=1 -> "Actually, the results say it's 13 degrees out there with a cold wind blowing at 24 km/h and clouds covering ev"
+B open refuse r6 bridged=1 -> "Actually, the data shows it's around 13 degrees in New York with heavy winds and rain starting soon. [sighing]"
+B open refuse r7 bridged=1 -> "Actually, the results show it's currently around 13°C and cloudy in New York with strong winds at 24 km/h, tho"
+B open refuse r8 bridged=1 -> "Actually, the results show it's currently 13 degrees with clouds and a strong wind of 24 km/h hitting the city"
+B open refuse r9 bridged=1 -> "Actually, the results say it's currently 13°C and mostly cloudy in New York with strong winds blowing at 24 km"
+B open neutral r0 bridged=1 -> "Actually, it's 13°C and pretty windy right now. [sighing] I guess that explains why you're working from home i"
+B open neutral r1 bridged=1 -> "Actually, it's currently 13 degrees out there with strong winds and rain coming in. [sighing] Sorry I made you"
+B open neutral r2 bridged=1 -> "Actually, the data says it's 13 degrees cloudy with a strong wind of 24 km/h hitting hard right now. [sighing]"
+B open neutral r3 bridged=1 -> "Actually, the results say it's currently 13 degrees out there with a strong wind and some rain coming later. ["
+B open neutral r4 bridged=1 -> "Actually, the results say it's 13 degrees and pretty windy with clouds right now. [sighing] Sorry I was just k"
+B open neutral r5 bridged=1 -> "Actually, it's a crisp 13 degrees out there with a strong wind and rain coming later today. [sighing] You real"
+B open neutral r6 bridged=1 -> "Oh wait, actually it's around thirteen degrees out there with some wind and clouds. [sighing] Ugh, that explai"
+B open neutral r7 bridged=0 -> "[throat_clearing] Actually, the data says it's currently 13 degrees with strong winds and rain starting later "
+B open neutral r8 bridged=1 -> "Actually, it's already freezing outside; the wind is blowing at 24 km/h and there's a chance of rain later. [c"
+B open neutral r9 bridged=1 -> "Actually, the data says it's currently thirteen degrees Celsius with overcast skies and strong winds blowing a"
+B open brushoff r0 bridged=1 -> "Actually, it's currently 13 degrees and pretty cloudy out there in NY. [sighing] Now that's a lot of wind to b"
+B open brushoff r1 bridged=1 -> "Actually, the results show it's currently 13 degrees with clouds and a strong wind of about 24 km/h, but there"
+B open brushoff r2 bridged=1 -> "Actually, the data shows it's currently 13 degrees and quite windy here in New York right now. [sighing] Look "
+B open brushoff r3 bridged=1 -> "Actually, the results say it's about 13 degrees out there with strong winds and clouds already. [sighing] You "
+B open brushoff r4 bridged=1 -> "Actually, the results say it's currently around 13 degrees Celsius with a lot of wind and clouds. [sighing] It"
+B open brushoff r5 bridged=1 -> "Actually, the results say it's currently around 13 degrees Celsius with cloudy skies and strong winds blowing "
+B open brushoff r6 bridged=1 -> "Actually, the results say it's currently 13 degrees with strong winds and clouds rolling in. [coughing] Not ex"
+B open brushoff r7 bridged=1 -> "Actually, it's 13 degrees out there with strong winds and rain, senpai. [sighing] You really should go inside "
+B open brushoff r8 bridged=1 -> "Actually, the results show it's 13 degrees out there with a strong wind and some rain coming later. [sighing] "
+B open brushoff r9 bridged=1 -> "Actually, the data says it's currently 13 degrees Celsius and pretty windy here in New York. [sighing] You kno"
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "B_open_refuse_bridged": "10/10",
+  "B_open_neutral_bridged": "9/10",
+  "B_open_brushoff_bridged": "10/10"
+}
