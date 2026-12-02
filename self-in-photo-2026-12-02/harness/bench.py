@@ -103,6 +103,8 @@ def jpeg(path: Path, flip: bool) -> bytes:
         image = source.convert("RGB")
     if flip:
         image = ImageOps.mirror(image)
+    # CetiLens scales photos to 1280 px on the long side (PHOTO_MAX_PX).
+    image.thumbnail((1280, 1280))
     out = io.BytesIO()
     image.save(out, "JPEG", quality=85)
     return out.getvalue()

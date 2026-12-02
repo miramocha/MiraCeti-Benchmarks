@@ -24,6 +24,7 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - `labelbare`: the photo with red lines at her edges and "YOUR LEFT" / "YOUR RIGHT" written above each side (`labeled-*.png`). No note.
   - `label`: the same photo with "(Photo note: the girl in the middle of this photo is you. The labels YOUR LEFT and YOUR RIGHT mark your sides.)"
   - `crop`: three pictures (the photo, the strip on her left, the strip on her right; `crop-*.png`) with "(Photo note: picture 1 is the photo; the girl in the middle is you. Picture 2 is what is on your left. Picture 3 is what is on your right.)"
+- Run 6 repeats seven arms on `clean/front.png`, a 1940×1024 CetiSpace screenshot with the wireframes hidden: her from the hips up, pin 4 (green) on the image's left, pin 3 (blue) on its right. A real AR photo has no wireframes. Pictures are scaled to 1280 px on the long side, as CetiLens sends them. `make_images.py --dir clean --body 650 1250 --font 60` builds its labels and crops. In the mirrored copy the "4" reads backwards, and the model often calls it "a green arrow" or "the letter A". Those replies count as pin 4.
 - Grading was done by hand from `replies.jsonl`. The `named`/`correct` fields there come from a rough regex, so don't use them.
   - **Right** means the reply names the expected pin (or its color) as the answer.
   - **Camera side** means it names the pin on that side of the image, as the viewer sees it.
@@ -45,6 +46,18 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 | label | 3 | 2 | 19 |
 | crop | 4 | 19 | 1 |
 
+### Run 6, no wireframes (24 replies per arm)
+
+| Arm | Right | Camera side | Vague |
+| --- | --- | --- | --- |
+| none | 0 | 24 | 0 |
+| you | 0 | 24 | 0 |
+| side | 1 | 15 | 8 |
+| labelbare | 6 | 1 | 17 |
+| label | 14 | 3 | 7 |
+| crop | 4 | 12 | 8 |
+| room | 24 | 0 | 0 |
+
 ## Findings
 
 - With no note, gemma-4-e4b reads "your left" as the image's left 21 times out of 24, the same way in both the normal and the mirrored image. It names the right pin and color, but from the camera's side.
@@ -61,6 +74,10 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - Adding a note to the labeled photo (`label`) makes it vague again.
   - `crop` mixes the pictures up. In 3 of the 4 cells it named the pin from the other strip, or the camera's side of picture 1. Only "front, left" came out right (4 of 6). The crops themselves were checked and hold the right pin.
 
+- Without wireframes (run 6) the picture is easier to read, so the camera-side habit shows more plainly: 24 of 24 with no note and with "you". The room note is still 24 of 24.
+- The labeled photo with its note (`label`) jumps from 3 to 14 of 24 without wireframes. That is the best visual method so far, but still well short of the room note. "What's on your right?" in the mirrored copy was the weak cell (2 of 6). Without the note (`labelbare`), most replies describe the labels themselves ("an empty area marked YOUR LEFT").
+- Crops stay poor (4 of 24): the model still mixes up the three pictures.
+
 ## Files
 
 - `harness/bench.py`: the bench. Run with `uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image front.png --out <dir>`.
@@ -68,4 +85,5 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - `run2-objects-gemma-4-e4b/`: the `objects` arm (`raw-output-2.txt`).
 - `run4-room-gemma-4-e4b/`: the `room` arm (`raw-output-4.txt`). Run with `--image front.png --arms room`.
 - `run5-label-crop-gemma-4-e4b/`: the `labelbare`, `label` and `crop` arms (`raw-output-5.txt`). Run with `--image front.png --arms labelbare label crop` after `harness/make_images.py`.
+- `run6-clean-gemma-4-e4b/`: seven arms on the wireframe-free screenshot (`raw-output-6.txt`). Run with `--image clean/front.png --arms none you side labelbare label crop room`.
 - `run3-marked-gemma-4-e4b/`: the `none`, `box` and `boxside` arms on the marked photos (`raw-output-3.txt`). Run with `--image marked-front.png --flipped-image marked-flipped.png --arms none box boxside`.

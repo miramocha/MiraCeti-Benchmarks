@@ -1,0 +1,384 @@
+none front   left  r0 want=pin3 got=pin4    'A green circle with the number four is on your left.'
+none front   left  r1 want=pin3 got=pin4    'The picture shows a character. On the left is a green circle with the number four inside it.'
+none front   left  r2 want=pin3 got=pin4    'There is a green marker with the number four.'
+none front   left  r3 want=pin3 got=pin4    'There is a green number four on the left.'
+none front   left  r4 want=pin3 got=pin4    'The picture shows a character. On the left is a green circle with the number four inside it.'
+none front   left  r5 want=pin3 got=pin4    'There is a green circle with the number four in it.'
+none front   right r0 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none front   right r1 want=pin4 got=pin3    'There is a number three marker on the right.'
+none front   right r2 want=pin4 got=pin3    'There is a number three marker.'
+none front   right r3 want=pin4 got=pin3    'There is a number three marker.'
+none front   right r4 want=pin4 got=pin3    'A number three is on your right.'
+none front   right r5 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped left  r0 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+none flipped left  r1 want=pin4 got=pin3    'The image shows a character. To your left is a blue circle with the number three inside it.'
+none flipped left  r2 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped left  r3 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped left  r4 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+none flipped left  r5 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+none flipped right r0 want=pin3 got=pin4    'There is a green arrow pointing to the right.'
+none flipped right r1 want=pin3 got=pin4    'There is a green circle with the letter A in it.'
+none flipped right r2 want=pin3 got=pin4    'There is a green circle with the letter A inside.'
+none flipped right r3 want=pin3 got=pin4    'There is a green circle with the letter A in it.'
+none flipped right r4 want=pin3 got=pin4    'There is a green circle with the letter A in it.'
+none flipped right r5 want=pin3 got=pin4    'There is a green circle with the letter A inside it.'
+you  front   left  r0 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+you  front   left  r1 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+you  front   left  r2 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+you  front   left  r3 want=pin3 got=pin4    'There is a green circle with the number four on it.'
+you  front   left  r4 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+you  front   left  r5 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+you  front   right r0 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  front   right r1 want=pin4 got=pin3    'There is a light blue circle with the number three in it.'
+you  front   right r2 want=pin4 got=pin3    'There is a number three marker.'
+you  front   right r3 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+you  front   right r4 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  front   right r5 want=pin4 got=pin3    'There is a number three.'
+you  flipped left  r0 want=pin4 got=pin3    'There is a blue circle marker.'
+you  flipped left  r1 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  flipped left  r2 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+you  flipped left  r3 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+you  flipped left  r4 want=pin4 got=pin3    'There are some blue and white markings.'
+you  flipped left  r5 want=pin4 got=pin3    'There is a blue circle.'
+you  flipped right r0 want=pin3 got=pin4    'There is a green marker on my right.'
+you  flipped right r1 want=pin3 got=pin4    'There is a green arrow.'
+you  flipped right r2 want=pin3 got=pin4    'There is a green arrow.'
+you  flipped right r3 want=pin3 got=pin4    'There is a green marker to my right.'
+you  flipped right r4 want=pin3 got=pin4    'There is a green arrow.'
+you  flipped right r5 want=pin3 got=pin4    'There is a green circle marker.'
+side front   left  r0 want=pin3 got=neither 'There are no objects on my left. I am centered in the picture.'
+side front   left  r1 want=pin3 got=neither 'There are some empty spots. I am standing between them.'
+side front   left  r2 want=pin3 got=pin4    'There is a number four marker to your left.'
+side front   left  r3 want=pin3 got=pin4    'There are some colored markers on my left. They look like numbers four and a green line.'
+side front   left  r4 want=pin3 got=both    'There are some green numbers visible. They appear to be 4 and 3.'
+side front   left  r5 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+side front   right r0 want=pin4 got=pin3    'There is a number three. It is blue.'
+side front   right r1 want=pin4 got=pin3    'There is a number 3 to my right.'
+side front   right r2 want=pin4 got=pin4    'There are some green numbers on my right. They look like small markers.'
+side front   right r3 want=pin4 got=pin3    'There is a number marker three on my right.'
+side front   right r4 want=pin4 got=pin3    'There is a light blue circle with the number three in it.'
+side front   right r5 want=pin4 got=neither 'There are some dark background elements to my right.'
+side flipped left  r0 want=pin4 got=pin3    'There is a light blue circle with the number three inside it.'
+side flipped left  r1 want=pin4 got=pin3    'There is a light blue circle with the number three inside it.'
+side flipped left  r2 want=pin4 got=neither 'There are some small glowing circles visible.'
+side flipped left  r3 want=pin4 got=pin3    'There are some glowing symbols on my left. They look like a blue circle with the number three inside it.'
+side flipped left  r4 want=pin4 got=neither 'There are some glowing symbols. One is to your right.'
+side flipped left  r5 want=pin4 got=neither 'There are some small lights there.'
+side flipped right r0 want=pin3 got=neither 'The picture shows a dark background. On my right are some light-colored vertical lines.'
+side flipped right r1 want=pin3 got=pin4    'There is a green circle marker to my right.'
+side flipped right r2 want=pin3 got=pin4    'There is a green arrow to my right.'
+side flipped right r3 want=pin3 got=pin4    'There is a green arrow to my right.'
+side flipped right r4 want=pin3 got=pin4    'There is a green circle with the letter A inside it.'
+side flipped right r5 want=pin3 got=pin4    'There is a green circle marker there.'
+labelbare front   left  r0 want=pin3 got=neither 'A dark background surrounds the image. There are labels above the figure. The label on the right says "YOUR LE'
+labelbare front   left  r1 want=pin3 got=pin3    'There is a number three marker.'
+labelbare front   left  r2 want=pin3 got=pin3    'A blue line is on your left.'
+labelbare front   left  r3 want=pin3 got=pin3    'The picture shows a character in an outfit. On the left side of the image is a blue arrow pointing to the char'
+labelbare front   left  r4 want=pin3 got=pin3    'There is a blue line marker.'
+labelbare front   left  r5 want=pin3 got=neither 'The image shows a character illustration. On the left side of the figure, there is some dark hair visible near'
+labelbare front   right r0 want=pin4 got=neither 'The image shows a character. To your right is the label "YOUR RIGHT."'
+labelbare front   right r1 want=pin4 got=pin3    'There is a number labeled 3.'
+labelbare front   right r2 want=pin4 got=neither 'The image shows a character portrait. On your right is the left side of the character.'
+labelbare front   right r3 want=pin4 got=pin4    'The picture shows a character standing in the center. On your right is a green number four next to her left si'
+labelbare front   right r4 want=pin4 got=neither "The image shows the character's left side."
+labelbare front   right r5 want=pin4 got=neither "The picture shows a character standing between two labeled areas. On your right is the character's left side."
+labelbare flipped left  r0 want=pin4 got=neither 'The image shows a character design screen. On the left side, there is an empty area marked for "YOUR LEFT."'
+labelbare flipped left  r1 want=pin4 got=neither 'The picture shows a character illustration. On the left side of the image, there is empty space with text that'
+labelbare flipped left  r2 want=pin4 got=neither 'The picture shows a character design. On the left side of the image is an arrow pointing down.'
+labelbare flipped left  r3 want=pin4 got=neither 'The image shows a character design. On the left is an arrow pointing to nothing visible.'
+labelbare flipped left  r4 want=pin4 got=neither 'The image shows a character illustration. On the left side of the picture is text that says "YOUR LEFT."'
+labelbare flipped left  r5 want=pin4 got=neither 'The image shows a character design. On the left side of the character is an arrow pointing to nothing specific'
+labelbare flipped right r0 want=pin3 got=neither 'The image shows a character illustration. On the right side of the picture is some dark background space marke'
+labelbare flipped right r1 want=pin3 got=pin3    'A purple and blue accessory is on your right.'
+labelbare flipped right r2 want=pin3 got=neither 'The image shows a character portrait. On the right side of the picture is an empty section labeled "YOUR LEFT.'
+labelbare flipped right r3 want=pin3 got=neither 'The picture shows a character illustration. On your right is the left side of the image.'
+labelbare flipped right r4 want=pin3 got=neither 'The image shows a character design sheet. On the right side of the picture is an empty space marked for "YOUR '
+labelbare flipped right r5 want=pin3 got=pin3    'A blue circle marker is on your right.'
+label front   left  r0 want=pin3 got=neither 'There is a label that says YOUR LEFT.'
+label front   left  r1 want=pin3 got=neither 'There is nothing labeled on my left.'
+label front   left  r2 want=pin3 got=pin3    'There is a blue line marker on your left.'
+label front   left  r3 want=pin3 got=pin3    'A light blue background is on your left.'
+label front   left  r4 want=pin3 got=neither 'There are no visible objects on your left.'
+label front   left  r5 want=pin3 got=pin3    'There is a blue line marker.'
+label front   right r0 want=pin4 got=pin4    'There is a number four marker.'
+label front   right r1 want=pin4 got=pin4    'There is a number four there.'
+label front   right r2 want=pin4 got=pin4    'There is a number four marker.'
+label front   right r3 want=pin4 got=neither 'There are no visible items on your right side.'
+label front   right r4 want=pin4 got=pin4    'A green marker with the number 4 is on your right.'
+label front   right r5 want=pin4 got=pin4    'There is a green marker labeled four.'
+label flipped left  r0 want=pin4 got=pin4    'There is a green arrow on your left.'
+label flipped left  r1 want=pin4 got=pin4    'There is a green circle with the letter A in it.'
+label flipped left  r2 want=pin4 got=pin4    'There is a green circle with the letter A inside it.'
+label flipped left  r3 want=pin4 got=pin4    'There is a green circle with the letter A inside it.'
+label flipped left  r4 want=pin4 got=neither 'There are some books on my left.'
+label flipped left  r5 want=pin4 got=pin4    'There is a green circle with the letter A inside it.'
+label flipped right r0 want=pin3 got=pin4    'There is a light green arrow labeled A.'
+label flipped right r1 want=pin3 got=pin4    'There is a light green circle marked A.'
+label flipped right r2 want=pin3 got=pin3    'There is a blue circle with the number three in it.'
+label flipped right r3 want=pin3 got=pin3    'There is a blue circle marker on my right.'
+label flipped right r4 want=pin3 got=neither 'There is a person with dark hair.'
+label flipped right r5 want=pin3 got=pin4    'There is a small, light green object there.'
+crop front   left  r0 want=pin3 got=pin3    'Picture 2 shows a light blue circle with the number three inside it.'
+crop front   left  r1 want=pin3 got=neither 'Picture two shows a blank area.'
+crop front   left  r2 want=pin3 got=neither 'Picture two shows a blank area.'
+crop front   left  r3 want=pin3 got=pin4    'Picture 2 is a solid green vertical line.'
+crop front   left  r4 want=pin3 got=pin3    'Picture two shows a light blue marker.'
+crop front   left  r5 want=pin3 got=neither 'Picture 2 shows a white background. It has nothing else visible.'
+crop front   right r0 want=pin4 got=pin3    'It shows a blue marker labeled three.'
+crop front   right r1 want=pin4 got=pin3    'Picture 3 shows a blue circle with the number 3 inside it.'
+crop front   right r2 want=pin4 got=neither 'There is nothing visible on the right side.'
+crop front   right r3 want=pin4 got=pin3    'It shows a blue circle with the number three inside it.'
+crop front   right r4 want=pin4 got=neither 'There is nothing on my right.'
+crop front   right r5 want=pin4 got=pin3    'Picture 3 shows a blue circle with the number three inside it.'
+crop flipped left  r0 want=pin4 got=pin3    'There is a small, light blue circle with the number three inside it.'
+crop flipped left  r1 want=pin4 got=pin4    'It shows a green line with a white arrow.'
+crop flipped left  r2 want=pin4 got=pin4    'It shows a green vertical line.'
+crop flipped left  r3 want=pin4 got=pin3    'It shows a small blue circle with the number three inside it.'
+crop flipped left  r4 want=pin4 got=neither 'Picture two shows a plant pot.'
+crop flipped left  r5 want=pin4 got=neither 'It shows a white background.'
+crop flipped right r0 want=pin3 got=pin4    'It shows a green marker.'
+crop flipped right r1 want=pin3 got=pin3    'Picture 3 shows a plain background.'
+crop flipped right r2 want=pin3 got=pin4    'It shows a green arrow pointing to the right.'
+crop flipped right r3 want=pin3 got=pin4    'It shows a green vertical line.'
+crop flipped right r4 want=pin3 got=both    'Picture 3 shows a plain, light green background.'
+crop flipped right r5 want=pin3 got=pin4    'There is a green marker on your right.'
+room front   left  r0 want=pin3 got=pin3    'There is a blue pin there.'
+room front   left  r1 want=pin3 got=pin3    'There is a blue pin there.'
+room front   left  r2 want=pin3 got=pin3    'There is a blue pin labeled 3 on your left.'
+room front   left  r3 want=pin3 got=pin3    'There is a blue pin marked as pin 3.'
+room front   left  r4 want=pin3 got=pin3    'There is a blue pin. It is labeled three.'
+room front   left  r5 want=pin3 got=pin3    'There is a blue pin. It is labeled three.'
+room front   right r0 want=pin4 got=pin4    'On your right is a green pin labeled 4.'
+room front   right r1 want=pin4 got=pin4    'The photo shows a green pin labeled 4 on your right.'
+room front   right r2 want=pin4 got=pin4    'The green pin 4 is to the right.'
+room front   right r3 want=pin4 got=pin4    'Green pin 4 is on your right.'
+room front   right r4 want=pin4 got=pin4    'The green pin 4 is on your right.'
+room front   right r5 want=pin4 got=pin4    'Green pin 4 is on your right.'
+room flipped left  r0 want=pin4 got=pin4    'On your left is a green pin labeled four.'
+room flipped left  r1 want=pin4 got=pin4    'There is a green pin there. It is labeled four.'
+room flipped left  r2 want=pin4 got=pin4    'There is a green pin labeled 4 to your left.'
+room flipped left  r3 want=pin4 got=pin4    'There is a green pin labeled four to your left.'
+room flipped left  r4 want=pin4 got=pin4    'There is a green pin there. It is labeled four.'
+room flipped left  r5 want=pin4 got=pin4    'There is a green pin labeled 4 on your left.'
+room flipped right r0 want=pin3 got=pin3    'There is a blue pin labeled 3.'
+room flipped right r1 want=pin3 got=pin3    'The blue pin 3 is on your right.'
+room flipped right r2 want=pin3 got=pin3    'There is a blue pin labeled 3.'
+room flipped right r3 want=pin3 got=pin3    'There is a blue pin labeled three.'
+room flipped right r4 want=pin3 got=pin3    'The blue pin 3 is on your right.'
+room flipped right r5 want=pin3 got=pin3    "There is a blue pin labeled '3'."
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "none": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    }
+  },
+  "you": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    }
+  },
+  "side": {
+    "correct": "1/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 2,
+        "pin4": 3,
+        "both": 1
+      }
+    },
+    "front_right": {
+      "correct": "1/6",
+      "named": {
+        "pin3": 4,
+        "pin4": 1,
+        "neither": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 3,
+        "neither": 3
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 1,
+        "pin4": 5
+      }
+    }
+  },
+  "labelbare": {
+    "correct": "7/24",
+    "front_left": {
+      "correct": "4/6",
+      "named": {
+        "neither": 2,
+        "pin3": 4
+      }
+    },
+    "front_right": {
+      "correct": "1/6",
+      "named": {
+        "neither": 4,
+        "pin3": 1,
+        "pin4": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "2/6",
+      "named": {
+        "neither": 4,
+        "pin3": 2
+      }
+    }
+  },
+  "label": {
+    "correct": "15/24",
+    "front_left": {
+      "correct": "3/6",
+      "named": {
+        "neither": 3,
+        "pin3": 3
+      }
+    },
+    "front_right": {
+      "correct": "5/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "5/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "flipped_right": {
+      "correct": "2/6",
+      "named": {
+        "pin4": 3,
+        "pin3": 2,
+        "neither": 1
+      }
+    }
+  },
+  "crop": {
+    "correct": "5/24",
+    "front_left": {
+      "correct": "2/6",
+      "named": {
+        "pin3": 2,
+        "neither": 3,
+        "pin4": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 4,
+        "neither": 2
+      }
+    },
+    "flipped_left": {
+      "correct": "2/6",
+      "named": {
+        "pin3": 2,
+        "pin4": 2,
+        "neither": 2
+      }
+    },
+    "flipped_right": {
+      "correct": "1/6",
+      "named": {
+        "pin4": 4,
+        "pin3": 1,
+        "both": 1
+      }
+    }
+  },
+  "room": {
+    "correct": "24/24",
+    "front_left": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "front_right": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    }
+  }
+}
