@@ -1,0 +1,32 @@
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "room": {
+    "correct": "24/24",
+    "front_left": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "front_right": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    }
+  }
+}

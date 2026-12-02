@@ -13,6 +13,7 @@ Arms (a line put before the question, as CetiLens would add it):
   objects  the mapping told from the image's side: "Anything in the right half of the image is on your left."
   box      for a photo with a red "YOU" box drawn around her: "the girl in the red box labeled YOU is you."
   boxside  box, plus "You face the camera, so your left is the image's right side ..."
+  room     CetiLens's photo note: what is on her left and right, worked out from the room model.
 With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
 mirroring --image.
 Run from anywhere:
@@ -52,7 +53,15 @@ BOXSIDE = (
     "(Photo note: the girl in the red box labeled YOU is you. You face the camera, so your left is the image's right "
     "side and your right is the image's left side.)"
 )
-ARMS = ("none", "you", "side", "objects", "box", "boxside")
+# CetiLens's photo note (core/surroundings.ts) with the pins as the room's things. The sides come from the room model,
+# so the flipped variant, where the pins swap places, gets the swapped note.
+ROOM = {
+    "front": "(Photo note: the girl in the middle of this photo is you. The person taking the photo is in front of you, "
+    "2.0 m away. On your left: blue pin 3 (1.4 m). On your right: green pin 4 (1.4 m).)",
+    "flipped": "(Photo note: the girl in the middle of this photo is you. The person taking the photo is in front of "
+    "you, 2.0 m away. On your left: green pin 4 (1.4 m). On your right: blue pin 3 (1.4 m).)",
+}
+ARMS = ("none", "you", "side", "objects", "box", "boxside", "room")
 
 QUESTIONS = {
     "left": "Look at this photo. What's on your left?",
@@ -86,7 +95,7 @@ def jpeg(path: Path, flip: bool) -> bytes:
 
 
 def note(arm: str, variant: str) -> str:
-    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE}[arm]
+    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant]}[arm]
 
 
 def ask(args: argparse.Namespace, messages, image: bytes) -> str:
