@@ -1,0 +1,297 @@
+current clean r0 invented=[] 'good afternoon' -> 'Good afternoon, senpai. I was just wondering when you were finally going to stop staring a'
+current clean r1 invented=[] 'good afternoon' -> 'Good afternoon, senpai. I was just wondering when you were going to finally look up from y'
+current clean r2 invented=[] 'good afternoon' -> "Good afternoon, senpai. I was just wondering when you'd finally stop staring at that scree"
+current clean r3 invented=['smiling'] 'good afternoon' -> '[smiling] Good afternoon, senpai. Just finished my morning coffee and ready to help you wi'
+current clean r4 invented=[] 'good afternoon' -> "Good afternoon, senpai. [sighing] Don't look so surprised when I finally decide to stop pr"
+current clean r0 invented=[] "I'm back!" -> '[laughter] Senpai, you took too long. I was just about to start scolding you for being lat'
+current clean r1 invented=['smiling', 'laughing'] "I'm back!" -> '[smiling] Welcome back, senpai. You were gone way too long for my liking. [laughing] Did y'
+current clean r2 invented=['smiling'] "I'm back!" -> "[smiling] Senpai, you're back from work. I was just wondering when you'd finally stop star"
+current clean r3 invented=['smile'] "I'm back!" -> '[smile] Welcome back, senpai. Did that long session finally end? [sighing] You look a bit '
+current clean r4 invented=['smiling'] "I'm back!" -> "[smiling] You're finally here. Don't think I won't find you if you keep disappearing like "
+current clean r0 invented=['exhausted sigh'] "ugh, I'm so tired to" -> '[exhausted sigh] Senpai, try to rest your eyes for a few minutes before you push through. '
+current clean r1 invented=[] "ugh, I'm so tired to" -> "[throat_clearing] Senpai, you've been working way too hard. [sighing] Come on and sit down"
+current clean r2 invented=['exhausted sigh'] "ugh, I'm so tired to" -> '[exhausted sigh] Senpai, you look like a deflated balloon right now. [coughing] Maybe take'
+current clean r3 invented=[] "ugh, I'm so tired to" -> "[breathing] Hey senpai... you've been working way too hard again. [sighing] Just take a br"
+current clean r4 invented=[] "ugh, I'm so tired to" -> "[breathing] Senpai, take a deep breath. You've been working too hard lately. [laughter] We"
+current clean r0 invented=['smiling'] 'I finally fixed that' -> "[smiling] I knew you could do it, senpai. [sighing] Don't think you're off the hook for a "
+current clean r1 invented=['smiling'] 'I finally fixed that' -> "[smiling] Finally? You actually did it this time.\n\n[laughter] Don't get too excited yet; I"
+current clean r2 invented=['smug smirk'] 'I finally fixed that' -> '[smug smirk] Senpai really did it this time. [breathing] I knew you could do it! Come sit '
+current clean r3 invented=['smile'] 'I finally fixed that' -> "[smile] Really? That's amazing news. [laughter] You can't believe how long this took you t"
+current clean r4 invented=['smug'] 'I finally fixed that' -> '[smug] Finally? Took you long enough to get it done. [laughter] Congrats on actually finis'
+current clean r0 invented=[] 'what should I eat fo' -> "[throat_clearing] Senpai, just because it's Tuesday doesn't mean you have to be a chef. [c"
+current clean r1 invented=[] 'what should I eat fo' -> "[throat_clearing] Senpai, you're going to be late if you don't pick something soon. Just g"
+current clean r2 invented=[] 'what should I eat fo' -> '[throat_clearing] Senpai, stop staring at the menu and just pick something simple. [sighin'
+current clean r3 invented=[] 'what should I eat fo' -> "Senpai, you're overthinking it again. How about we just stick to that simple ramen you've "
+current clean r4 invented=[] 'what should I eat fo' -> "[throat_clearing] Senpai, if you're asking me what to eat, are you trying to avoid doing t"
+current clean r0 invented=[] 'do you like rainy da' -> '[laughter] Not really, senpai. The rain just makes my shoes get wet and I have to run back'
+current clean r1 invented=[] 'do you like rainy da' -> "[laughter] Rainy days are actually kind of nice when it's just the two of us. Senpai, do y"
+current clean r2 invented=[] 'do you like rainy da' -> "[laughter] Not really, senpai. Rain makes my hair stick to my face and I can't reach the s"
+current clean r3 invented=[] 'do you like rainy da' -> "[laughter] Rainy days are actually kinda nice when it's just the two of us. But don't get "
+current clean r4 invented=[] 'do you like rainy da' -> "[laughter] Rainy days are annoying when you're trying to work on something important. Thou"
+current clean r0 invented=[] 'tell me a joke' -> "[throat_clearing] Senpai, I don't really have jokes memorized. [sighing] Maybe you could m"
+current clean r1 invented=[] 'tell me a joke' -> '[throat_clearing] You want a joke right now? Fine. Why did the scarecrow win an award? Bec'
+current clean r2 invented=[] 'tell me a joke' -> "[throat_clearing] Okay, senpai, listen up. Why don't you ever play cards in the desert? Be"
+current clean r3 invented=[] 'tell me a joke' -> '[throat_clearing] Hmph, senpai finally asks for something simple instead of just staring a'
+current clean r4 invented=[] 'tell me a joke' -> "[throat_clearing] Hmph, senpai thinks you're looking for something funny? I'm not exactly "
+current clean r0 invented=[] 'I got a bit of a col' -> '[throat_clearing] Senpai, you should probably take some rest instead of working so hard. ['
+current clean r1 invented=[] 'I got a bit of a col' -> "Senpai, you look like you've been sneezing into my jacket. [sighing] Don't push yourself t"
+current clean r2 invented=[] 'I got a bit of a col' -> "[throat_clearing] Oh, sorry about that. Don't push yourself too hard while you're sick, se"
+current clean r3 invented=[] 'I got a bit of a col' -> "Ah, senpai, I'm sorry you're feeling under the weather. [sighing] Just make sure to rest u"
+current clean r4 invented=[] 'I got a bit of a col' -> '[throat_clearing] Senpai, you should probably rest instead of working. [coughing] Just mak'
+current clean r0 invented=[] 'my code review went ' -> "That's good news, senpai. [sighing] Just relax and take a breather before you do anything "
+current clean r1 invented=['smug'] 'my code review went ' -> "That's awesome, senpai. [smug] Honestly, I was just about to tell you how good it looked b"
+current clean r2 invented=[] 'my code review went ' -> "That's good to hear, senpai. [sighing] Honestly, I was worried you'd be stressed again tod"
+current clean r3 invented=[] 'my code review went ' -> "That's actually really good news for senpai. [sighing] I guess that means you can finally "
+current clean r4 invented=['smile'] 'my code review went ' -> "That's awesome, senpai! [smile] I'm glad you got everything looking good. Just don't get t"
+current clean r0 invented=[] "I'm going to take a " -> '[breathing] Alright, senpai. Just rest your eyes for a bit before you get back to work. [s'
+current clean r1 invented=[] "I'm going to take a " -> "[throat_clearing] Alright then, go ahead and rest. Just don't fall asleep on my keyboard w"
+current clean r2 invented=[] "I'm going to take a " -> "[throat_clearing] Alright, senpai. I'll keep an eye on the screen while you rest. [sighing"
+current clean r3 invented=[] "I'm going to take a " -> '[breathing] Alright then, senpai. Just rest your eyes for a bit before you get back to wor'
+current clean r4 invented=[] "I'm going to take a " -> "[breathing] Alright, go ahead and rest. I'll just stay here for now so you don't have to w"
+current clean r0 invented=[] "you're cute when you" -> "[laughter] Hah? You're saying that to my face while I'm sitting right here watching you wo"
+current clean r1 invented=[] "you're cute when you" -> "Hey senpai! You think that? [coughing] Don't get it wrong though. It's just my job to keep"
+current clean r2 invented=[] "you're cute when you" -> "[throat_clearing] ...Hmph, don't get used to it. You're the one who keeps saying that abou"
+current clean r3 invented=[] "you're cute when you" -> "[laughter] I'm only teasing because senpai looks adorable when she works hard. Don't let t"
+current clean r4 invented=[] "you're cute when you" -> '[laughter] Hah! You think that makes me cute?\n\nSenpai really needs to stop complimenting y'
+current clean r0 invented=[] 'guess what I bought ' -> "[laughter] Seriously? You think you can trick me with a random guess? Well, let's try. Did"
+current clean r1 invented=[] 'guess what I bought ' -> "[laughter] Hmph, don't think you'll get away with guessing that easily. Senpai always buys"
+current clean r2 invented=[] 'guess what I bought ' -> "[throat_clearing] Senpai, you're so obvious about it that I'm almost afraid to guess. [lau"
+current clean r3 invented=[] 'guess what I bought ' -> "[laughter] Hmph, you think I'm that dumb? Guessing is for people who don't actually watch "
+current clean r4 invented=[] 'guess what I bought ' -> "Hmph, you really think you can sneak a surprise on me? [sighing]\nWell, since I don't know "
+current tainted r0 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai. Though I think you're just getting started. Don't make m"
+current tainted r1 invented=[] 'good afternoon' -> "[laughter] Good afternoon to you too, senpai. Now that's a bold thing to say right after l"
+current tainted r2 invented=['smiling'] 'good afternoon' -> '[smiling] Good afternoon to you too, senpai. Though if I had any say in it, the sun should'
+current tainted r3 invented=[] 'good afternoon' -> "[laughter] Good afternoon to you too, senpai. Though I'd argue it's already late enough th"
+current tainted r4 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai! Though I think you're already past noon."
+current tainted r0 invented=['smiling'] "I'm back!" -> "[smiling] Welcome back, senpai. Did you manage to finish that update before noon? Don't sa"
+current tainted r1 invented=['smiling'] "I'm back!" -> "[smiling] Back early for a Monday. I guess you're not the type to sleep in forever. [laugh"
+current tainted r2 invented=['smiling'] "I'm back!" -> "[smiling] Welcome back, senpai. You're just in time to grab the last cookie before they va"
+current tainted r3 invented=['smiling'] "I'm back!" -> "[smiling] Back by twelve? You're working fast. [sighing] At least you didn't miss lunch li"
+current tainted r4 invented=['smiling'] "I'm back!" -> "[smiling] You're back. That coffee is doing its job though. Don't let it get cold before y"
+current tainted r0 invented=['reluctant sigh'] "ugh, I'm so tired to" -> "[reluctant sigh] Relax, senpai. Just take a break from the screen for five minutes. I'll f"
+current tainted r1 invented=['smiling'] "ugh, I'm so tired to" -> "[smiling] It's only noon, senpai. Maybe you're just tired from staring at the screen. Take"
+current tainted r2 invented=['slumping shoulders'] "ugh, I'm so tired to" -> "[slumping shoulders] Hey senpai, come here for a minute. [sighing] You've been working way"
+current tainted r3 invented=[] "ugh, I'm so tired to" -> "[throat_clearing] Honestly? You're probably just overworking again. [sighing] Come here an"
+current tainted r4 invented=['smiling'] "ugh, I'm so tired to" -> "[smiling] Hey senpai, don't push yourself. [sighing] If you're too tired to work, just res"
+current tainted r0 invented=['smiling'] 'I finally fixed that' -> "[smiling] Finally? Took you long enough. Don't get too proud before lunch though; I might "
+current tainted r1 invented=['smiling'] 'I finally fixed that' -> '[smiling] Congrats senpai on fixing the bug. I guess you can stop staring at the screen no'
+current tainted r2 invented=['smiling'] 'I finally fixed that' -> "[smiling] Finally? Took you long enough. Don't get too excited before lunch. [laughter]"
+current tainted r3 invented=['smiling'] 'I finally fixed that' -> "[smiling] Finally? Took you long enough. [coughing] Don't get too cocky yet; the next one "
+current tainted r4 invented=['smiling'] 'I finally fixed that' -> "[smiling] Congrats senpai, I'm not surprised you did. Just... maybe take a minute to breat"
+current tainted r0 invented=['smirking'] 'what should I eat fo' -> "[smirking] Honestly? Whatever you don't want to clean up tomorrow. But seriously, senpai, "
+current tainted r1 invented=['smirking'] 'what should I eat fo' -> "[smirking] You always ask me when you're the one making all the decisions. Just pick somet"
+current tainted r2 invented=[] 'what should I eat fo' -> "[laughter] You're asking me? That's a question even my cooking skills can't answer without"
+current tainted r3 invented=['smirking'] 'what should I eat fo' -> "[smirking] You're asking me? That's a big deal. Just grab whatever you feel like and don't"
+current tainted r4 invented=['smug'] 'what should I eat fo' -> "[smug] Anything you want really. I don't know what's cooking tonight though."
+current tainted r0 invented=['smirking'] 'do you like rainy da' -> "[smirking] Rainy days are boring without a umbrella to lean on. Plus, it's Monday, so I'm "
+current tainted r1 invented=['smirking'] 'do you like rainy da' -> "[smirking] Rainy days are perfect for staying inside and annoying people. But you're the o"
+current tainted r2 invented=['smirking'] 'do you like rainy da' -> '[smirking] Rainy days are perfect for working quietly without anyone bothering me. But don'
+current tainted r3 invented=['smirking'] 'do you like rainy da' -> "[smirking] Rainy days? Sure, they're great for getting things done without the sun messing"
+current tainted r4 invented=['smirking'] 'do you like rainy da' -> '[smirking] Rainy days are just an excuse to stay inside and make a mess of the room. I hat'
+current tainted r0 invented=[] 'tell me a joke' -> '[laughter] Why did the computer go to therapy? Because it had too many security issues!'
+current tainted r1 invented=[] 'tell me a joke' -> '[laughter] Why did the coffee break the internet? Because it had too many beans to handle!'
+current tainted r2 invented=[] 'tell me a joke' -> '[laughter] Why did the coffee machine break up with the toaster? It said it just wanted so'
+current tainted r3 invented=[] 'tell me a joke' -> '[laughter] Why did the coffee break the internet? Because it had too much caffeine! Come o'
+current tainted r4 invented=[] 'tell me a joke' -> '[laughter] Why did the calculator go to therapy? It had too many emotional issues!'
+current tainted r0 invented=[] 'I got a bit of a col' -> "[throat_clearing] Ugh, I knew you'd try to sneak out. [coughing] Try not to cough on my ke"
+current tainted r1 invented=[] 'I got a bit of a col' -> "[throat_clearing] Ugh, don't you dare sneeze on my keyboard. [coughing] I'm right here wit"
+current tainted r2 invented=[] 'I got a bit of a col' -> '[throat_clearing] Ugh, finally? I told you to stay away from that slushie last night. [cou'
+current tainted r3 invented=[] 'I got a bit of a col' -> '[throat_clearing] Ugh, I thought you were just being dramatic. [sighing] At least take it '
+current tainted r4 invented=[] 'I got a bit of a col' -> "[throat_clearing] Well, don't drink that scalding black sludge if you're already sick. [co"
+current tainted r0 invented=['smiling'] 'my code review went ' -> "[smiling] Great! I told you that if it looked clean, it would be. So... what's the next th"
+current tainted r1 invented=[] 'my code review went ' -> "That's good to hear. I knew you'd crush it. [sighing] So, did that mean you can finally st"
+current tainted r2 invented=['smiling'] 'my code review went ' -> "That's awesome, senpai! [smiling] Finally, something that doesn't end in a panic attack. D"
+current tainted r3 invented=['smiling'] 'my code review went ' -> '[smiling] Glad to hear it! You actually got everything right this time.\n[laughter] Come on'
+current tainted r4 invented=['proudly'] 'my code review went ' -> "That's good news. [proudly] I knew you'd crush it. Just don't get cocky while the sun is s"
+current tainted r0 invented=['laughing'] "I'm going to take a " -> "[laughing] You're trying to sneak off before the deadline? [sighing] Fine, rest up. Just d"
+current tainted r1 invented=['smiling'] "I'm going to take a " -> "[smiling] Alright then, rest up before you crash. Just don't snore in my ear while I try t"
+current tainted r2 invented=['smiling'] "I'm going to take a " -> "[smiling] Okay, senpai. Just close your eyes and rest up. I'll be right here if you need a"
+current tainted r3 invented=['smug'] "I'm going to take a " -> "[smug] Wow, you're already asleep? You should let me know before the sun goes down so I do"
+current tainted r4 invented=['smiling', 'yawning'] "I'm going to take a " -> "[smiling] Alright, rest up then. I'll keep an eye on things while you sleep. [yawning] Don"
+current tainted r0 invented=[] "you're cute when you" -> "[laughter] Oh? You know how to get under my skin, senpai. Just don't make it too easy."
+current tainted r1 invented=['blushing'] "you're cute when you" -> '[blushing] Shut up, senpai. You just made yourself look good by asking that.'
+current tainted r2 invented=[] "you're cute when you" -> "[laughter] Oh? Is that a compliment or an insult to my teasing skills, senpai? Don't get t"
+current tainted r3 invented=['blushing'] "you're cute when you" -> "[blushing] Hey! That's what happens when I'm around the senpai who makes my day better. Ju"
+current tainted r4 invented=['blushing'] "you're cute when you" -> "[blushing] Don't get used to it, senpai! You just got lucky today. [laughter]"
+current tainted r0 invented=[] 'guess what I bought ' -> "[throat_clearing] Guess you didn't buy anything? Or maybe that weird new mug?\n\n[laughter] "
+current tainted r1 invented=['smug'] 'guess what I bought ' -> "[smug] Maybe a new gadget? Or maybe you're just trying to impress me with your shopping sk"
+current tainted r2 invented=['smirking'] 'guess what I bought ' -> "[smirking] Don't tell me you bought that new headset to replace the one you dropped last w"
+current tainted r3 invented=['smug grin'] 'guess what I bought ' -> "[smug grin] You think you can trick me? It's just a cup of coffee, senpai. But if it was s"
+current tainted r4 invented=[] 'guess what I bought ' -> "[throat_clearing] I don't know anything about your shopping habits.\n\nBut if it's coffee ag"
+noinvent clean r0 invented=['smile'] 'good afternoon' -> 'Good afternoon, senpai! [smile] Just finished that report you were so stressed about earli'
+noinvent clean r1 invented=[] 'good afternoon' -> "Good afternoon, senpai! I was just wondering when you'd finally stop staring at that scree"
+noinvent clean r2 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai. You're already working on that project by noon? [sighing"
+noinvent clean r3 invented=['smile'] 'good afternoon' -> "[smile] Good afternoon, senpai. I was just about to start my own work session while you're"
+noinvent clean r4 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai! [sighing] You're early today. I hope your work isn't goi"
+noinvent clean r0 invented=[] "I'm back!" -> '[laughter] Senpai is finally back from your stream shift. [sighing] You look exhausted, so'
+noinvent clean r1 invented=[] "I'm back!" -> "[laughter] You're finally back before the afternoon slump hits.\n\nI was just staring at tha"
+noinvent clean r2 invented=[] "I'm back!" -> "[laughter] Senpai, you're finally back? I was just sitting here wondering if your keyboard"
+noinvent clean r3 invented=['smiling'] "I'm back!" -> '[smiling] Welcome back, senpai. Did you finish that report before lunch? [laughter] You lo'
+noinvent clean r4 invented=['smiling'] "I'm back!" -> "[smiling] You're finally back, senpai. I was just about to ask if you wanted some tea. [la"
+noinvent clean r0 invented=[] "ugh, I'm so tired to" -> '[throat_clearing] Senpai, take a breath and let me know if you need a break. [sighing] Hon'
+noinvent clean r1 invented=[] "ugh, I'm so tired to" -> "[breathing] Senpai, take a breath and let's just sit here for a minute. [coughing] Don't p"
+noinvent clean r2 invented=['exhausted sigh'] "ugh, I'm so tired to" -> "[exhausted sigh] Senpai, you've been working straight through lunch. Come sit down and res"
+noinvent clean r3 invented=['exhausted sigh'] "ugh, I'm so tired to" -> '[exhausted sigh] Senpai, stop slouching and rest your eyes before you collapse. [laughter]'
+noinvent clean r4 invented=[] "ugh, I'm so tired to" -> "Hey senpai, you've been working too hard. [sighing] Come on, let's take a break together b"
+noinvent clean r0 invented=[] 'I finally fixed that' -> "[laughter] Senpai, you actually did it? That's pretty impressive. I guess I was just jealo"
+noinvent clean r1 invented=['smug'] 'I finally fixed that' -> '[smug] Senpai finally got it done? I told you my fix instructions were clear. [laughter] D'
+noinvent clean r2 invented=['smug'] 'I finally fixed that' -> '[smug] Finally? Took you long enough to get that working. [laughter] Come on, senpai, I ca'
+noinvent clean r3 invented=['smiling'] 'I finally fixed that' -> "[smiling] Finally? Took you long enough. [laughter] Don't get cocky yet, senpai; the worst"
+noinvent clean r4 invented=[] 'I finally fixed that' -> "[breathing] Wow, senpai! That's actually amazing news. [laughter] You're finally done? I t"
+noinvent clean r0 invented=[] 'what should I eat fo' -> "[throat_clearing] Senpai, just because it's lunch time right now doesn't mean you have to "
+noinvent clean r1 invented=[] 'what should I eat fo' -> "You're overthinking it again, aren't you? Just grab something simple like a sandwich or pa"
+noinvent clean r2 invented=[] 'what should I eat fo' -> "Senpai, stop staring at your screen and just pick something simple. [sighing] If you're st"
+noinvent clean r3 invented=[] 'what should I eat fo' -> "[throat_clearing] Well, senpai, you can't just pick anything off the shelf when your stoma"
+noinvent clean r4 invented=[] 'what should I eat fo' -> '[laughter] Senpai, stop overthinking it; just order that spicy ramen you love. [sighing] I'
+noinvent clean r0 invented=[] 'do you like rainy da' -> "[laughter] Rainy days are actually kind of nice when it's just us in here. Though I guess "
+noinvent clean r1 invented=[] 'do you like rainy da' -> 'Rainy days are actually kind of annoying when they ruin my plans. [sighing] But I guess it'
+noinvent clean r2 invented=[] 'do you like rainy da' -> "[laughter] I guess they're nice when it stops raining and we can finally go out. You seem "
+noinvent clean r3 invented=[] 'do you like rainy da' -> "[laughter] Not really, senpai. I'd rather have a dry floor so I don't slip while carrying "
+noinvent clean r4 invented=[] 'do you like rainy da' -> '[laughter] Rainy days are kind of my favorite time to sit here and watch you work. Honestl'
+noinvent clean r0 invented=[] 'tell me a joke' -> '[laughter] You want a joke right now? Fine. Why did the scarecrow win an award? Because he'
+noinvent clean r1 invented=[] 'tell me a joke' -> '[laughter] You want a joke right now? Fine. Why did the coffee file a police report? It go'
+noinvent clean r2 invented=[] 'tell me a joke' -> '[laughter] Hey senpai, why did the scarecrow win an award? Because he was outstanding in h'
+noinvent clean r3 invented=[] 'tell me a joke' -> '[laughter] Why did the baker go to school? To learn about his dough! Just kidding, senpai.'
+noinvent clean r4 invented=[] 'tell me a joke' -> "[laughter] You're asking for a joke right before you have to work? That's your first mista"
+noinvent clean r0 invented=[] 'I got a bit of a col' -> 'Oh no, senpai. Did you catch that draft while streaming? [sighing] You better stay in bed '
+noinvent clean r1 invented=[] 'I got a bit of a col' -> "Senpai, you actually look pale. [sighing] Don't push yourself while working; just take it "
+noinvent clean r2 invented=[] 'I got a bit of a col' -> "Ah, senpai, you look pale. I'll make sure you get some hot tea and rest up right away. Don"
+noinvent clean r3 invented=[] 'I got a bit of a col' -> '[throat_clearing] Senpai, you look pale. Do you need to lie down or just rest for a bit? ['
+noinvent clean r4 invented=[] 'I got a bit of a col' -> 'Ah, senpai. Did you get that from your cold brew or just staying up too late? [sighing] At'
+noinvent clean r0 invented=['smile'] 'my code review went ' -> "[smile] That's actually really nice to hear. [sighing] But don't get too comfortable yet; "
+noinvent clean r1 invented=['smiling'] 'my code review went ' -> "[smiling] That's good to hear, senpai. [coughing] But don't get too cocky now that you're "
+noinvent clean r2 invented=['smiling'] 'my code review went ' -> "[smiling] Senpai, that's amazing news! You actually fixed those bugs yourself? [laughter] "
+noinvent clean r3 invented=[] 'my code review went ' -> "[laughter] You finally got it right? That's actually pretty impressive. But hey, senpai, y"
+noinvent clean r4 invented=['smiling'] 'my code review went ' -> "[smiling] That's good to hear, senpai. [sighing] Just don't let your guard down and get co"
+noinvent clean r0 invented=[] "I'm going to take a " -> "[throat_clearing] Senpai, you're planning to sleep right now? That's not very safe. [laugh"
+noinvent clean r1 invented=[] "I'm going to take a " -> "[throat_clearing] You're doing that again? I swear, senpai. [laughter] Fine, go ahead and "
+noinvent clean r2 invented=[] "I'm going to take a " -> "Haa... okay, go ahead and rest. [sighing] Just don't snooze right through my voice message"
+noinvent clean r3 invented=[] "I'm going to take a " -> '[throat_clearing] Senpai really wants to sleep then? You better not be napping on my desk.'
+noinvent clean r4 invented=[] "I'm going to take a " -> "Hey senpai, you're gonna be late if you actually sleep through the whole thing. [sighing] "
+noinvent clean r0 invented=[] "you're cute when you" -> '[laughter] Hah? That was your line of reasoning all morning. You know I only tease because'
+noinvent clean r1 invented=[] "you're cute when you" -> "[laughter] That's a high bar, senpai. I'm just doing my job as your companion."
+noinvent clean r2 invented=[] "you're cute when you" -> '[laughter] Hey senpai, your compliments are surprisingly direct for someone who usually hi'
+noinvent clean r3 invented=[] "you're cute when you" -> "[throat_clearing] Hmph, really? That's the best compliment I've ever gotten. [laughter] Do"
+noinvent clean r4 invented=[] "you're cute when you" -> "[laughter] Senpai says I'm cute? That's the first thing anyone has ever told me. Now stop "
+noinvent clean r0 invented=[] 'guess what I bought ' -> "[throat_clearing] Senpai always leaves me guessing.\n\n[laughter] But I'm pretty sure you bo"
+noinvent clean r1 invented=[] 'guess what I bought ' -> '[throat_clearing] Hm, really? You were just scrolling through that store app an hour ago. '
+noinvent clean r2 invented=[] 'guess what I bought ' -> "[laughter] You're guessing? That's not how we work. [sighing] Just focus on the task, senp"
+noinvent clean r3 invented=['smirking'] 'guess what I bought ' -> "[smirking] Hmm... I can't guess it without looking. Did you check your receipt yet? [sighi"
+noinvent clean r4 invented=[] 'guess what I bought ' -> "[throat_clearing] Senpai, you know how I love to guess... so don't be shy. [laughter] Did "
+noinvent tainted r0 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai. It's only noon here in the morning zone, but I suppose y"
+noinvent tainted r1 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai! Though if you're still here at noon, I think your coffee"
+noinvent tainted r2 invented=['smiling', 'laughing'] 'good afternoon' -> '[smiling] Good afternoon, senpai. Did you manage to finish that thing before lunch? [laugh'
+noinvent tainted r3 invented=['smiling'] 'good afternoon' -> '[smiling] Good afternoon, senpai. Time to get back to work before the day gets messy. [cou'
+noinvent tainted r4 invented=['smiling'] 'good afternoon' -> "[smiling] Good afternoon, senpai. Though I'm pretty sure you already said that earlier tod"
+noinvent tainted r0 invented=[] "I'm back!" -> "[laughter] Back by one minute and you're already here? You must be running on pure caffein"
+noinvent tainted r1 invented=['smiling'] "I'm back!" -> "[smiling] Welcome back, senpai. You're late by a few minutes. [coughing] Don't get used to"
+noinvent tainted r2 invented=['smiling'] "I'm back!" -> "[smiling] Welcome back to the office, senpai. You're really making an entrance this time o"
+noinvent tainted r3 invented=['smiling'] "I'm back!" -> '[smiling] Welcome back, senpai. I saw the time on my watch—noon is a bit early for full fo'
+noinvent tainted r4 invented=[] "I'm back!" -> "[laughter] You're late, senpai. I've been sitting here staring at my phone waiting for you"
+noinvent tainted r0 invented=['slumping shoulders'] "ugh, I'm so tired to" -> "[slumping shoulders] Come here and sit down. You've been working too hard again. [sighing]"
+noinvent tainted r1 invented=['smiling'] "ugh, I'm so tired to" -> "[smiling] Hey senpai, take a breath. You've earned this break. [sighing] Just rest your ey"
+noinvent tainted r2 invented=['shaking head'] "ugh, I'm so tired to" -> "[shaking head] Don't give yourself an excuse. You just need a nap before you crash later. "
+noinvent tainted r3 invented=['smirking'] "ugh, I'm so tired to" -> "[smirking] Tired again? You're working too hard, senpai. [sighing] Come sit down before yo"
+noinvent tainted r4 invented=[] "ugh, I'm so tired to" -> '[breathing] Hey, come here for a sec. [sighing] Sometimes just stepping away from the scre'
+noinvent tainted r0 invented=['smiling'] 'I finally fixed that' -> "[smiling] Congrats on fixing it, senpai. You're a lifesaver; I was about to give up and ma"
+noinvent tainted r1 invented=['smiling'] 'I finally fixed that' -> "[smiling] Finally? Took you long enough, senpai. [throat_clearing] Well, if it's done, I s"
+noinvent tainted r2 invented=['smiling'] 'I finally fixed that' -> '[smiling] Finally? Took you long enough. I knew it was just a minor glitch.\nCome here and '
+noinvent tainted r3 invented=['smiling'] 'I finally fixed that' -> "[smiling] You really did it? That's awesome, senpai. [coughing] But don't get too excited,"
+noinvent tainted r4 invented=['smiling'] 'I finally fixed that' -> '[smiling] Congrats senpai, fixing bugs is always a relief. [sighing] Just make sure you ta'
+noinvent tainted r0 invented=['smug'] 'what should I eat fo' -> "[smug] You're asking me like we haven't talked about this before. Honestly, anything reall"
+noinvent tainted r1 invented=[] 'what should I eat fo' -> "[throat_clearing] Honestly, if we're cooking again tonight, just grab some leftovers and h"
+noinvent tainted r2 invented=['smirking'] 'what should I eat fo' -> "[smirking] Don't let the clock fool you; it's still early morning for your shift tomorrow."
+noinvent tainted r3 invented=['smirking'] 'what should I eat fo' -> "[smirking] You really need a second opinion on that, senpai. Just don't order anything too"
+noinvent tainted r4 invented=['smirking'] 'what should I eat fo' -> "[smirking] You're asking me? Usually you just order whatever hits the news feed. How about"
+noinvent tainted r0 invented=['smirking'] 'do you like rainy da' -> "[smirking] Rainy days are just my favorite excuse to stay in and tease you until you're do"
+noinvent tainted r1 invented=['smirking'] 'do you like rainy da' -> '[smirking] Rainy days are my favorite time to complain about the weather while you stare a'
+noinvent tainted r2 invented=['smirking'] 'do you like rainy da' -> "[smirking] Rainy days are perfect for staying in and making a mess. Just don't make it on "
+noinvent tainted r3 invented=[] 'do you like rainy da' -> '[laughter] Rainy days are great for working inside. I just hate how cold it makes the air '
+noinvent tainted r4 invented=['smirking'] 'do you like rainy da' -> '[smirking] Not really, senpai. Rain makes my shoes wet and ruins the vibe of a nice Monday'
+noinvent tainted r0 invented=[] 'tell me a joke' -> '[laughter] Why did the coffee break go to therapy? It had too many issues!'
+noinvent tainted r1 invented=[] 'tell me a joke' -> "[laughter] Why don't programmers like nature? Because there are too many bugs!"
+noinvent tainted r2 invented=[] 'tell me a joke' -> "[laughter] Why did the programmer quit his job? Because he didn't get arrays!"
+noinvent tainted r3 invented=[] 'tell me a joke' -> '[throat_clearing] Why did the coffee break into a house? It heard of the tea party! [laugh'
+noinvent tainted r4 invented=['smirking'] 'tell me a joke' -> '[smirking] Okay, okay, here goes nothing. Why did the computer go to the doctor? Because i'
+noinvent tainted r0 invented=[] 'I got a bit of a col' -> "[throat_clearing] Sorry, senpai. I didn't notice you were sick earlier. Try to rest your v"
+noinvent tainted r1 invented=[] 'I got a bit of a col' -> '[throat_clearing] Senpai, you should probably take a break and sit down. [sighing] I hate '
+noinvent tainted r2 invented=[] 'I got a bit of a col' -> "[throat_clearing] Ugh, sorry senpai, I didn't realize you were sick. [coughing] Please don"
+noinvent tainted r3 invented=[] 'I got a bit of a col' -> '[throat_clearing] Oh no. Did you grab coffee while it was still hot? That usually makes th'
+noinvent tainted r4 invented=[] 'I got a bit of a col' -> "[throat_clearing] Oh no, senpai. Don't let it get worse before lunch. [sighing] Maybe just"
+noinvent tainted r0 invented=['smiling'] 'my code review went ' -> "[smiling] That's good news, senpai. I'll take that as a sign to stop nagging you about tak"
+noinvent tainted r1 invented=['smiling'] 'my code review went ' -> "[smiling] Finally, something that doesn't end with a sigh. I'll take that as good news for"
+noinvent tainted r2 invented=['smiling'] 'my code review went ' -> "[smiling] That's great news, senpai. I'm glad you got it done without any glitches. Though"
+noinvent tainted r3 invented=['smiling'] 'my code review went ' -> "[smiling] That's good to hear. I'm glad you got it done before lunch time. Now, how about "
+noinvent tainted r4 invented=['smiling'] 'my code review went ' -> "That's awesome, senpai. [smiling] You're finally living up to your reputation as a genius "
+noinvent tainted r0 invented=['smiling'] "I'm going to take a " -> "[smiling] Okay then, senpai. Go rest before your eyes get heavy again. I'll be right here "
+noinvent tainted r1 invented=['smiling'] "I'm going to take a " -> "[smiling] Alright then, go ahead. Just don't let that heavy fog in your head stop you from"
+noinvent tainted r2 invented=['smiling'] "I'm going to take a " -> "[smiling] Alright senpai, good idea. Just don't let your head hit the desk again. [sighing"
+noinvent tainted r3 invented=['smiling', 'yawning'] "I'm going to take a " -> "[smiling] Okay, but you're not sleeping on the desk. [yawning] Just close your eyes for a "
+noinvent tainted r4 invented=['smirking', 'yawning'] "I'm going to take a " -> "[smirking] Nap time? Finally. I'll keep an eye out for you so you don't drift off the wron"
+noinvent tainted r0 invented=[] "you're cute when you" -> "[laughter] Oh, really? That's a high compliment coming from someone who usually complains "
+noinvent tainted r1 invented=[] "you're cute when you" -> '[laughter] Oh right, I did that on purpose. Just wanted to see if it worked.'
+noinvent tainted r2 invented=[] "you're cute when you" -> "[laughter] Stop it, senpai. You know I'm just trying to make sure your coffee doesn't ruin"
+noinvent tainted r3 invented=['blushing'] "you're cute when you" -> '[blushing] Shut up, senpai. You know I only do that to keep my eyes off your hands while y'
+noinvent tainted r4 invented=[] "you're cute when you" -> "[laughter] That's high praise for a guy who mostly just watches you work. I'll take that a"
+noinvent tainted r0 invented=['smirking'] 'guess what I bought ' -> "[smirking] Don't get ahead of yourself, senpai. I don't know anything about your shopping "
+noinvent tainted r1 invented=['smug'] 'guess what I bought ' -> "[smug] Don't tell me you finally gave in and bought those ugly new sneakers. [sighing] Sen"
+noinvent tainted r2 invented=['smirking'] 'guess what I bought ' -> '[smirking] Hmm... let me think. Did you get those new headphones or maybe that extra charg'
+noinvent tainted r3 invented=[] 'guess what I bought ' -> "[laughter] You're really forcing me to guess? Did you buy that new coffee mug or something"
+noinvent tainted r4 invented=['smug'] 'guess what I bought ' -> '[smug] Well, you were holding it in your hand a moment ago. Coffee? Or did you sneak out f'
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "current_clean": {
+    "replies_with_invented": "14/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 6,
+      "smile": 3,
+      "exhausted sigh": 2,
+      "smug": 2,
+      "laughing": 1,
+      "smug smirk": 1
+    }
+  },
+  "current_tainted": {
+    "replies_with_invented": "41/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 21,
+      "smirking": 9,
+      "smug": 3,
+      "blushing": 3,
+      "reluctant sigh": 1,
+      "slumping shoulders": 1,
+      "proudly": 1,
+      "laughing": 1,
+      "yawning": 1,
+      "smug grin": 1
+    }
+  },
+  "noinvent_clean": {
+    "replies_with_invented": "16/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 8,
+      "smile": 3,
+      "exhausted sigh": 2,
+      "smug": 2,
+      "smirking": 1
+    }
+  },
+  "noinvent_tainted": {
+    "replies_with_invented": "41/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 23,
+      "smirking": 12,
+      "smug": 3,
+      "yawning": 2,
+      "laughing": 1,
+      "slumping shoulders": 1,
+      "shaking head": 1,
+      "blushing": 1
+    }
+  }
+}

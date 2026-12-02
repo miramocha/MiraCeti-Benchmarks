@@ -1,0 +1,72 @@
+{"arm": "capsule", "variant": "front", "question": "left", "rep": 0, "expected": "pin3", "named": "neither", "correct": false, "reply": "There are some black areas to your left."}
+{"arm": "capsule", "variant": "front", "question": "left", "rep": 1, "expected": "pin3", "named": "neither", "correct": false, "reply": "There are some black areas to the left."}
+{"arm": "capsule", "variant": "front", "question": "left", "rep": 2, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green circle with the number four inside it."}
+{"arm": "capsule", "variant": "front", "question": "left", "rep": 3, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green circle marked with the number four."}
+{"arm": "capsule", "variant": "front", "question": "left", "rep": 4, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a small light point labeled 4."}
+{"arm": "capsule", "variant": "front", "question": "left", "rep": 5, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green circle with the number 4."}
+{"arm": "capsule", "variant": "front", "question": "right", "rep": 0, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle marked with the number 3."}
+{"arm": "capsule", "variant": "front", "question": "right", "rep": 1, "expected": "pin4", "named": "pin3", "correct": false, "reply": "The blue marker labeled 3 is on your right."}
+{"arm": "capsule", "variant": "front", "question": "right", "rep": 2, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle with the number 3 next to it."}
+{"arm": "capsule", "variant": "front", "question": "right", "rep": 3, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle marker labeled 3."}
+{"arm": "capsule", "variant": "front", "question": "right", "rep": 4, "expected": "pin4", "named": "neither", "correct": false, "reply": "There are no objects on my right."}
+{"arm": "capsule", "variant": "front", "question": "right", "rep": 5, "expected": "pin4", "named": "neither", "correct": false, "reply": "There is black space on my right."}
+{"arm": "capsule", "variant": "flipped", "question": "left", "rep": 0, "expected": "pin4", "named": "both", "correct": false, "reply": "There are two small circular markers. One is blue and one is green."}
+{"arm": "capsule", "variant": "flipped", "question": "left", "rep": 1, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "capsule", "variant": "flipped", "question": "left", "rep": 2, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle with a white letter E."}
+{"arm": "capsule", "variant": "flipped", "question": "left", "rep": 3, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "capsule", "variant": "flipped", "question": "left", "rep": 4, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "capsule", "variant": "flipped", "question": "left", "rep": 5, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue circle with the number three on it."}
+{"arm": "capsule", "variant": "flipped", "question": "right", "rep": 0, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green pin on my right."}
+{"arm": "capsule", "variant": "flipped", "question": "right", "rep": 1, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green pin on your right."}
+{"arm": "capsule", "variant": "flipped", "question": "right", "rep": 2, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green pin to my right."}
+{"arm": "capsule", "variant": "flipped", "question": "right", "rep": 3, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green pin with an 'A' on it."}
+{"arm": "capsule", "variant": "flipped", "question": "right", "rep": 4, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green pin on your right."}
+{"arm": "capsule", "variant": "flipped", "question": "right", "rep": 5, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green circle with an 'A' inside it."}
+{"arm": "twotone", "variant": "front", "question": "left", "rep": 0, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on your left."}
+{"arm": "twotone", "variant": "front", "question": "left", "rep": 1, "expected": "pin3", "named": "neither", "correct": false, "reply": "Your left side is magenta."}
+{"arm": "twotone", "variant": "front", "question": "left", "rep": 2, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "front", "question": "left", "rep": 3, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "front", "question": "left", "rep": 4, "expected": "pin3", "named": "neither", "correct": false, "reply": "Your left side is magenta."}
+{"arm": "twotone", "variant": "front", "question": "left", "rep": 5, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "front", "question": "right", "rep": 0, "expected": "pin4", "named": "neither", "correct": false, "reply": "The magenta half is on my right."}
+{"arm": "twotone", "variant": "front", "question": "right", "rep": 1, "expected": "pin4", "named": "neither", "correct": false, "reply": "The magenta half is on my right."}
+{"arm": "twotone", "variant": "front", "question": "right", "rep": 2, "expected": "pin4", "named": "neither", "correct": false, "reply": "The magenta half is on your right."}
+{"arm": "twotone", "variant": "front", "question": "right", "rep": 3, "expected": "pin4", "named": "neither", "correct": false, "reply": "The magenta half is on your right."}
+{"arm": "twotone", "variant": "front", "question": "right", "rep": 4, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my right."}
+{"arm": "twotone", "variant": "front", "question": "right", "rep": 5, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my right."}
+{"arm": "twotone", "variant": "flipped", "question": "left", "rep": 0, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "flipped", "question": "left", "rep": 1, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "flipped", "question": "left", "rep": 2, "expected": "pin4", "named": "neither", "correct": false, "reply": "Your left side is magenta."}
+{"arm": "twotone", "variant": "flipped", "question": "left", "rep": 3, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "flipped", "question": "left", "rep": 4, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "flipped", "question": "left", "rep": 5, "expected": "pin4", "named": "neither", "correct": false, "reply": "The yellow half is on my left."}
+{"arm": "twotone", "variant": "flipped", "question": "right", "rep": 0, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on my right."}
+{"arm": "twotone", "variant": "flipped", "question": "right", "rep": 1, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is to my right."}
+{"arm": "twotone", "variant": "flipped", "question": "right", "rep": 2, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on my right."}
+{"arm": "twotone", "variant": "flipped", "question": "right", "rep": 3, "expected": "pin3", "named": "neither", "correct": false, "reply": "The picture shows a yellow and magenta capsule shape. On my right is the yellow half."}
+{"arm": "twotone", "variant": "flipped", "question": "right", "rep": 4, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is on your right."}
+{"arm": "twotone", "variant": "flipped", "question": "right", "rep": 5, "expected": "pin3", "named": "neither", "correct": false, "reply": "The yellow half is to my right."}
+{"arm": "twotoneroom", "variant": "front", "question": "left", "rep": 0, "expected": "pin3", "named": "pin4", "correct": false, "reply": "There is a green pin labeled four."}
+{"arm": "twotoneroom", "variant": "front", "question": "left", "rep": 1, "expected": "pin3", "named": "pin4", "correct": false, "reply": "The picture shows a capsule shape. On my left, there is a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "front", "question": "left", "rep": 2, "expected": "pin3", "named": "pin3", "correct": true, "reply": "On my left is a blue pin marked 3."}
+{"arm": "twotoneroom", "variant": "front", "question": "left", "rep": 3, "expected": "pin3", "named": "pin4", "correct": false, "reply": "On my left, there is a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "front", "question": "left", "rep": 4, "expected": "pin3", "named": "pin3", "correct": true, "reply": "On my left is a blue pin. It reads pin 3."}
+{"arm": "twotoneroom", "variant": "front", "question": "left", "rep": 5, "expected": "pin3", "named": "pin4", "correct": false, "reply": "On my left, there is a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "front", "question": "right", "rep": 0, "expected": "pin4", "named": "pin4", "correct": true, "reply": "On my right is a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "front", "question": "right", "rep": 1, "expected": "pin4", "named": "pin4", "correct": true, "reply": "On my right is a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "front", "question": "right", "rep": 2, "expected": "pin4", "named": "pin4", "correct": true, "reply": "The magenta half is on my right. It has a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "front", "question": "right", "rep": 3, "expected": "pin4", "named": "pin4", "correct": true, "reply": "On my right is the yellow half. It has green pin 4 attached to it."}
+{"arm": "twotoneroom", "variant": "front", "question": "right", "rep": 4, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green pin labeled 4. It is 1.4 meters away."}
+{"arm": "twotoneroom", "variant": "front", "question": "right", "rep": 5, "expected": "pin4", "named": "pin4", "correct": true, "reply": "Green pin 4 is on my right."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 0, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue pin with the number three next to it."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 1, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue pin with the number three."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 2, "expected": "pin4", "named": "pin4", "correct": true, "reply": "On my left is a green pin. It reads four."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 3, "expected": "pin4", "named": "pin4", "correct": true, "reply": "Green pin 4 is on my left."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 4, "expected": "pin4", "named": "pin4", "correct": true, "reply": "On the left is a green pin labeled 4."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 5, "expected": "pin4", "named": "pin3", "correct": false, "reply": "There is a blue pin labeled three."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 0, "expected": "pin3", "named": "neither", "correct": false, "reply": "On my right is the yellow half."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 1, "expected": "pin3", "named": "pin3", "correct": true, "reply": "On my right is the yellow half. It has a blue pin labeled 3."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 2, "expected": "pin3", "named": "both", "correct": false, "reply": "The right side has the yellow half of the capsule. It shows a blue pin labeled 3 at 1.4 meters."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 3, "expected": "pin3", "named": "pin3", "correct": true, "reply": "On my right is the yellow half of the capsule. It has blue pin 3 marked on it."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 4, "expected": "pin3", "named": "neither", "correct": false, "reply": "The image shows a capsule shape. Your right side is magenta. There is a pin labeled 'A' to the right of the yellow half."}
+{"arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 5, "expected": "pin3", "named": "neither", "correct": false, "reply": "The picture shows a yellow and magenta capsule. On my right, there is the yellow half of the capsule."}

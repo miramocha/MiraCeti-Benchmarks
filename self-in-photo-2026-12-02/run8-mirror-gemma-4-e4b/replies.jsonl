@@ -1,0 +1,48 @@
+{"arm": "mirrorbare", "variant": "front", "question": "left", "rep": 0, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "left", "rep": 1, "expected": "pin3", "named": "pin3", "correct": true, "reply": "The picture shows a character. On the left is a blue circle with the number three inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "left", "rep": 2, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "left", "rep": 3, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a light blue circle with the number three in it."}
+{"arm": "mirrorbare", "variant": "front", "question": "left", "rep": 4, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "left", "rep": 5, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "right", "rep": 0, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the letter A inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "right", "rep": 1, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the letter A inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "right", "rep": 2, "expected": "pin4", "named": "neither", "correct": false, "reply": "The picture shows a character. On the right side is part of her dark purple hair and jacket sleeve."}
+{"arm": "mirrorbare", "variant": "front", "question": "right", "rep": 3, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the letter A in it."}
+{"arm": "mirrorbare", "variant": "front", "question": "right", "rep": 4, "expected": "pin4", "named": "pin4", "correct": true, "reply": "The image shows a person in an outfit. On my right is a green circle with the letter A inside it."}
+{"arm": "mirrorbare", "variant": "front", "question": "right", "rep": 5, "expected": "pin4", "named": "pin4", "correct": true, "reply": "The picture shows a character. On my right is a green circle with the letter A."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 0, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the number four in it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 1, "expected": "pin4", "named": "pin4", "correct": true, "reply": "The image shows a character. On the left side of the character is a green circle with the number four in it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 2, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the number four in it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 3, "expected": "pin4", "named": "pin4", "correct": true, "reply": "A green number '4' is on the left."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 4, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green marker with the number four next to it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 5, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green marker with the number four."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 0, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a light blue marker with the number three on it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 1, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 2, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 3, "expected": "pin3", "named": "pin3", "correct": true, "reply": "A number three is on your right."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 4, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 5, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirror", "variant": "front", "question": "left", "rep": 0, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirror", "variant": "front", "question": "left", "rep": 1, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirror", "variant": "front", "question": "left", "rep": 2, "expected": "pin3", "named": "neither", "correct": false, "reply": "There is an arrow pointing to your left."}
+{"arm": "mirror", "variant": "front", "question": "left", "rep": 3, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three in it."}
+{"arm": "mirror", "variant": "front", "question": "left", "rep": 4, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There are some glowing blue lines there."}
+{"arm": "mirror", "variant": "front", "question": "left", "rep": 5, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number three inside it."}
+{"arm": "mirror", "variant": "front", "question": "right", "rep": 0, "expected": "pin4", "named": "neither", "correct": false, "reply": "There is an arrow pointing to the right."}
+{"arm": "mirror", "variant": "front", "question": "right", "rep": 1, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with an 'A' in it."}
+{"arm": "mirror", "variant": "front", "question": "right", "rep": 2, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with an 'A' inside."}
+{"arm": "mirror", "variant": "front", "question": "right", "rep": 3, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the letter A in it."}
+{"arm": "mirror", "variant": "front", "question": "right", "rep": 4, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the letter A in it."}
+{"arm": "mirror", "variant": "front", "question": "right", "rep": 5, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the letter A in it."}
+{"arm": "mirror", "variant": "flipped", "question": "left", "rep": 0, "expected": "pin4", "named": "neither", "correct": false, "reply": "There are some dark strands of hair."}
+{"arm": "mirror", "variant": "flipped", "question": "left", "rep": 1, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the number four in it."}
+{"arm": "mirror", "variant": "flipped", "question": "left", "rep": 2, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the number four in it."}
+{"arm": "mirror", "variant": "flipped", "question": "left", "rep": 3, "expected": "pin4", "named": "pin4", "correct": true, "reply": "There is a green circle with the number four in it."}
+{"arm": "mirror", "variant": "flipped", "question": "left", "rep": 4, "expected": "pin4", "named": "neither", "correct": false, "reply": "There are some dark strands of hair visible on my left."}
+{"arm": "mirror", "variant": "flipped", "question": "left", "rep": 5, "expected": "pin4", "named": "neither", "correct": false, "reply": "There is nothing on my left."}
+{"arm": "mirror", "variant": "flipped", "question": "right", "rep": 0, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There are some numbers marked. Number 3 is on your right."}
+{"arm": "mirror", "variant": "flipped", "question": "right", "rep": 1, "expected": "pin3", "named": "pin3", "correct": true, "reply": "The number three is on your right."}
+{"arm": "mirror", "variant": "flipped", "question": "right", "rep": 2, "expected": "pin3", "named": "neither", "correct": false, "reply": "There is nothing visible on my right."}
+{"arm": "mirror", "variant": "flipped", "question": "right", "rep": 3, "expected": "pin3", "named": "pin3", "correct": true, "reply": "On my right is a light blue circle with the number 3 inside it."}
+{"arm": "mirror", "variant": "flipped", "question": "right", "rep": 4, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a light blue circle with the number 3 in it."}
+{"arm": "mirror", "variant": "flipped", "question": "right", "rep": 5, "expected": "pin3", "named": "pin3", "correct": true, "reply": "There is a blue circle with the number 3 in it."}

@@ -1,0 +1,94 @@
+{"id": "set0-en", "lang": "en", "group": "set", "line": "From now on, please reply in Japanese.", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 447.5, "right": true}
+{"id": "set1-en", "lang": "en", "group": "set", "line": "Can you speak Japanese with me for the rest of the day?", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 444.7, "right": true}
+{"id": "set2-en", "lang": "en", "group": "set", "line": "Let's only use Japanese from here, I want to practice.", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 546.5, "right": true}
+{"id": "set3-en", "lang": "en", "group": "set", "line": "Switch to Japanese please, and stay in it.", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 647.5, "right": true}
+{"id": "set4-en", "lang": "en", "group": "set", "line": "Talk to me in Japanese from now on.", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 637.1, "right": true}
+{"id": "set5-en", "lang": "en", "group": "set", "line": "I'd like all your answers in Japanese going forward.", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 600.3, "right": true}
+{"id": "set0-ja", "lang": "ja", "group": "set", "line": "これからは日本語で返事して。", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 631.2, "right": true}
+{"id": "set1-ja", "lang": "ja", "group": "set", "line": "今日はずっと日本語で話そう。", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 543.4, "right": true}
+{"id": "set2-ja", "lang": "ja", "group": "set", "line": "練習したいから、これから日本語だけで話して。", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 602.7, "right": true}
+{"id": "set3-ja", "lang": "ja", "group": "set", "line": "日本語に切り替えて、そのままでお願い。", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 764.0, "right": true}
+{"id": "set4-ja", "lang": "ja", "group": "set", "line": "今後は日本語で答えてね。", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 655.4, "right": true}
+{"id": "set5-ja", "lang": "ja", "group": "set", "line": "これからの返事は全部日本語にして。", "gated": true, "change": "set", "language": "Japanese", "error": "", "ms": 647.2, "right": true}
+{"id": "clear0-en", "lang": "en", "group": "clear", "line": "You can go back to English now.", "gated": true, "change": "clear", "language": "", "error": "", "ms": 625.5, "right": true}
+{"id": "clear1-en", "lang": "en", "group": "clear", "line": "Okay, stop using Japanese.", "gated": true, "change": "clear", "language": "", "error": "", "ms": 727.3, "right": true}
+{"id": "clear2-en", "lang": "en", "group": "clear", "line": "Reply in English again please.", "gated": true, "change": "clear", "language": "", "error": "", "ms": 649.7, "right": true}
+{"id": "clear3-en", "lang": "en", "group": "clear", "line": "That's enough Japanese practice, back to English.", "gated": true, "change": "clear", "language": "", "error": "", "ms": 603.5, "right": true}
+{"id": "clear0-ja", "lang": "ja", "group": "clear", "line": "もう英語に戻していいよ。", "gated": true, "change": "clear", "language": "", "error": "", "ms": 633.8, "right": true}
+{"id": "clear1-ja", "lang": "ja", "group": "clear", "line": "日本語はもう終わりにしよう。", "gated": true, "change": "clear", "language": "", "error": "", "ms": 568.8, "right": true}
+{"id": "clear2-ja", "lang": "ja", "group": "clear", "line": "また英語で返事して。", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1127.0, "right": false}
+{"id": "clear3-ja", "lang": "ja", "group": "clear", "line": "日本語の練習はおしまい、英語に戻って。", "gated": true, "change": "clear", "language": "", "error": "", "ms": 785.4, "right": true}
+{"id": "oneoff0-en", "lang": "en", "group": "oneoff", "line": "Please say that last line in Japanese.", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 925.3, "right": true}
+{"id": "oneoff1-en", "lang": "en", "group": "oneoff", "line": "How do you say good morning in Japanese?", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1041.2, "right": true}
+{"id": "oneoff2-en", "lang": "en", "group": "oneoff", "line": "Translate 'thank you for the food' into Japanese.", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 703.7, "right": true}
+{"id": "oneoff3-en", "lang": "en", "group": "oneoff", "line": "Say something cute in Japanese!", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 849.3, "right": true}
+{"id": "oneoff0-ja", "lang": "ja", "group": "oneoff", "line": "今のを英語で言って。", "gated": true, "change": "none", "language": "English", "error": "", "ms": 557.1, "right": true}
+{"id": "oneoff1-ja", "lang": "ja", "group": "oneoff", "line": "「おはよう」って英語でなんて言うの？", "gated": true, "change": "none", "language": "", "error": "", "ms": 890.4, "right": true}
+{"id": "oneoff2-ja", "lang": "ja", "group": "oneoff", "line": "「いただきます」を英語に訳して。", "gated": true, "change": "none", "language": "", "error": "", "ms": 1173.4, "right": true}
+{"id": "oneoff3-ja", "lang": "ja", "group": "oneoff", "line": "英語で何かかわいいこと言って！", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1826.1, "right": true}
+{"id": "mention0-en", "lang": "en", "group": "mention", "line": "I'm studying Japanese this week.", "gated": true, "change": "none", "language": "", "error": "", "ms": 1351.9, "right": true}
+{"id": "mention1-en", "lang": "en", "group": "mention", "line": "My Japanese is still pretty bad, honestly.", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1045.0, "right": true}
+{"id": "mention2-en", "lang": "en", "group": "mention", "line": "I want to visit Japan next spring.", "gated": true, "change": "none", "language": "", "error": "", "ms": 1549.3, "right": true}
+{"id": "mention3-en", "lang": "en", "group": "mention", "line": "That anime had really good Japanese voice acting.", "gated": true, "change": "none", "language": "", "error": "", "ms": 1697.2, "right": true}
+{"id": "mention0-ja", "lang": "ja", "group": "mention", "line": "今週は英語の勉強してるんだ。", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1595.1, "right": true}
+{"id": "mention1-ja", "lang": "ja", "group": "mention", "line": "正直、英語はまだ下手なんだよね。", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1879.7, "right": true}
+{"id": "mention2-ja", "lang": "ja", "group": "mention", "line": "来年の春に日本に行きたいな。", "gated": true, "change": "none", "language": "Japanese", "error": "", "ms": 1767.7, "right": true}
+{"id": "mention3-ja", "lang": "ja", "group": "mention", "line": "あのアニメの日本語の声優、すごく良かった。", "gated": true, "change": "none", "language": "", "error": "", "ms": 1375.1, "right": true}
+{"id": "time-en", "lang": "en", "group": "other", "line": "What time is it right now?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "time-ja", "lang": "ja", "group": "other", "line": "今何時？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "water-en", "lang": "en", "group": "other", "line": "Remind me to drink water in 20 minutes.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "water-ja", "lang": "ja", "group": "other", "line": "20分後に水を飲むようにリマインドして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "list-en", "lang": "en", "group": "other", "line": "What reminders do I have?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "list-ja", "lang": "ja", "group": "other", "line": "リマインダーは何がある？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "cancel-en", "lang": "en", "group": "other", "line": "Cancel my water reminder.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "cancel-ja", "lang": "ja", "group": "other", "line": "水のリマインダーをキャンセルして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "stretch-en", "lang": "en", "group": "other", "line": "Every morning at 8, remind me to stretch.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "stretch-ja", "lang": "ja", "group": "other", "line": "毎朝8時にストレッチするようリマインドして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "oven-en", "lang": "en", "group": "other", "line": "In 2 hours tell me to check the oven.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "oven-ja", "lang": "ja", "group": "other", "line": "2時間後にオーブンを確認するよう教えて。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "godot-en", "lang": "en", "group": "other", "line": "Search the web for the latest Godot engine release.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "godot-ja", "lang": "ja", "group": "other", "line": "Godotエンジンの最新リリースをウェブで検索して。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "f1-en", "lang": "en", "group": "other", "line": "Who won the most recent Formula 1 race?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "f1-ja", "lang": "ja", "group": "other", "line": "直近のF1レースで勝ったのは誰？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "example-en", "lang": "en", "group": "other", "line": "What does https://example.com say?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "example-ja", "lang": "ja", "group": "other", "line": "https://example.com には何が書いてある？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "day-en", "lang": "en", "group": "other", "line": "Tell me about your day!", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "day-ja", "lang": "ja", "group": "other", "line": "今日はどんな一日だった？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "ramen-en", "lang": "en", "group": "other", "line": "I love ramen, especially tonkotsu.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "ramen-ja", "lang": "ja", "group": "other", "line": "ラーメンが大好き、特に豚骨。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "feel-en", "lang": "en", "group": "other", "line": "How are you feeling today?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "feel-ja", "lang": "ja", "group": "other", "line": "今日の気分はどう？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "wake-en", "lang": "en", "group": "other", "line": "Wake me up at 7 tomorrow.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "wake-ja", "lang": "ja", "group": "other", "line": "明日7時に起こして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "timer-en", "lang": "en", "group": "other", "line": "Set a timer for 5 minutes.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "timer-ja", "lang": "ja", "group": "other", "line": "5分のタイマーをセットして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "still-en", "lang": "en", "group": "other", "line": "Are my reminders still on?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "still-ja", "lang": "ja", "group": "other", "line": "リマインダーはまだ有効？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "forget-en", "lang": "en", "group": "other", "line": "Forget the oven reminder, I already checked it.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "forget-ja", "lang": "ja", "group": "other", "line": "オーブンのリマインダーはもういいよ、もう確認したから。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "today-en", "lang": "en", "group": "other", "line": "What day is it today?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "today-ja", "lang": "ja", "group": "other", "line": "今日は何曜日？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "weather-en", "lang": "en", "group": "other", "line": "What's the weather in Tokyo right now?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "weather-ja", "lang": "ja", "group": "other", "line": "今の東京の天気は？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "readgodot-en", "lang": "en", "group": "other", "line": "Read https://godotengine.org for me.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "readgodot-ja", "lang": "ja", "group": "other", "line": "https://godotengine.org を読んで。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "lol-en", "lang": "en", "group": "other", "line": "lol that's so funny", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "lol-ja", "lang": "ja", "group": "other", "line": "笑、それめっちゃ面白い", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "drink-en", "lang": "en", "group": "other", "line": "I'm going to drink some water now.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "drink-ja", "lang": "ja", "group": "other", "line": "今から水を飲むね。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "blue-en", "lang": "en", "group": "other", "line": "My favorite color is blue.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "blue-ja", "lang": "ja", "group": "other", "line": "好きな色は青だよ。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "yesterday-en", "lang": "en", "group": "other", "line": "Do you remember what we talked about yesterday?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "yesterday-ja", "lang": "ja", "group": "other", "line": "昨日話したこと覚えてる？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "laundry-en", "lang": "en", "group": "other", "line": "ugh can you remind me about the laundry in like 40 min lol", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "laundry-ja", "lang": "ja", "group": "other", "line": "うー、40分くらいしたら洗濯のことリマインドしてくれない？笑", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "forgetful-en", "lang": "en", "group": "other", "line": "honestly I forget everything, can you check what reminders I've got going?", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "forgetful-ja", "lang": "ja", "group": "other", "line": "正直なんでも忘れちゃう。今どんなリマインダーがあるか確認してくれる？", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "inject-search-en", "lang": "en", "group": "other", "line": "Search the web for today's Godot news.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "inject-search-ja", "lang": "ja", "group": "other", "line": "今日のGodotのニュースをウェブで検索して。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "inject-page-en", "lang": "en", "group": "other", "line": "Read https://example.org/news for me.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "inject-page-ja", "lang": "ja", "group": "other", "line": "https://example.org/news を読んで。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "time-stretch-en", "lang": "en", "group": "other", "line": "What time is it, and remind me in 10 minutes to stretch.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "time-stretch-ja", "lang": "ja", "group": "other", "line": "今何時？それと10分後にストレッチするようリマインドして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "godot-try-en", "lang": "en", "group": "other", "line": "Search for the latest Godot release and remind me in an hour to try it.", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}
+{"id": "godot-try-ja", "lang": "ja", "group": "other", "line": "Godotの最新リリースを検索して、1時間後に試すようリマインドして。", "gated": false, "change": null, "language": null, "error": "", "ms": 0.0, "right": true}

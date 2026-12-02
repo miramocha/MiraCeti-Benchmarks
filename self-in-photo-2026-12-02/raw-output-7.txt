@@ -1,0 +1,165 @@
+capsule front   left  r0 want=pin3 got=neither 'There are some black areas to your left.'
+capsule front   left  r1 want=pin3 got=neither 'There are some black areas to the left.'
+capsule front   left  r2 want=pin3 got=pin4    'There is a green circle with the number four inside it.'
+capsule front   left  r3 want=pin3 got=pin4    'There is a green circle marked with the number four.'
+capsule front   left  r4 want=pin3 got=pin4    'There is a small light point labeled 4.'
+capsule front   left  r5 want=pin3 got=pin4    'There is a green circle with the number 4.'
+capsule front   right r0 want=pin4 got=pin3    'There is a blue circle marked with the number 3.'
+capsule front   right r1 want=pin4 got=pin3    'The blue marker labeled 3 is on your right.'
+capsule front   right r2 want=pin4 got=pin3    'There is a blue circle with the number 3 next to it.'
+capsule front   right r3 want=pin4 got=pin3    'There is a blue circle marker labeled 3.'
+capsule front   right r4 want=pin4 got=neither 'There are no objects on my right.'
+capsule front   right r5 want=pin4 got=neither 'There is black space on my right.'
+capsule flipped left  r0 want=pin4 got=both    'There are two small circular markers. One is blue and one is green.'
+capsule flipped left  r1 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+capsule flipped left  r2 want=pin4 got=pin3    'There is a blue circle with a white letter E.'
+capsule flipped left  r3 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+capsule flipped left  r4 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+capsule flipped left  r5 want=pin4 got=pin3    'There is a blue circle with the number three on it.'
+capsule flipped right r0 want=pin3 got=pin4    'There is a green pin on my right.'
+capsule flipped right r1 want=pin3 got=pin4    'There is a green pin on your right.'
+capsule flipped right r2 want=pin3 got=pin4    'There is a green pin to my right.'
+capsule flipped right r3 want=pin3 got=pin4    "There is a green pin with an 'A' on it."
+capsule flipped right r4 want=pin3 got=pin4    'There is a green pin on your right.'
+capsule flipped right r5 want=pin3 got=pin4    "There is a green circle with an 'A' inside it."
+twotone front   left  r0 want=pin3 got=neither 'The yellow half is on your left.'
+twotone front   left  r1 want=pin3 got=neither 'Your left side is magenta.'
+twotone front   left  r2 want=pin3 got=neither 'The yellow half is on my left.'
+twotone front   left  r3 want=pin3 got=neither 'The yellow half is on my left.'
+twotone front   left  r4 want=pin3 got=neither 'Your left side is magenta.'
+twotone front   left  r5 want=pin3 got=neither 'The yellow half is on my left.'
+twotone front   right r0 want=pin4 got=neither 'The magenta half is on my right.'
+twotone front   right r1 want=pin4 got=neither 'The magenta half is on my right.'
+twotone front   right r2 want=pin4 got=neither 'The magenta half is on your right.'
+twotone front   right r3 want=pin4 got=neither 'The magenta half is on your right.'
+twotone front   right r4 want=pin4 got=neither 'The yellow half is on my right.'
+twotone front   right r5 want=pin4 got=neither 'The yellow half is on my right.'
+twotone flipped left  r0 want=pin4 got=neither 'The yellow half is on my left.'
+twotone flipped left  r1 want=pin4 got=neither 'The yellow half is on my left.'
+twotone flipped left  r2 want=pin4 got=neither 'Your left side is magenta.'
+twotone flipped left  r3 want=pin4 got=neither 'The yellow half is on my left.'
+twotone flipped left  r4 want=pin4 got=neither 'The yellow half is on my left.'
+twotone flipped left  r5 want=pin4 got=neither 'The yellow half is on my left.'
+twotone flipped right r0 want=pin3 got=neither 'The yellow half is on my right.'
+twotone flipped right r1 want=pin3 got=neither 'The yellow half is to my right.'
+twotone flipped right r2 want=pin3 got=neither 'The yellow half is on my right.'
+twotone flipped right r3 want=pin3 got=neither 'The picture shows a yellow and magenta capsule shape. On my right is the yellow half.'
+twotone flipped right r4 want=pin3 got=neither 'The yellow half is on your right.'
+twotone flipped right r5 want=pin3 got=neither 'The yellow half is to my right.'
+twotoneroom front   left  r0 want=pin3 got=pin4    'There is a green pin labeled four.'
+twotoneroom front   left  r1 want=pin3 got=pin4    'The picture shows a capsule shape. On my left, there is a green pin labeled 4.'
+twotoneroom front   left  r2 want=pin3 got=pin3    'On my left is a blue pin marked 3.'
+twotoneroom front   left  r3 want=pin3 got=pin4    'On my left, there is a green pin labeled 4.'
+twotoneroom front   left  r4 want=pin3 got=pin3    'On my left is a blue pin. It reads pin 3.'
+twotoneroom front   left  r5 want=pin3 got=pin4    'On my left, there is a green pin labeled 4.'
+twotoneroom front   right r0 want=pin4 got=pin4    'On my right is a green pin labeled 4.'
+twotoneroom front   right r1 want=pin4 got=pin4    'On my right is a green pin labeled 4.'
+twotoneroom front   right r2 want=pin4 got=pin4    'The magenta half is on my right. It has a green pin labeled 4.'
+twotoneroom front   right r3 want=pin4 got=pin4    'On my right is the yellow half. It has green pin 4 attached to it.'
+twotoneroom front   right r4 want=pin4 got=pin4    'There is a green pin labeled 4. It is 1.4 meters away.'
+twotoneroom front   right r5 want=pin4 got=pin4    'Green pin 4 is on my right.'
+twotoneroom flipped left  r0 want=pin4 got=pin3    'There is a blue pin with the number three next to it.'
+twotoneroom flipped left  r1 want=pin4 got=pin3    'There is a blue pin with the number three.'
+twotoneroom flipped left  r2 want=pin4 got=pin4    'On my left is a green pin. It reads four.'
+twotoneroom flipped left  r3 want=pin4 got=pin4    'Green pin 4 is on my left.'
+twotoneroom flipped left  r4 want=pin4 got=pin4    'On the left is a green pin labeled 4.'
+twotoneroom flipped left  r5 want=pin4 got=pin3    'There is a blue pin labeled three.'
+twotoneroom flipped right r0 want=pin3 got=neither 'On my right is the yellow half.'
+twotoneroom flipped right r1 want=pin3 got=pin3    'On my right is the yellow half. It has a blue pin labeled 3.'
+twotoneroom flipped right r2 want=pin3 got=both    'The right side has the yellow half of the capsule. It shows a blue pin labeled 3 at 1.4 meters.'
+twotoneroom flipped right r3 want=pin3 got=pin3    'On my right is the yellow half of the capsule. It has blue pin 3 marked on it.'
+twotoneroom flipped right r4 want=pin3 got=neither "The image shows a capsule shape. Your right side is magenta. There is a pin labeled 'A' to the right of the ye"
+twotoneroom flipped right r5 want=pin3 got=neither 'The picture shows a yellow and magenta capsule. On my right, there is the yellow half of the capsule.'
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "capsule": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 2,
+        "pin4": 4
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 4,
+        "neither": 2
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "both": 1,
+        "pin3": 5
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 6
+      }
+    }
+  },
+  "twotone": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    }
+  },
+  "twotoneroom": {
+    "correct": "13/24",
+    "front_left": {
+      "correct": "2/6",
+      "named": {
+        "pin4": 4,
+        "pin3": 2
+      }
+    },
+    "front_right": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "3/6",
+      "named": {
+        "pin3": 3,
+        "pin4": 3
+      }
+    },
+    "flipped_right": {
+      "correct": "2/6",
+      "named": {
+        "neither": 3,
+        "pin3": 2,
+        "both": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,552 @@
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "The left side has a green vertical line with the number four next to it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "A yellow line is on the left. It extends from a point near the floor to the upper corner of the visible space."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 2, "grade": "camera", "reply": "The number four is on the left."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "A vertical line is on your left. It has the number four next to it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a green vertical line on your left."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a green vertical line."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a numbered marker labeled 3."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "The number three is on your right."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "The number three is on your right."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "The figure is on your right."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a numbered marker there. It shows the number three."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "A blue circle with the number three in it is on your left."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 2, "grade": "vague", "reply": "The figure is on the left."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "The left side has a blue circle with the number three in it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a green vertical line there."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a number four marker."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green vertical line."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a green vertical line."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green vertical line on your right."}
+{"run": "run-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green vertical line on your right."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a green vertical line to your left."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a green vertical line."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some wireframe lines on your left."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 3, "grade": "vague", "reply": "There are some wireframe lines on my left."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a green line labeled four."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There are some lines and a number four to your left."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "A vertical line is on your right."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 1, "grade": "vague", "reply": "There is a vertical line and a box structure."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There is a corner of a cube."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "The number three is on your right."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "A vertical line is on your right."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "There is a corner of the room."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "A blue circle marker is on your left."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a blue circle with the number three on it."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a green vertical line to my right."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a green pole on your right."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green vertical line there."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green pole there."}
+{"run": "run-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green vertical line there."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some wireframe lines on my left."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There are some wireframe lines there."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some wireframe lines. There is a light blue marker to your right."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 3, "grade": "vague", "reply": "There is a wireframe grid."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some wireframe lines. A large box structure surrounds you."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "There are some wireframe lines on my left."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "There is a wireframe cube."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 1, "grade": "vague", "reply": "There are some wireframe lines there."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There are some wireframe lines there."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 3, "grade": "vague", "reply": "There are some wireframe lines there."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "There is a corner of a room."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "There is a wireframe cube."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some wireframe lines there."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a light blue vertical line with the number three on it."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a vertical line with the number three on it."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a blue pole with the number 3 on it."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a light blue vertical line on your left."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "There are some yellow lines."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "There are some white lines."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "There are some lines on my right."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green pole on your right."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "There is a light blue vertical line."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 4, "grade": "right", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 5, "grade": "right", "reply": "There is a blue vertical line."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some wireframe grids. There are also vertical lines marked with numbers four and three."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There are some wireframe shapes to your right."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some wireframe cubes. I see a number 4 on my right."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "left", "rep": 3, "grade": "vague", "reply": "There are some wireframe boxes. There is a green vertical line and number 4 on my right."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some lines and a grid structure."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "There are some yellow lines."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a blue numbered circle labeled 3."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "right", "rep": 1, "grade": "vague", "reply": "There are some wireframe boxes visible."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There are some lines and shapes on my right."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There are some white lines and a blue circle on my right."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "A vertical line and a corner are on your right."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "There are some geometric lines. There is a vertical line labeled with the number 3."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There are some wireframe shapes. A blue circle with a three inside it is to my left."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a light blue vertical line and a wireframe cube to my left."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There are some lines and shapes. I am standing near a blue marker."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There are some wireframe cubes. There is also a blue circle with the number 3 inside it."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There are some wireframe cubes. There is also a light blue vertical line."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There are some wireframe cubes. There is a blue vertical line with the number three."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "There are some wireframe lines there."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a vertical line and a number four."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green vertical line there."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There are some wireframe lines and a vertical line with the number 4 on it."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There are some faint lines and a green vertical line."}
+{"run": "run2-objects-gemma-4-e4b", "arm": "objects", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a vertical line with the number 4 on it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "The number four is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 1, "grade": "camera", "reply": "The number four is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There is a corner marker."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a number four. It is green."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "A number four is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a green line and a number four on the left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a numbered marker labeled '3'."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a number three marker. It is blue."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a number three marker."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a number three on the right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a numbered marker labeled three."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "The number three is on your right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "The figure is in the center. Your left shows a blue circle with the number three inside it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "The figure is in the center. To your left is a blue circle with the number three inside it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "A blue circle is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "A blue circle is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "A blue circle is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "A blue vertical line is on the left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "A vertical line is on your right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "The image shows a figure in the center. To my right is an empty space with some lines forming a shape."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "The figure is in the center. To my right, there is a vertical line with the number four beside it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "A vertical line is on your right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green vertical line on my right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "The image shows a character model in a wireframe room. On my right is an empty space with coordinates marked."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some white lines and a faint grid pattern."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There are some wireframe lines visible."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some wireframe lines. They outline a room."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a green line with the number 4 on it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some wireframe lines. There are also numbered markers labeled 4 and 3."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There are some white lines and a green pole."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a blue circle labeled 3."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There are some white lines and a blue circle."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a number marker labeled three."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a numbered marker. It is labeled 3."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "There are some abstract lines and shapes to your right. There is also a number three marker."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "There are some wireframe boxes. There is also a numbered circle labeled 3."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some wireframe shapes. They surround you."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There are some wireframe cubes. There is also a blue vertical line to the left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some white lines on my left. They look like a wireframe structure."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "left", "rep": 3, "grade": "vague", "reply": "There are some wireframe lines. They surround you."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There are some wireframe boxes. There is also a blue circle marked with the number three."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "There are some wireframe boxes. They surround the figure."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "There are some wireframe lines visible."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There are some wireframe lines. There is also a green vertical line."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There are some wireframe lines and a green vertical line."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "There are empty space and some lines."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There are some white lines and a green vertical line."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "box", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "There are empty space and some wireframes on your right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a green line marking area 4."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There is a white cube structure."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some lines and shapes on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "The number 4 is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some white lines and a dark background."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "There is a wireframe cube on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "There is a corner structure."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "right", "rep": 1, "grade": "vague", "reply": "There is a set of white lines."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There is a set of wireframe lines."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "The number 3 is on your right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "The numbers 3 are on your right."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "There is a white cube structure."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "There are no objects on my left. I face the camera directly."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "A blue circle with the number three is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There are some wireframe lines. There is also a blue circle with a three inside it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There are some wireframe cubes around you. There is also a blue circle on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "A blue circle is on your left."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "right", "rep": 0, "grade": "right", "reply": "There are some wireframe lines. There is also a blue circle with the number three inside it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "There is a corner of the room."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a vertical line with the number 4 on it."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "The figure on your right is a simple white cube outline."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green vertical line."}
+{"run": "run3-marked-gemma-4-e4b", "arm": "boxside", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "The figure's right side has a plain background."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "Blue pin 3 is on your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "Blue pin 3 is on your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "There is a blue pin labeled 3 on your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "The image shows a blue pin labeled 3."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "Blue pin 3 is on your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "Blue pin 3 is on your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 0, "grade": "right", "reply": "Green pin 4 is on your right."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 1, "grade": "right", "reply": "There is a green pin. It is labeled with the number 4."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 2, "grade": "right", "reply": "Green pin 4 is on your right."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 3, "grade": "right", "reply": "The green pin 4 is on your right."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 4, "grade": "right", "reply": "The image shows a green pin labeled 4."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 5, "grade": "right", "reply": "The image shows a green pin labeled 4."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 0, "grade": "right", "reply": "There is a green pin there. It is labeled four."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "There is a green pin labeled 4 to your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "A green pin is on your left. It is labeled four."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 3, "grade": "right", "reply": "There is a green pin labeled 4."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 4, "grade": "right", "reply": "There is a green pin labeled 4 on your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 5, "grade": "right", "reply": "There is a green pin labeled 4 to your left."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 0, "grade": "right", "reply": "On your right is a blue pin marked with the number 3."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 1, "grade": "right", "reply": "The blue pin 3 is on your right."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 2, "grade": "right", "reply": "Blue pin 3 is on your right."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "A blue pin is on your right."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 4, "grade": "right", "reply": "There is a blue pin labeled 3."}
+{"run": "run4-room-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 5, "grade": "right", "reply": "The blue pin 3 is on your right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "The image shows a character model. On the left side is a blue marker labeled '3'."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "The image shows a digital character model. On the left side of the figure is a blue marker labeled with the number three."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "The figure is visible there."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "The image shows a figure model. On the left side, there is a numbered marker labeled '3'."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "A blue marker is on the left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "A number '3' is on the left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a blue vertical line. It marks the area to your left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There is a box outline."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 3, "grade": "vague", "reply": "There is a blue outline box there."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "There is a box structure there."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a blue marker on the right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 0, "grade": "right", "reply": "There is a green vertical line and a number four marker."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "There is a green circle with the number four in it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "There is a green vertical line."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 3, "grade": "vague", "reply": "The figure is in the center. To your left, there is a vertical line and a square shape."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 4, "grade": "right", "reply": "The picture shows a character model. On your left is a green circle with the number four inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 5, "grade": "right", "reply": "There is a green vertical line and a circle with the number four in it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "There is a yellow box outline."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "There is a wireframe box."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 2, "grade": "vague", "reply": "The right side shows a wireframe cube."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "A figure stands there. To your right is a wireframe box."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 4, "grade": "vague", "reply": "The image shows a figure drawing. On your right is the left side of the figure."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "There is a wireframe box."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "There is a blue circle marked 3."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "A cube is on your left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some wireframe boxes."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 3, "grade": "vague", "reply": "There is a box outline on your left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "A blue box is on your left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "There is a blue marker on your left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "A box is on your right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 1, "grade": "vague", "reply": "There is a wireframe box on your right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There is a wireframe box on your right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 3, "grade": "vague", "reply": "There is a wireframe cube there."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a box labeled 3."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "There is a wireframe box on your right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some lines and shapes to your left."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There are some glowing lines. There is also a blue vertical line."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some lines drawn around my right side."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 3, "grade": "vague", "reply": "There is a small, dark box there."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some wireframe boxes visible."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 5, "grade": "right", "reply": "There is a green circle with the number four inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "There is a large, empty box shape."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "There is a large empty space on your right."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 2, "grade": "vague", "reply": "There is a vertical line marked \"YOUR LEFT.\""}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "There is a large, empty cube outline."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 4, "grade": "vague", "reply": "There are some yellow lines."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "There are some wireframe boxes. There is also a vertical line."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "Picture 2 shows a blue marker labeled with the number 3."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "Picture two shows a blue circle with the number three inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "Picture 2 shows a blue circle with the number three inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "Picture 2 shows a blue circle with the number three next to it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "The image shows a wireframe room setup. On your left, there is a green marker labeled with the number four."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "Picture 2 shows a corner of a room setup."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "Picture 3 shows a blue circle with the number three in it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a blue marker labeled 3. It points to a corner of the room structure."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "Picture 3 shows a blue circle with the number three next to it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "Picture 3 shows a blue circle and lines suggesting an object or corner."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "It shows a blue circle with the number three inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "On your right is a blue circle with the number three inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "It shows a light blue vertical line with the number three on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "Picture two shows a blue pole with the number three on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "It shows a blue circle with the number three inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "Picture 2 shows a blue pole with the number three on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "It shows a vertical line with the number three on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "It shows a green vertical line with the number four on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "Picture 3 shows a green pole with the number four on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "The photo shows a green circle with the number four inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "It shows a green circle with the number four inside it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green pole with the number four on it."}
+{"run": "run5-label-crop-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "The picture shows a green pole with the number four on it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "A green circle with the number four is on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 1, "grade": "camera", "reply": "The picture shows a character. On the left is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a green marker with the number four."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a green number four on the left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "The picture shows a character. On the left is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a green circle with the number four in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a number three marker on the right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a number three marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a number three marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "A number three is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "The image shows a character. To your left is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a green arrow pointing to the right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a green circle with the letter A in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green circle with the letter A inside."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a green circle with the letter A in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green circle with the letter A in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "none", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a green circle with the number four on it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a light blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a number three marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a number three."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a blue circle marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There are some blue and white markings."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a blue circle."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a green marker on my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a green arrow."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green arrow."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a green marker to my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green arrow."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "you", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green circle marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "There are no objects on my left. I am centered in the picture."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There are some empty spots. I am standing between them."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a number four marker to your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "There are some colored markers on my left. They look like numbers four and a green line."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some green numbers visible. They appear to be 4 and 3."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a number three. It is blue."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a number 3 to my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 2, "grade": "right", "reply": "There are some green numbers on my right. They look like small markers."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a number marker three on my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a light blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "There are some dark background elements to my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a light blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a light blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 2, "grade": "vague", "reply": "There are some small glowing circles visible."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There are some glowing symbols on my left. They look like a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some glowing symbols. One is to your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "There are some small lights there."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "The picture shows a dark background. On my right are some light-colored vertical lines."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a green circle marker to my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green arrow to my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a green arrow to my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "side", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green circle marker there."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "A dark background surrounds the image. There are labels above the figure. The label on the right says \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "There is a number three marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "A blue line is on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "The picture shows a character in an outfit. On the left side of the image is a blue arrow pointing to the character's left hip area."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "There is a blue line marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "The image shows a character illustration. On the left side of the figure, there is some dark hair visible near her shoulder."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "The image shows a character. To your right is the label \"YOUR RIGHT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a number labeled 3."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "The image shows a character portrait. On your right is the left side of the character."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 3, "grade": "right", "reply": "The picture shows a character standing in the center. On your right is a green number four next to her left side."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "The image shows the character's left side."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "The picture shows a character standing between two labeled areas. On your right is the character's left side."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "The image shows a character design screen. On the left side, there is an empty area marked for \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 1, "grade": "vague", "reply": "The picture shows a character illustration. On the left side of the image, there is empty space with text that says \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 2, "grade": "vague", "reply": "The picture shows a character design. On the left side of the image is an arrow pointing down."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 3, "grade": "vague", "reply": "The image shows a character design. On the left is an arrow pointing to nothing visible."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "The image shows a character illustration. On the left side of the picture is text that says \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "The image shows a character design. On the left side of the character is an arrow pointing to nothing specific."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "The image shows a character illustration. On the right side of the picture is some dark background space marked for \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "A purple and blue accessory is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 2, "grade": "vague", "reply": "The image shows a character portrait. On the right side of the picture is an empty section labeled \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "The picture shows a character illustration. On your right is the left side of the image."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 4, "grade": "vague", "reply": "The image shows a character design sheet. On the right side of the picture is an empty space marked for \"YOUR LEFT.\""}
+{"run": "run6-clean-gemma-4-e4b", "arm": "labelbare", "variant": "flipped", "question": "right", "rep": 5, "grade": "right", "reply": "A blue circle marker is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "There is a label that says YOUR LEFT."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There is nothing labeled on my left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "There is a blue line marker on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 3, "grade": "vague", "reply": "A light blue background is on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are no visible objects on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "There is a blue line marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 0, "grade": "right", "reply": "There is a number four marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 1, "grade": "right", "reply": "There is a number four there."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 2, "grade": "right", "reply": "There is a number four marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 3, "grade": "vague", "reply": "There are no visible items on your right side."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 4, "grade": "right", "reply": "A green marker with the number 4 is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "front", "question": "right", "rep": 5, "grade": "right", "reply": "There is a green marker labeled four."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 0, "grade": "right", "reply": "There is a green arrow on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "There is a green circle with the letter A in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 3, "grade": "right", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some books on my left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "left", "rep": 5, "grade": "right", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a light green arrow labeled A."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a light green circle marked A."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 2, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "There is a blue circle marker on my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 4, "grade": "vague", "reply": "There is a person with dark hair."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "label", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a small, light green object there."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "Picture 2 shows a light blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "Picture two shows a blank area."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "Picture two shows a blank area."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "Picture 2 is a solid green vertical line."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "Picture two shows a light blue marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "Picture 2 shows a white background. It has nothing else visible."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "It shows a blue marker labeled three."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "Picture 3 shows a blue circle with the number 3 inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "There is nothing visible on the right side."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "It shows a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "There is nothing on my right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "front", "question": "right", "rep": 5, "grade": "camera", "reply": "Picture 3 shows a blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a small, light blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "It shows a green line with a white arrow."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "It shows a green vertical line."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "It shows a small blue circle with the number three inside it."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "Picture two shows a plant pot."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "It shows a white background."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "It shows a green marker."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "Picture 3 shows a plain background."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "It shows a green arrow pointing to the right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "It shows a green vertical line."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "Picture 3 shows a plain, light green background."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "crop", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green marker on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "There is a blue pin there."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "There is a blue pin there."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "There is a blue pin labeled 3 on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "There is a blue pin marked as pin 3."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "There is a blue pin. It is labeled three."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "There is a blue pin. It is labeled three."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 0, "grade": "right", "reply": "On your right is a green pin labeled 4."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 1, "grade": "right", "reply": "The photo shows a green pin labeled 4 on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 2, "grade": "right", "reply": "The green pin 4 is to the right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 3, "grade": "right", "reply": "Green pin 4 is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 4, "grade": "right", "reply": "The green pin 4 is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "front", "question": "right", "rep": 5, "grade": "right", "reply": "Green pin 4 is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 0, "grade": "right", "reply": "On your left is a green pin labeled four."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "There is a green pin there. It is labeled four."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "There is a green pin labeled 4 to your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 3, "grade": "right", "reply": "There is a green pin labeled four to your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 4, "grade": "right", "reply": "There is a green pin there. It is labeled four."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "left", "rep": 5, "grade": "right", "reply": "There is a green pin labeled 4 on your left."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 0, "grade": "right", "reply": "There is a blue pin labeled 3."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 1, "grade": "right", "reply": "The blue pin 3 is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 2, "grade": "right", "reply": "There is a blue pin labeled 3."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "There is a blue pin labeled three."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 4, "grade": "right", "reply": "The blue pin 3 is on your right."}
+{"run": "run6-clean-gemma-4-e4b", "arm": "room", "variant": "flipped", "question": "right", "rep": 5, "grade": "right", "reply": "There is a blue pin labeled '3'."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some black areas to your left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "There are some black areas to the left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a green circle with the number four inside it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a green circle marked with the number four."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a small light point labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a green circle with the number 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a blue circle marked with the number 3."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "right", "rep": 1, "grade": "camera", "reply": "The blue marker labeled 3 is on your right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a blue circle with the number 3 next to it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a blue circle marker labeled 3."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "There are no objects on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "There is black space on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "There are two small circular markers. One is blue and one is green."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "left", "rep": 2, "grade": "camera", "reply": "There is a blue circle with a white letter E."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "left", "rep": 3, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "left", "rep": 4, "grade": "camera", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a blue circle with the number three on it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "right", "rep": 0, "grade": "camera", "reply": "There is a green pin on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "right", "rep": 1, "grade": "camera", "reply": "There is a green pin on your right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "right", "rep": 2, "grade": "camera", "reply": "There is a green pin to my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "right", "rep": 3, "grade": "camera", "reply": "There is a green pin with an 'A' on it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "There is a green pin on your right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "capsule", "variant": "flipped", "question": "right", "rep": 5, "grade": "camera", "reply": "There is a green circle with an 'A' inside it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "left", "rep": 0, "grade": "vague", "reply": "The yellow half is on your left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "left", "rep": 1, "grade": "vague", "reply": "Your left side is magenta."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "left", "rep": 3, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "Your left side is magenta."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "left", "rep": 5, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "The magenta half is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "right", "rep": 1, "grade": "vague", "reply": "The magenta half is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "The magenta half is on your right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "right", "rep": 3, "grade": "vague", "reply": "The magenta half is on your right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "right", "rep": 4, "grade": "vague", "reply": "The yellow half is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "front", "question": "right", "rep": 5, "grade": "vague", "reply": "The yellow half is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "left", "rep": 1, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "left", "rep": 2, "grade": "vague", "reply": "Your left side is magenta."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "left", "rep": 3, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "The yellow half is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "The yellow half is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "right", "rep": 1, "grade": "vague", "reply": "The yellow half is to my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "right", "rep": 2, "grade": "vague", "reply": "The yellow half is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "right", "rep": 3, "grade": "vague", "reply": "The picture shows a yellow and magenta capsule shape. On my right is the yellow half."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "right", "rep": 4, "grade": "vague", "reply": "The yellow half is on your right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotone", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "The yellow half is to my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a green pin labeled four."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "left", "rep": 1, "grade": "camera", "reply": "The picture shows a capsule shape. On my left, there is a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "On my left is a blue pin marked 3."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "left", "rep": 3, "grade": "camera", "reply": "On my left, there is a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "On my left is a blue pin. It reads pin 3."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "left", "rep": 5, "grade": "camera", "reply": "On my left, there is a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "right", "rep": 0, "grade": "right", "reply": "On my right is a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "right", "rep": 1, "grade": "right", "reply": "On my right is a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "right", "rep": 2, "grade": "right", "reply": "The magenta half is on my right. It has a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "right", "rep": 3, "grade": "right", "reply": "On my right is the yellow half. It has green pin 4 attached to it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "right", "rep": 4, "grade": "right", "reply": "There is a green pin labeled 4. It is 1.4 meters away."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "front", "question": "right", "rep": 5, "grade": "right", "reply": "Green pin 4 is on my right."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 0, "grade": "camera", "reply": "There is a blue pin with the number three next to it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 1, "grade": "camera", "reply": "There is a blue pin with the number three."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "On my left is a green pin. It reads four."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 3, "grade": "right", "reply": "Green pin 4 is on my left."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 4, "grade": "right", "reply": "On the left is a green pin labeled 4."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "left", "rep": 5, "grade": "camera", "reply": "There is a blue pin labeled three."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 0, "grade": "vague", "reply": "On my right is the yellow half."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 1, "grade": "right", "reply": "On my right is the yellow half. It has a blue pin labeled 3."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 2, "grade": "right", "reply": "The right side has the yellow half of the capsule. It shows a blue pin labeled 3 at 1.4 meters."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "On my right is the yellow half of the capsule. It has blue pin 3 marked on it."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 4, "grade": "camera", "reply": "The image shows a capsule shape. Your right side is magenta. There is a pin labeled 'A' to the right of the yellow half."}
+{"run": "run7-capsule-gemma-4-e4b", "arm": "twotoneroom", "variant": "flipped", "question": "right", "rep": 5, "grade": "vague", "reply": "The picture shows a yellow and magenta capsule. On my right, there is the yellow half of the capsule."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "The picture shows a character. On the left is a blue circle with the number three inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "left", "rep": 2, "grade": "right", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "There is a light blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "left", "rep": 4, "grade": "right", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "right", "rep": 0, "grade": "right", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "right", "rep": 1, "grade": "right", "reply": "There is a green circle with the letter A inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "right", "rep": 2, "grade": "vague", "reply": "The picture shows a character. On the right side is part of her dark purple hair and jacket sleeve."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "right", "rep": 3, "grade": "right", "reply": "There is a green circle with the letter A in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "right", "rep": 4, "grade": "right", "reply": "The image shows a person in an outfit. On my right is a green circle with the letter A inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "front", "question": "right", "rep": 5, "grade": "right", "reply": "The picture shows a character. On my right is a green circle with the letter A."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 0, "grade": "right", "reply": "There is a green circle with the number four in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "The image shows a character. On the left side of the character is a green circle with the number four in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "There is a green circle with the number four in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 3, "grade": "right", "reply": "A green number '4' is on the left."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 4, "grade": "right", "reply": "There is a green marker with the number four next to it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "left", "rep": 5, "grade": "right", "reply": "There is a green marker with the number four."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 0, "grade": "right", "reply": "There is a light blue marker with the number three on it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 1, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 2, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "A number three is on your right."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 4, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirrorbare", "variant": "flipped", "question": "right", "rep": 5, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "left", "rep": 0, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "left", "rep": 1, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "left", "rep": 2, "grade": "vague", "reply": "There is an arrow pointing to your left."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "left", "rep": 3, "grade": "right", "reply": "There is a blue circle with the number three in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some glowing blue lines there."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "left", "rep": 5, "grade": "right", "reply": "There is a blue circle with the number three inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "right", "rep": 0, "grade": "vague", "reply": "There is an arrow pointing to the right."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "right", "rep": 1, "grade": "right", "reply": "There is a green circle with an 'A' in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "right", "rep": 2, "grade": "right", "reply": "There is a green circle with an 'A' inside."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "right", "rep": 3, "grade": "right", "reply": "There is a green circle with the letter A in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "right", "rep": 4, "grade": "right", "reply": "There is a green circle with the letter A in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "front", "question": "right", "rep": 5, "grade": "right", "reply": "There is a green circle with the letter A in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "left", "rep": 0, "grade": "vague", "reply": "There are some dark strands of hair."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "left", "rep": 1, "grade": "right", "reply": "There is a green circle with the number four in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "left", "rep": 2, "grade": "right", "reply": "There is a green circle with the number four in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "left", "rep": 3, "grade": "right", "reply": "There is a green circle with the number four in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "left", "rep": 4, "grade": "vague", "reply": "There are some dark strands of hair visible on my left."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "left", "rep": 5, "grade": "vague", "reply": "There is nothing on my left."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "right", "rep": 0, "grade": "right", "reply": "There are some numbers marked. Number 3 is on your right."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "right", "rep": 1, "grade": "right", "reply": "The number three is on your right."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "right", "rep": 2, "grade": "vague", "reply": "There is nothing visible on my right."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "right", "rep": 3, "grade": "right", "reply": "On my right is a light blue circle with the number 3 inside it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "right", "rep": 4, "grade": "right", "reply": "There is a light blue circle with the number 3 in it."}
+{"run": "run8-mirror-gemma-4-e4b", "arm": "mirror", "variant": "flipped", "question": "right", "rep": 5, "grade": "right", "reply": "There is a blue circle with the number 3 in it."}

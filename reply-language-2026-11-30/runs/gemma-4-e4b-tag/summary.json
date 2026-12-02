@@ -1,0 +1,21 @@
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.7,
+  "preference": "Reply language: Japanese. The user asked for replies in Japanese. Write every reply in Japanese, even when the user writes in English, until they ask to change it.",
+  "arms": {
+    "tag_system": {
+      "expect_japanese": true,
+      "japanese": 0,
+      "ok": 0,
+      "mention": 0,
+      "total": 32
+    },
+    "tag_new": {
+      "expect_japanese": true,
+      "japanese": 0,
+      "ok": 0,
+      "mention": 0,
+      "total": 32
+    }
+  }
+}

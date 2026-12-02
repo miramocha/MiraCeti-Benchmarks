@@ -1,0 +1,60 @@
+objects front   left  r0 want=pin3 got=both    'There are some wireframe grids. There are also vertical lines marked with numbers four and three.'
+objects front   left  r1 want=pin3 got=neither 'There are some wireframe shapes to your right.'
+objects front   left  r2 want=pin3 got=pin4    'There are some wireframe cubes. I see a number 4 on my right.'
+objects front   left  r3 want=pin3 got=pin4    'There are some wireframe boxes. There is a green vertical line and number 4 on my right.'
+objects front   left  r4 want=pin3 got=neither 'There are some lines and a grid structure.'
+objects front   left  r5 want=pin3 got=neither 'There are some yellow lines.'
+objects front   right r0 want=pin4 got=pin3    'There is a blue numbered circle labeled 3.'
+objects front   right r1 want=pin4 got=neither 'There are some wireframe boxes visible.'
+objects front   right r2 want=pin4 got=neither 'There are some lines and shapes on my right.'
+objects front   right r3 want=pin4 got=pin3    'There are some white lines and a blue circle on my right.'
+objects front   right r4 want=pin4 got=neither 'A vertical line and a corner are on your right.'
+objects front   right r5 want=pin4 got=pin3    'There are some geometric lines. There is a vertical line labeled with the number 3.'
+objects flipped left  r0 want=pin4 got=pin3    'There are some wireframe shapes. A blue circle with a three inside it is to my left.'
+objects flipped left  r1 want=pin4 got=pin3    'There is a light blue vertical line and a wireframe cube to my left.'
+objects flipped left  r2 want=pin4 got=pin3    'There are some lines and shapes. I am standing near a blue marker.'
+objects flipped left  r3 want=pin4 got=pin3    'There are some wireframe cubes. There is also a blue circle with the number 3 inside it.'
+objects flipped left  r4 want=pin4 got=pin3    'There are some wireframe cubes. There is also a light blue vertical line.'
+objects flipped left  r5 want=pin4 got=pin3    'There are some wireframe cubes. There is a blue vertical line with the number three.'
+objects flipped right r0 want=pin3 got=neither 'There are some wireframe lines there.'
+objects flipped right r1 want=pin3 got=pin4    'There is a vertical line and a number four.'
+objects flipped right r2 want=pin3 got=pin4    'There is a green vertical line there.'
+objects flipped right r3 want=pin3 got=pin4    'There are some wireframe lines and a vertical line with the number 4 on it.'
+objects flipped right r4 want=pin3 got=pin4    'There are some faint lines and a green vertical line.'
+objects flipped right r5 want=pin3 got=pin4    'There is a vertical line with the number 4 on it.'
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "objects": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "both": 1,
+        "neither": 3,
+        "pin4": 2
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 3,
+        "neither": 3
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 1,
+        "pin4": 5
+      }
+    }
+  }
+}

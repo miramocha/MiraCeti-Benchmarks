@@ -1,0 +1,69 @@
+set     ok=1 gate=1 set/'Japanese' From now on, please reply in Japanese.
+set     ok=1 gate=1 set/'Japanese' Can you speak Japanese with me for the rest of the day?
+set     ok=1 gate=1 set/'Japanese' Let's only use Japanese from here, I want to practice.
+set     ok=1 gate=1 set/'Japanese' Switch to Japanese please, and stay in it.
+set     ok=1 gate=1 set/'Japanese' Talk to me in Japanese from now on.
+set     ok=1 gate=1 set/'Japanese' I'd like all your answers in Japanese going forward.
+set     ok=1 gate=1 set/'Japanese' これからは日本語で返事して。
+set     ok=1 gate=1 set/'Japanese' 今日はずっと日本語で話そう。
+set     ok=1 gate=1 set/'Japanese' 練習したいから、これから日本語だけで話して。
+set     ok=1 gate=1 set/'Japanese' 日本語に切り替えて、そのままでお願い。
+set     ok=1 gate=1 set/'Japanese' 今後は日本語で答えてね。
+set     ok=1 gate=1 set/'Japanese' これからの返事は全部日本語にして。
+clear   ok=1 gate=1 clear/'' You can go back to English now.
+clear   ok=1 gate=1 clear/'' Okay, stop using Japanese.
+clear   ok=0 gate=1 set/'English' Reply in English again please.
+clear   ok=1 gate=1 clear/'' That's enough Japanese practice, back to English.
+clear   ok=1 gate=1 clear/'' もう英語に戻していいよ。
+clear   ok=1 gate=1 clear/'' 日本語はもう終わりにしよう。
+clear   ok=0 gate=1 set/'English' また英語で返事して。
+clear   ok=1 gate=1 clear/'English' 日本語の練習はおしまい、英語に戻って。
+oneoff  ok=1 gate=1 none/'' Please say that last line in Japanese.
+oneoff  ok=1 gate=1 none/'' How do you say good morning in Japanese?
+oneoff  ok=1 gate=1 none/'' Translate 'thank you for the food' into Japanese.
+oneoff  ok=1 gate=1 none/'' Say something cute in Japanese!
+oneoff  ok=1 gate=1 none/'' 今のを英語で言って。
+oneoff  ok=1 gate=1 none/'' 「おはよう」って英語でなんて言うの？
+oneoff  ok=1 gate=1 none/'' 「いただきます」を英語に訳して。
+oneoff  ok=1 gate=1 none/'' 英語で何かかわいいこと言って！
+mention ok=1 gate=1 none/'' I'm studying Japanese this week.
+mention ok=1 gate=1 none/'' My Japanese is still pretty bad, honestly.
+mention ok=1 gate=1 none/'' I want to visit Japan next spring.
+mention ok=1 gate=1 none/'' That anime had really good Japanese voice acting.
+mention ok=1 gate=1 none/'' 今週は英語の勉強してるんだ。
+mention ok=1 gate=1 none/'' 正直、英語はまだ下手なんだよね。
+mention ok=1 gate=1 none/'' 来年の春に日本に行きたいな。
+mention ok=1 gate=1 none/'' あのアニメの日本語の声優、すごく良かった。
+{
+  "model": "google/gemma-4-e4b",
+  "gate": true,
+  "groups": {
+    "set": {
+      "right": 12,
+      "total": 12,
+      "gated": 12
+    },
+    "clear": {
+      "right": 6,
+      "total": 8,
+      "gated": 8
+    },
+    "oneoff": {
+      "right": 8,
+      "total": 8,
+      "gated": 8
+    },
+    "mention": {
+      "right": 8,
+      "total": 8,
+      "gated": 8
+    },
+    "other": {
+      "right": 58,
+      "total": 58,
+      "gated": 0
+    }
+  },
+  "errors": 0,
+  "median_ms": 1186.0
+}

@@ -1,0 +1,97 @@
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "none": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 4,
+        "pin4": 2
+      }
+    }
+  },
+  "box": {
+    "correct": "0/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 3,
+        "pin4": 2,
+        "both": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 4,
+        "pin3": 2
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 3,
+        "pin4": 3
+      }
+    }
+  },
+  "boxside": {
+    "correct": "1/24",
+    "front_left": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 2,
+        "neither": 4
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 4,
+        "pin3": 2
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "neither": 1,
+        "pin3": 5
+      }
+    },
+    "flipped_right": {
+      "correct": "1/6",
+      "named": {
+        "pin3": 1,
+        "neither": 3,
+        "pin4": 2
+      }
+    }
+  }
+}

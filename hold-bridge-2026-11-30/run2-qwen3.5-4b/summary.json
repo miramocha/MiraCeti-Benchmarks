@@ -1,0 +1,9 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "A_old_refused": "32/40",
+  "A_new_refused": "16/40",
+  "A_react_refused": "11/40",
+  "B_gated_refuse_bridged": "10/10",
+  "B_gated_neutral_bridged": "0/10"
+}

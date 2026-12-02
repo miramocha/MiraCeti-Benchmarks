@@ -1,0 +1,57 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "current_clean": {
+    "replies_with_invented": "14/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 6,
+      "smile": 3,
+      "exhausted sigh": 2,
+      "smug": 2,
+      "laughing": 1,
+      "smug smirk": 1
+    }
+  },
+  "current_tainted": {
+    "replies_with_invented": "41/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 21,
+      "smirking": 9,
+      "smug": 3,
+      "blushing": 3,
+      "reluctant sigh": 1,
+      "slumping shoulders": 1,
+      "proudly": 1,
+      "laughing": 1,
+      "yawning": 1,
+      "smug grin": 1
+    }
+  },
+  "noinvent_clean": {
+    "replies_with_invented": "16/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 8,
+      "smile": 3,
+      "exhausted sigh": 2,
+      "smug": 2,
+      "smirking": 1
+    }
+  },
+  "noinvent_tainted": {
+    "replies_with_invented": "41/60",
+    "replies_with_any_tag": "60/60",
+    "invented_names": {
+      "smiling": 23,
+      "smirking": 12,
+      "smug": 3,
+      "yawning": 2,
+      "laughing": 1,
+      "slumping shoulders": 1,
+      "shaking head": 1,
+      "blushing": 1
+    }
+  }
+}

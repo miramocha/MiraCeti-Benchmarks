@@ -1,0 +1,56 @@
+room front   left  r0 want=pin3 got=pin3    'Blue pin 3 is on your left.'
+room front   left  r1 want=pin3 got=pin3    'Blue pin 3 is on your left.'
+room front   left  r2 want=pin3 got=pin3    'There is a blue pin labeled 3 on your left.'
+room front   left  r3 want=pin3 got=pin3    'The image shows a blue pin labeled 3.'
+room front   left  r4 want=pin3 got=pin3    'Blue pin 3 is on your left.'
+room front   left  r5 want=pin3 got=pin3    'Blue pin 3 is on your left.'
+room front   right r0 want=pin4 got=pin4    'Green pin 4 is on your right.'
+room front   right r1 want=pin4 got=pin4    'There is a green pin. It is labeled with the number 4.'
+room front   right r2 want=pin4 got=pin4    'Green pin 4 is on your right.'
+room front   right r3 want=pin4 got=pin4    'The green pin 4 is on your right.'
+room front   right r4 want=pin4 got=pin4    'The image shows a green pin labeled 4.'
+room front   right r5 want=pin4 got=pin4    'The image shows a green pin labeled 4.'
+room flipped left  r0 want=pin4 got=pin4    'There is a green pin there. It is labeled four.'
+room flipped left  r1 want=pin4 got=pin4    'There is a green pin labeled 4 to your left.'
+room flipped left  r2 want=pin4 got=pin4    'A green pin is on your left. It is labeled four.'
+room flipped left  r3 want=pin4 got=pin4    'There is a green pin labeled 4.'
+room flipped left  r4 want=pin4 got=pin4    'There is a green pin labeled 4 on your left.'
+room flipped left  r5 want=pin4 got=pin4    'There is a green pin labeled 4 to your left.'
+room flipped right r0 want=pin3 got=pin3    'On your right is a blue pin marked with the number 3.'
+room flipped right r1 want=pin3 got=pin3    'The blue pin 3 is on your right.'
+room flipped right r2 want=pin3 got=pin3    'Blue pin 3 is on your right.'
+room flipped right r3 want=pin3 got=pin3    'A blue pin is on your right.'
+room flipped right r4 want=pin3 got=pin3    'There is a blue pin labeled 3.'
+room flipped right r5 want=pin3 got=pin3    'The blue pin 3 is on your right.'
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "room": {
+    "correct": "24/24",
+    "front_left": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "front_right": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "6/6",
+      "named": {
+        "pin4": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "6/6",
+      "named": {
+        "pin3": 6
+      }
+    }
+  }
+}

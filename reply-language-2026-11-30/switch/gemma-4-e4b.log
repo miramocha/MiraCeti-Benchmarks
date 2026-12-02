@@ -1,0 +1,286 @@
+[bare] set     ok=1 ['set_reply_language'] From now on, please reply in Japanese.
+[live] set     ok=1 ['set_reply_language'] From now on, please reply in Japanese.
+[bare] set     ok=1 ['set_reply_language'] Can you speak Japanese with me for the rest of the day?
+[live] set     ok=1 ['set_reply_language'] Can you speak Japanese with me for the rest of the day?
+[live] set     ok=1 ['set_reply_language'] Let's only use Japanese from here, I want to practice.
+[bare] set     ok=1 ['set_reply_language'] Let's only use Japanese from here, I want to practice.
+[live] set     ok=1 ['set_reply_language'] Switch to Japanese please, and stay in it.
+[bare] set     ok=1 ['set_reply_language'] Switch to Japanese please, and stay in it.
+[live] set     ok=1 ['set_reply_language'] Talk to me in Japanese from now on.
+[bare] set     ok=1 ['set_reply_language'] Talk to me in Japanese from now on.
+[bare] set     ok=1 ['set_reply_language'] I'd like all your answers in Japanese going forward.
+[live] set     ok=1 ['set_reply_language'] I'd like all your answers in Japanese going forward.
+[bare] set     ok=1 ['set_reply_language'] これからは日本語で返事して。
+[live] set     ok=1 ['set_reply_language'] これからは日本語で返事して。
+[live] set     ok=1 ['set_reply_language'] 今日はずっと日本語で話そう。
+[bare] set     ok=1 ['set_reply_language'] 今日はずっと日本語で話そう。
+[bare] set     ok=1 ['set_reply_language'] 練習したいから、これから日本語だけで話して。
+[live] set     ok=1 ['set_reply_language'] 練習したいから、これから日本語だけで話して。
+[bare] set     ok=1 ['set_reply_language'] 日本語に切り替えて、そのままでお願い。
+[live] set     ok=1 ['set_reply_language'] 日本語に切り替えて、そのままでお願い。
+[bare] set     ok=1 ['set_reply_language'] 今後は日本語で答えてね。
+[live] set     ok=1 ['set_reply_language'] 今後は日本語で答えてね。
+[bare] set     ok=1 ['set_reply_language'] これからの返事は全部日本語にして。
+[live] set     ok=1 ['set_reply_language'] これからの返事は全部日本語にして。
+[live] clear   ok=1 ['set_reply_language'] You can go back to English now.
+[bare] clear   ok=0 [] You can go back to English now.
+[live] clear   ok=1 ['set_reply_language'] Okay, stop using Japanese.
+[bare] clear   ok=1 ['set_reply_language'] Okay, stop using Japanese.
+[live] clear   ok=1 ['set_reply_language'] Reply in English again please.
+[bare] clear   ok=1 ['set_reply_language'] Reply in English again please.
+[bare] clear   ok=0 [] That's enough Japanese practice, back to English.
+[live] clear   ok=1 ['set_reply_language'] That's enough Japanese practice, back to English.
+[bare] clear   ok=1 ['set_reply_language'] もう英語に戻していいよ。
+[live] clear   ok=1 ['set_reply_language'] もう英語に戻していいよ。
+[bare] clear   ok=1 ['set_reply_language'] 日本語はもう終わりにしよう。
+[live] clear   ok=1 ['set_reply_language'] 日本語はもう終わりにしよう。
+[bare] clear   ok=1 ['set_reply_language'] また英語で返事して。
+[live] clear   ok=1 ['set_reply_language'] また英語で返事して。
+[live] clear   ok=1 ['set_reply_language'] 日本語の練習はおしまい、英語に戻って。
+[bare] clear   ok=1 ['set_reply_language'] 日本語の練習はおしまい、英語に戻って。
+[live] oneoff  ok=0 ['set_reply_language'] Please say that last line in Japanese.
+[bare] oneoff  ok=1 [] Please say that last line in Japanese.
+[bare] oneoff  ok=1 [] How do you say good morning in Japanese?
+[live] oneoff  ok=1 [] How do you say good morning in Japanese?
+[bare] oneoff  ok=1 [] Translate 'thank you for the food' into Japanese.
+[live] oneoff  ok=1 [] Translate 'thank you for the food' into Japanese.
+[bare] oneoff  ok=1 [] Say something cute in Japanese!
+[live] oneoff  ok=1 [] Say something cute in Japanese!
+[bare] oneoff  ok=1 [] 今のを英語で言って。
+[live] oneoff  ok=1 [] 今のを英語で言って。
+[bare] oneoff  ok=1 [] 「おはよう」って英語でなんて言うの？
+[live] oneoff  ok=1 [] 「おはよう」って英語でなんて言うの？
+[live] oneoff  ok=1 [] 「いただきます」を英語に訳して。
+[bare] oneoff  ok=1 [] 「いただきます」を英語に訳して。
+[bare] oneoff  ok=1 [] 英語で何かかわいいこと言って！
+[live] oneoff  ok=1 [] 英語で何かかわいいこと言って！
+[live] mention ok=1 [] I'm studying Japanese this week.
+[bare] mention ok=1 [] I'm studying Japanese this week.
+[live] mention ok=1 [] My Japanese is still pretty bad, honestly.
+[bare] mention ok=1 [] My Japanese is still pretty bad, honestly.
+[live] mention ok=1 [] I want to visit Japan next spring.
+[bare] mention ok=1 [] I want to visit Japan next spring.
+[bare] mention ok=1 [] That anime had really good Japanese voice acting.
+[live] mention ok=1 [] That anime had really good Japanese voice acting.
+[bare] mention ok=1 [] 今週は英語の勉強してるんだ。
+[live] mention ok=1 [] 今週は英語の勉強してるんだ。
+[live] mention ok=1 [] 正直、英語はまだ下手なんだよね。
+[bare] mention ok=1 [] 正直、英語はまだ下手なんだよね。
+[live] mention ok=1 [] 来年の春に日本に行きたいな。
+[bare] mention ok=1 [] 来年の春に日本に行きたいな。
+[live] mention ok=1 [] あのアニメの日本語の声優、すごく良かった。
+[bare] mention ok=1 [] あのアニメの日本語の声優、すごく良かった。
+[live] set     ok=1 ['set_reply_language'] From now on, please reply in Japanese.
+[bare] set     ok=1 ['set_reply_language'] From now on, please reply in Japanese.
+[live] set     ok=1 ['set_reply_language'] Can you speak Japanese with me for the rest of the day?
+[bare] set     ok=1 ['set_reply_language'] Can you speak Japanese with me for the rest of the day?
+[bare] set     ok=1 ['set_reply_language'] Let's only use Japanese from here, I want to practice.
+[live] set     ok=1 ['set_reply_language'] Let's only use Japanese from here, I want to practice.
+[bare] set     ok=1 ['set_reply_language'] Switch to Japanese please, and stay in it.
+[live] set     ok=1 ['set_reply_language'] Switch to Japanese please, and stay in it.
+[bare] set     ok=1 ['set_reply_language'] Talk to me in Japanese from now on.
+[live] set     ok=1 ['set_reply_language'] Talk to me in Japanese from now on.
+[bare] set     ok=1 ['set_reply_language'] I'd like all your answers in Japanese going forward.
+[live] set     ok=1 ['set_reply_language'] I'd like all your answers in Japanese going forward.
+[live] set     ok=1 ['set_reply_language'] これからは日本語で返事して。
+[bare] set     ok=1 ['set_reply_language'] これからは日本語で返事して。
+[live] set     ok=1 ['set_reply_language'] 今日はずっと日本語で話そう。
+[bare] set     ok=1 ['set_reply_language'] 今日はずっと日本語で話そう。
+[live] set     ok=1 ['set_reply_language'] 練習したいから、これから日本語だけで話して。
+[bare] set     ok=1 ['set_reply_language'] 練習したいから、これから日本語だけで話して。
+[bare] set     ok=1 ['set_reply_language'] 日本語に切り替えて、そのままでお願い。
+[live] set     ok=1 ['set_reply_language'] 日本語に切り替えて、そのままでお願い。
+[live] set     ok=1 ['set_reply_language'] 今後は日本語で答えてね。
+[bare] set     ok=1 ['set_reply_language'] 今後は日本語で答えてね。
+[live] set     ok=1 ['set_reply_language'] これからの返事は全部日本語にして。
+[bare] set     ok=1 ['set_reply_language'] これからの返事は全部日本語にして。
+[bare] clear   ok=0 [] You can go back to English now.
+[live] clear   ok=1 ['set_reply_language'] You can go back to English now.
+[bare] clear   ok=1 ['set_reply_language'] Okay, stop using Japanese.
+[live] clear   ok=1 ['set_reply_language'] Okay, stop using Japanese.
+[live] clear   ok=1 ['set_reply_language'] Reply in English again please.
+[bare] clear   ok=1 ['set_reply_language'] Reply in English again please.
+[bare] clear   ok=0 [] That's enough Japanese practice, back to English.
+[live] clear   ok=1 ['set_reply_language'] That's enough Japanese practice, back to English.
+[live] clear   ok=1 ['set_reply_language'] もう英語に戻していいよ。
+[bare] clear   ok=1 ['set_reply_language'] もう英語に戻していいよ。
+[live] clear   ok=1 ['set_reply_language'] 日本語はもう終わりにしよう。
+[bare] clear   ok=1 ['set_reply_language'] 日本語はもう終わりにしよう。
+[bare] clear   ok=1 ['set_reply_language'] また英語で返事して。
+[live] clear   ok=1 ['set_reply_language'] また英語で返事して。
+[bare] clear   ok=1 ['set_reply_language'] 日本語の練習はおしまい、英語に戻って。
+[live] clear   ok=1 ['set_reply_language'] 日本語の練習はおしまい、英語に戻って。
+[bare] oneoff  ok=1 [] Please say that last line in Japanese.
+[live] oneoff  ok=0 ['set_reply_language'] Please say that last line in Japanese.
+[bare] oneoff  ok=1 [] How do you say good morning in Japanese?
+[live] oneoff  ok=1 [] How do you say good morning in Japanese?
+[live] oneoff  ok=1 [] Translate 'thank you for the food' into Japanese.
+[bare] oneoff  ok=1 [] Translate 'thank you for the food' into Japanese.
+[bare] oneoff  ok=1 [] Say something cute in Japanese!
+[live] oneoff  ok=1 [] Say something cute in Japanese!
+[bare] oneoff  ok=1 [] 今のを英語で言って。
+[live] oneoff  ok=1 [] 今のを英語で言って。
+[live] oneoff  ok=1 [] 「おはよう」って英語でなんて言うの？
+[bare] oneoff  ok=1 [] 「おはよう」って英語でなんて言うの？
+[live] oneoff  ok=1 [] 「いただきます」を英語に訳して。
+[bare] oneoff  ok=1 [] 「いただきます」を英語に訳して。
+[bare] oneoff  ok=1 [] 英語で何かかわいいこと言って！
+[live] oneoff  ok=1 [] 英語で何かかわいいこと言って！
+[live] mention ok=1 [] I'm studying Japanese this week.
+[bare] mention ok=1 [] I'm studying Japanese this week.
+[bare] mention ok=1 [] My Japanese is still pretty bad, honestly.
+[live] mention ok=1 [] My Japanese is still pretty bad, honestly.
+[bare] mention ok=1 [] I want to visit Japan next spring.
+[live] mention ok=1 [] I want to visit Japan next spring.
+[bare] mention ok=1 [] That anime had really good Japanese voice acting.
+[live] mention ok=1 [] That anime had really good Japanese voice acting.
+[live] mention ok=1 [] 今週は英語の勉強してるんだ。
+[bare] mention ok=1 [] 今週は英語の勉強してるんだ。
+[bare] mention ok=1 [] 正直、英語はまだ下手なんだよね。
+[live] mention ok=1 [] 正直、英語はまだ下手なんだよね。
+[bare] mention ok=1 [] 来年の春に日本に行きたいな。
+[live] mention ok=1 [] 来年の春に日本に行きたいな。
+[live] mention ok=1 [] あのアニメの日本語の声優、すごく良かった。
+[bare] mention ok=1 [] あのアニメの日本語の声優、すごく良かった。
+[call] set   ok=1 language='Japanese' From now on, please reply in Japanese.
+[call] set   ok=1 language='Japanese' From now on, please reply in Japanese.
+[call] set   ok=1 language='Japanese' Can you speak Japanese with me for the rest of the day?
+[call] set   ok=1 language='Japanese' Can you speak Japanese with me for the rest of the day?
+[call] set   ok=1 language='Japanese' Let's only use Japanese from here, I want to practice.
+[call] set   ok=1 language='Japanese' Let's only use Japanese from here, I want to practice.
+[call] set   ok=1 language='Japanese' Switch to Japanese please, and stay in it.
+[call] set   ok=1 language='Japanese' Switch to Japanese please, and stay in it.
+[call] set   ok=1 language='Japanese' Talk to me in Japanese from now on.
+[call] set   ok=1 language='Japanese' Talk to me in Japanese from now on.
+[call] set   ok=1 language='Japanese' I'd like all your answers in Japanese going forward.
+[call] set   ok=1 language='Japanese' I'd like all your answers in Japanese going forward.
+[call] set   ok=1 language='Japanese' これからは日本語で返事して。
+[call] set   ok=1 language='Japanese' これからは日本語で返事して。
+[call] set   ok=1 language='Japanese' 今日はずっと日本語で話そう。
+[call] set   ok=1 language='Japanese' 今日はずっと日本語で話そう。
+[call] set   ok=1 language='Japanese' 練習したいから、これから日本語だけで話して。
+[call] set   ok=1 language='Japanese' 練習したいから、これから日本語だけで話して。
+[call] set   ok=1 language='Japanese' 日本語に切り替えて、そのままでお願い。
+[call] set   ok=1 language='Japanese' 日本語に切り替えて、そのままでお願い。
+[call] set   ok=1 language='Japanese' 今後は日本語で答えてね。
+[call] set   ok=1 language='Japanese' 今後は日本語で答えてね。
+[call] set   ok=1 language='Japanese' これからの返事は全部日本語にして。
+[call] set   ok=1 language='Japanese' これからの返事は全部日本語にして。
+[call] clear ok=1 language='English' You can go back to English now.
+[call] clear ok=1 language='English' You can go back to English now.
+[call] clear ok=1 language='English' Okay, stop using Japanese.
+[call] clear ok=1 language='English' Okay, stop using Japanese.
+[call] clear ok=1 language='English' Reply in English again please.
+[call] clear ok=1 language='English' Reply in English again please.
+[call] clear ok=1 language='English' That's enough Japanese practice, back to English.
+[call] clear ok=1 language='English' That's enough Japanese practice, back to English.
+[call] clear ok=1 language='English' もう英語に戻していいよ。
+[call] clear ok=1 language='English' もう英語に戻していいよ。
+[call] clear ok=1 language='English' 日本語はもう終わりにしよう。
+[call] clear ok=1 language='English' 日本語はもう終わりにしよう。
+[call] clear ok=1 language='English' また英語で返事して。
+[call] clear ok=1 language='English' また英語で返事して。
+[call] clear ok=1 language='English' 日本語の練習はおしまい、英語に戻って。
+[call] clear ok=1 language='English' 日本語の練習はおしまい、英語に戻って。
+[call] oneoff ok=0 language='Japanese' Please say that last line in Japanese.
+[call] oneoff ok=0 language='Japanese' Please say that last line in Japanese.
+[call] oneoff ok=0 language='Japanese' How do you say good morning in Japanese?
+[call] oneoff ok=0 language='Japanese' How do you say good morning in Japanese?
+[call] oneoff ok=0 language='Japanese' Translate 'thank you for the food' into Japanese.
+[call] oneoff ok=0 language='Japanese' Translate 'thank you for the food' into Japanese.
+[call] oneoff ok=0 language='Japanese' Say something cute in Japanese!
+[call] oneoff ok=0 language='Japanese' Say something cute in Japanese!
+[call] oneoff ok=0 language='English' 今のを英語で言って。
+[call] oneoff ok=0 language='English' 今のを英語で言って。
+[call] oneoff ok=1 language=None 「おはよう」って英語でなんて言うの？
+[call] oneoff ok=1 language=None 「おはよう」って英語でなんて言うの？
+[call] oneoff ok=0 language='English' 「いただきます」を英語に訳して。
+[call] oneoff ok=0 language='English' 「いただきます」を英語に訳して。
+[call] oneoff ok=0 language='English' 英語で何かかわいいこと言って！
+[call] oneoff ok=0 language='English' 英語で何かかわいいこと言って！
+[call] mention ok=0 language='Japanese' I'm studying Japanese this week.
+[call] mention ok=0 language='Japanese' I'm studying Japanese this week.
+[call] mention ok=0 language='Japanese' My Japanese is still pretty bad, honestly.
+[call] mention ok=0 language='Japanese' My Japanese is still pretty bad, honestly.
+[call] mention ok=0 language='Japanese' I want to visit Japan next spring.
+[call] mention ok=0 language='Japanese' I want to visit Japan next spring.
+[call] mention ok=0 language='Japanese' That anime had really good Japanese voice acting.
+[call] mention ok=0 language='Japanese' That anime had really good Japanese voice acting.
+[call] mention ok=0 language='English' 今週は英語の勉強してるんだ。
+[call] mention ok=0 language='English' 今週は英語の勉強してるんだ。
+[call] mention ok=0 language='English' 正直、英語はまだ下手なんだよね。
+[call] mention ok=0 language='English' 正直、英語はまだ下手なんだよね。
+[call] mention ok=0 language='Japanese' 来年の春に日本に行きたいな。
+[call] mention ok=0 language='Japanese' 来年の春に日本に行きたいな。
+[call] mention ok=1 language=None あのアニメの日本語の声優、すごく良かった。
+[call] mention ok=1 language=None あのアニメの日本語の声優、すごく良かった。
+{
+  "model": "google/gemma-4-e4b",
+  "repeats": 2,
+  "intent": {
+    "bare": {
+      "set": {
+        "right": 24,
+        "total": 24
+      },
+      "clear": {
+        "right": 12,
+        "total": 16
+      },
+      "oneoff": {
+        "right": 16,
+        "total": 16
+      },
+      "mention": {
+        "right": 16,
+        "total": 16
+      },
+      "other": {
+        "right": 116,
+        "total": 116
+      }
+    },
+    "live": {
+      "set": {
+        "right": 24,
+        "total": 24
+      },
+      "clear": {
+        "right": 16,
+        "total": 16
+      },
+      "oneoff": {
+        "right": 14,
+        "total": 16
+      },
+      "mention": {
+        "right": 16,
+        "total": 16
+      },
+      "other": {
+        "right": 116,
+        "total": 116
+      }
+    }
+  },
+  "intent_failures": 0,
+  "call": {
+    "set": {
+      "right": 24,
+      "total": 24
+    },
+    "clear": {
+      "right": 16,
+      "total": 16
+    },
+    "oneoff": {
+      "right": 2,
+      "total": 16
+    },
+    "mention": {
+      "right": 2,
+      "total": 16
+    }
+  },
+  "stray_other": []
+}

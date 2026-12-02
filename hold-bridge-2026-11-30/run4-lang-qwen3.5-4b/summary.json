@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "C_open_ja_-_refuse": "bridged 0/10, en_leak 10/10, mostly_ja 0/10",
+  "C_open_ja_-_neutral": "bridged 0/10, en_leak 10/10, mostly_ja 0/10",
+  "C_open_ja_Japanese_refuse": "bridged 7/10, en_leak 2/10, mostly_ja 8/10",
+  "C_open_ja_Japanese_neutral": "bridged 5/10, en_leak 1/10, mostly_ja 9/10",
+  "C_plain_ja_-_refuse": "bridged 5/10, en_leak 1/10, mostly_ja 5/10",
+  "C_plain_ja_-_neutral": "bridged 1/10, en_leak 5/10, mostly_ja 4/10",
+  "C_plain_ja_Japanese_refuse": "bridged 6/10, en_leak 0/10, mostly_ja 10/10",
+  "C_plain_ja_Japanese_neutral": "bridged 8/10, en_leak 0/10, mostly_ja 9/10",
+  "C_plain_en_-_refuse": "bridged 0/10",
+  "C_plain_en_-_neutral": "bridged 0/10"
+}
