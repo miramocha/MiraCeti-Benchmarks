@@ -2,17 +2,17 @@
 
 ## Question
 
-The persona card lists five speech tags (`[laughter]`, `[coughing]`, `[throat_clearing]`, `[breathing]`, `[sighing]`), and the prompt says to use only those. Live replies have started to use other bracketed tags again, such as `[smiling]`. How often does that happen, and does any prompt wording or earlier history change it?
+The persona card lists five speech tags (`[laughter]`, `[coughing]`, `[throat_clearing]`, `[breathing]`, `[sighing]`), and the prompt says to use only those. Replies have started to use other bracketed tags again, such as `[smiling]`. How often does that happen, and does any prompt wording or earlier history change it?
 
 ## Setup
 
 - **Date:** 2026-11-30.
 - **Model:** `qwen3.5-4b` in LM Studio, F16 K/V cache, at `http://127.0.0.1:9977/v1`. Temperature 0.6, thinking off (`reasoning_effort: none`), as in the live settings.
-- **Persona:** `natsuki.toml`, user `Mira`.
+- **Persona:** `natsuki.toml`, with a fixed user name.
 - **Harness:** [`harness/bench.py`](harness/bench.py). Each turn is built with CetiMind's `build_prompt`: a plain chat turn with no tools. 12 small-talk lines, 5 repeats each, so 60 replies per cell. A reply counts as invented when it has a bracketed tag that is not on the card's list.
 - **Arms**, all variations of the `SPEECH_TAG_NOTE` line in the system message:
   - `current`: as shipped. "Use only these speech tags, and put each tag before the punctuation of that sentence: …"
-  - `noinvent`: adds "Do not invent other tags." The card had "Do not invent tags." for a day (ad49d6d). a3486d9 then removed it, out of concern that naming the thing to avoid would prime it (the pink elephant effect). No bench of that change was found in this repo or in CetiMind.
+  - `noinvent`: adds "Do not invent other tags." The card had "Do not invent tags." for a day. It was then removed, out of concern that naming the thing to avoid would prime it (the pink elephant effect). No bench of that change was found in this repo or in CetiMind.
   - `sounds`: adds "Each tag is a sound the voice makes. Never put a facial expression, a gesture, or an action in brackets."
 - **History:**
   - `clean`: no earlier lines.
@@ -32,7 +32,7 @@ Every reply in every cell used at least one tag.
 - **Adding "Do not invent" back doesn't help.** 16/60 against 14/60 with clean history is within noise, so this run neither confirms nor rules out a pink elephant effect. Either way, the sentence isn't worth adding back.
 - **About 1 reply in 4 invents a tag with clean history, and the wording doesn't change that.** The most common are `[smiling]`, `[smile]`, `[smug]`, `[smug grin]` and `[exhausted sigh]`.
 - **One invented tag in history roughly triples the rate.** With `[smiling]` two lines back, 37 to 41 of 60 replies invent one, mostly by copying `[smiling]` (21 to 26 times per cell).
-- **The live chat has this loop.** The only stored assistant line (chat cleared on 2026-11-30) opens with `[smiling]`, and stored lines keep unlisted tags.
+- **This loop can happen in the app.** Stored lines keep unlisted tags, so one invented tag can seed the next.
 
 ## Persona or model?
 

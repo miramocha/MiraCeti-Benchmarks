@@ -25,7 +25,7 @@ Arms (a line put before the question, as CetiLens would add it):
 With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
 mirroring --image.
 Run from anywhere:
-    uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image <png> --out run-gemma-4-e4b
+    uv run --with pillow python harness/bench.py --image <png> --out run-gemma-4-e4b
 """
 
 from __future__ import annotations

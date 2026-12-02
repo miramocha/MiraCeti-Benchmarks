@@ -2,7 +2,7 @@
 
 ## Question
 
-When `web_search` is the only tool picked, the turn speaks an open hold line (`HOLD_NOTE_OPEN`) that may not promise a lookup. In the app the hold said "Senpai, I don't know what you're talking about." and the reply then gave the weather with no bridge. Two questions:
+When `web_search` is the only tool picked, the turn speaks an open hold line (`HOLD_NOTE_OPEN`) that may not promise a lookup. With the shipped note the hold often refuses, such as "Senpai, I don't know the weather there since I haven't checked it myself." (`run2-qwen3.5-4b/`), and the reply after it then gives the weather with no bridge. Two questions:
 
 - **A.** How often does the open hold line refuse or say it doesn't know, with the old note, with a note that adds "Do not say you do not know, do not understand, or cannot help" (`new`), and with a note that asks for a reaction to the topic (`react`)?
 - **B.** After the hold, does the reply open with a short correction ("Actually,", "Oh wait,") when the hold refused, and not when it didn't?
@@ -11,7 +11,7 @@ When `web_search` is the only tool picked, the turn speaks an open hold line (`H
 
 - **Date:** 2026-11-30.
 - **Model:** `qwen3.5-4b` in LM Studio, F16 K/V cache, at `http://127.0.0.1:9977/v1`. Temperature 0.6, thinking off (`reasoning_effort: none`), as in the live settings for the hold and reply rows.
-- **Persona:** `natsuki.toml`, user `Mira`.
+- **Persona:** `natsuki.toml`, with a fixed user name.
 - **Harness:** [`harness/bench.py`](harness/bench.py), which builds the prompts with CetiMind's own `hold_messages`, `say_this` and `build_prompt`.
 - **Part A:** 8 web questions, 5 repeats each, per note (40 holds per arm). A hold is flagged when it matches the `REFUSE` pattern (don't know, can't tell, no idea, don't have, and similar).
 - **Part B:** the weather question with a fixed four-line `web_search` result, after a refusing hold ("Senpai, I don't know what you're talking about.") and after a neutral hold ("Ooh, New York weather, huh? I bet it's chilly."), 10 repeats each. A reply is flagged when it opens with a correction word (`BRIDGE` pattern).

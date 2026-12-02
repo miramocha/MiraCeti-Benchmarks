@@ -2,7 +2,7 @@
 
 ## Question
 
-When a turn moves her (`go_to`, `do`, `come_here`), CetiMind speaks a short hold line while the tools run, from `HOLD_NOTE_ACT`. In the app, "Sit down?" got the hold "Natsuki slides up onto the chair next to yours. You're taking too much of my workspace, senpai." and "Go to side desk" got "Natsuki slides off the chair. You know, senpai, I was just about to head over there myself." The first sentence is a stage direction about herself, spoken aloud and saved to memory.
+When a turn moves her (`go_to`, `do`, `come_here`), CetiMind speaks a short hold line while the tools run, from `HOLD_NOTE_ACT`. With the shipped note, "Sit down?" can get the hold "Natsuki shifts in her seat, then starts to slide off the cushion. You know, senpai? Don't keep me waiting all day." and "Walk to the door" can get "Natsuki gets up from her seat. You know, senpai, I was just about to wander over there." (both from `run-gemma-4-e4b/`). The first sentence is a stage direction about herself, spoken aloud and saved to memory.
 
 How often does the move hold line narrate her, with the shipped note (`old`) and with a note that asks for first-person spoken words and rules out narration (`new`)?
 
@@ -10,7 +10,7 @@ How often does the move hold line narrate her, with the shipped note (`old`) and
 
 - **Date:** 2026-12-02.
 - **Model:** `google/gemma-4-e4b` in LM Studio at `http://127.0.0.1:9977/v1`, the app's chat model in `settings.toml` that day. Temperature 0.6, thinking off (`reasoning_effort: none`), as the live hold call (`think_hold = "off"`). A first run on `qwen3.5-4b` is kept for reference.
-- **Persona:** `natsuki.toml`, user `Mira`.
+- **Persona:** `natsuki.toml`, with a fixed user name.
 - **Harness:** [`harness/bench.py`](harness/bench.py), which builds the hold call with CetiMind's own `hold_messages(..., acting=True)`, swapping only `HOLD_NOTE_ACT`.
 - **Lines:** 8 move commands ("Sit down?", "Go to side desk", "Walk to the door", "Follow me", "Come here", "Go to the window", "Go sit at your desk", "Head over to the shelf"), 10 repeats each, per note (80 holds per arm).
 - **Flag:** a hold narrates when it starts a sentence with "Natsuki" or "She", says "Natsuki"/"she" before a move verb (slides, gets, stands, walks, and similar), or has an `*asterisk*` action. Every `new` line was also read for her name, "she" or "her": none.

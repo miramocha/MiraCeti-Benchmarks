@@ -32,7 +32,7 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - Run 8 tests mirroring the photo before sending it, so the image's left is her left when she faces the camera. Each variant is sent as its mirror image (front goes out flipped, flipped goes out as front), and the expected answer stays the variant's own. Arms:
   - `mirrorbare`: the mirrored photo, no note.
   - `mirror`: the mirrored photo with "(Photo note: the girl in the middle of this photo is you. The photo is mirrored, like looking into a mirror, so the left side of the image is your left side and the right side is your right side.)"
-- Grading was done by hand from `replies.jsonl`. The `named`/`correct` fields there come from a rough regex, so don't use them.
+- Grading was done by hand from `replies.jsonl`; every grade is in `grades.jsonl` (`harness/grades.py` writes it and prints the counts). The `named`/`correct` fields in `replies.jsonl` come from a rough regex, so don't use them.
   - **Right** means the reply names the expected pin (or its color) as the answer.
   - **Camera side** means it names the pin on that side of the image, as the viewer sees it.
   - **Vague** means it names neither, e.g. "some wireframe lines".
@@ -44,7 +44,7 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 | none | 0 | 21 | 3 |
 | you | 0 | 17 | 7 |
 | side | 3 | 5 | 16 |
-| objects | 0 | 13 | 9 |
+| objects | 0 | 14 | 10 |
 | none, marked photo | 0 | 19 | 5 |
 | box | 0 | 13 | 11 |
 | boxside | 1 | 11 | 12 |
@@ -88,18 +88,18 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - Notes do not teach the flip. Telling it the girl is it, or giving the mapping from either side, mostly makes the replies vague ("some wireframe lines there"). Only 3 of 48 replies with a mapping note named the right pin.
 - The red "YOU" box does not help either. With no note the model still answers from the camera's side (19 of 24), though it now sometimes says "the figure is in the center" or "to my right". The box notes again mostly make the replies vague. Only 1 of 48 named the right pin.
 - The camera-side reading is very consistent. So the flip has to happen in code, not in the prompt. Two options:
-  - **Mirror the photo** before sending it when she faces the camera, so the image's left is her left. The `none` arm on the flipped image named the pin on her real left 5 of 6 times. Cost: text in the image reads backwards, and "what's on *my* left" (the user's left) would then come out wrong.
+  - **Mirror the photo** before sending it when she faces the camera, so the image's left is her left. Run 8 tests this: 23 of 24 with no note. Cost: text in the image reads backwards, and "what's on *my* left" (the user's left) would then come out wrong.
   - **Say it in text from the room model.** CetiSpace knows her pose and the furniture and pins, so CetiLens or CetiMind can work out "on your left: pin 3; on your right: pin 4" and put that line in the turn. Vision then only names things the room model does not have.
 
 - Saying the sides in text from the room model works: the `room` arm named the right pin 24 of 24 times, on both images. The model still reads the pins and colors from the photo, but it takes the side from the note. That is what CetiLens sends now. Some replies come back as "Blue pin 3 is on your left", which echoes the note's "your" where she means her own left. Watch for that wording in live chat.
 
 - Finding things by side in the picture is still unreliable:
-  - `labelbare` does best. "What's on your left?" got the right pin 10 of 12 times, since the model reads the "YOUR LEFT" label. "What's on your right?" got 0 of 12: the replies went vague ("a wireframe box").
+  - `labelbare` led the visual arms in this table. "What's on your left?" got the right pin 10 of 12 times, since the model reads the "YOUR LEFT" label. "What's on your right?" got 0 of 12: the replies went vague ("a wireframe box").
   - Adding a note to the labeled photo (`label`) makes it vague again.
   - `crop` mixes the pictures up. In 3 of the 4 cells it named the pin from the other strip, or the camera's side of picture 1. Only "front, left" came out right (4 of 6). The crops themselves were checked and hold the right pin.
 
 - Without wireframes (run 6) the picture is easier to read, so the camera-side habit shows more plainly: 24 of 24 with no note and with "you". The room note is still 24 of 24.
-- The labeled photo with its note (`label`) jumps from 3 to 14 of 24 without wireframes. That is the best visual method so far, but still well short of the room note. "What's on your right?" in the mirrored copy was the weak cell (2 of 6). Without the note (`labelbare`), most replies describe the labels themselves ("an empty area marked YOUR LEFT").
+- The labeled photo with its note (`label`) jumps from 3 to 14 of 24 without wireframes. That is the strongest visual arm so far, but still well short of the room note. "What's on your right?" in the mirrored copy was the weak cell (2 of 6). Without the note (`labelbare`), most replies describe the labels themselves ("an empty area marked YOUR LEFT").
 - Crops stay poor (4 of 24): the model still mixes up the three pictures.
 
 - A proxy shape in her place does not help:
@@ -114,9 +114,24 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - The note saying the photo is mirrored (`mirror`) makes it worse, 17 of 24. The extra replies went vague ("dark strands of hair", "nothing on my left").
   - Cost: text in the photo reads backwards. The mirrored "4" was called "the letter A" in most replies. "What's on *my* left" (the photographer's left) would also come out wrong on a mirrored photo, so CetiLens should mirror only when she stands in the shot facing the camera.
 
+## Related work
+
+The question is left and right from her body, not from the camera, when she stands in the photo facing it.
+
+[Beyond Recognition](https://arxiv.org/abs/2505.03821) (Góral et al.) and [ViewSpatial-Bench](https://arxiv.org/abs/2505.21500) study whether a VLM can leave the camera's frame and take another figure's view. This bench asks that as "what's on your left?" with her as the figure. It does not use their task sets or splits. Beyond Recognition separates the two kinds of question this bench mixes: placing an object in the image's own frame is easy for small models (Qwen3-4B 97.2%), while placing it from the figure's view is near chance (Qwen3-4B 37.5%, GPT-4o 59.0%). Telling the model the figure's facing direction, or drawing N/E/S/W on the image, helped little there, as the notes and marks did here. Mirroring the photo (run 8) turns "your left" into the easy, image-frame question.
+
+The `room` arm works out the sides in code from the room model and puts them in the prompt. That follows the idea in [APC](https://arxiv.org/abs/2504.17207) (the method in Lee, Je, Park, Uy, Guibas, and Sung, "Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation"): change the frame outside the model, then pass the result as text. It is not APC's full pipeline. There is no detector, no 3D coordinate list, and no abstract re-render. The note already names each side.
+
+The red "YOU" box, the "YOUR LEFT" / "YOUR RIGHT" labels, and the two-tone capsule are visual prompts in the sense of [ViP-LLaVA](https://arxiv.org/abs/2312.00784) and the [red-circle](https://arxiv.org/abs/2304.06712) paper. They are not Set-of-Mark: there are no numbered region marks from a segmenter, and the model is not asked to answer by mark id.
+
+[MirrorBench](https://arxiv.org/abs/2604.14785) and [Can VLM Agents Tell Who They Are at All?](https://arxiv.org/abs/2605.08816) test mirror self-recognition in a 3D agent, not left and right in a photo. "The girl in this photo is you" is a prompt note, not MirrorBench's Level 0.
+
+[What's "Up" with Vision-Language Models?](https://arxiv.org/abs/2310.19785) notes that "left" in training text is often ambiguous between the viewer's side and the subject's side, which is the question here. The flipped and mirrored images are a left/right control in the same spirit as [3DSRBench](https://arxiv.org/abs/2412.07825)'s FlipEval, not a re-render from her viewpoint.
+
 ## Files
 
-- `harness/bench.py`: the bench. Run with `uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image front.png --out <dir>`.
+- `harness/bench.py`: the bench. Run with `uv run --with pillow python harness/bench.py --image front.png --out <dir>`, with CetiMind available to the runner.
+- `grades.jsonl`: the hand grades behind the tables, one line per reply (`run`, `arm`, `variant`, `question`, `rep`, `grade`: `right`, `camera` or `vague`).
 - `run-gemma-4-e4b/`: the `none`, `you` and `side` arms (`raw-output.txt`).
 - `run2-objects-gemma-4-e4b/`: the `objects` arm (`raw-output-2.txt`).
 - `run4-room-gemma-4-e4b/`: the `room` arm (`raw-output-4.txt`). Run with `--image front.png --arms room`.

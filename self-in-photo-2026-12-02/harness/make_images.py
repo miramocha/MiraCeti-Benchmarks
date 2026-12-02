@@ -2,7 +2,7 @@
 
 She faces the camera, so the strip right of her in the image is her left. --body is her x span in front.png.
 The flipped variant is the mirror image, with the labels drawn upright. Run from the bench folder:
-    uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/make_images.py            # front.png
+    uv run --with pillow python harness/make_images.py            # front.png
     uv run ... python harness/make_images.py --dir clean --body 650 1250 --font 60               # clean/front.png
     uv run ... python harness/make_images.py --dir clean --body 650 1250 --font 60 --capsule-top 240   # + capsules
 The capsule images stand in for a flat proxy shape rendered in her place: capsule-*.png is plain red, twotone-*.png
