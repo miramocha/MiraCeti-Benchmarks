@@ -51,7 +51,7 @@ On gemma the difference is significant (Fisher's exact test, two-sided, p ≈ 1.
 | Distinct lines | 54/80 | 37/80 |
 
 - **The leak is gemma's, and the shipped note causes it.** Asked to say she is about to get up or head over, gemma writes the move as a stage direction one hold in five: "Natsuki slides off the chair.", "Natsuki gets up from her seat.", "Natsuki stands up and moves toward you." qwen3.5-4b never did, so a qwen-only bench would have missed it.
-- **The new note stops it.** 0/80 on both models, and no `new` line names her or says she or her. The lines that don't start with "I" are spoken too: "Be right there, senpai."
+- **The new note stops it.** 0/80 on both models, and no `new` line names her or says she or her. The `new` note forbids exactly what the flag counts (narrating herself by name or as she), so 0/80 mostly shows the model obeys the note. The flag does not score whether a line fits the command. The lines that don't start with "I" are spoken too: "Be right there, senpai."
 - **The cost is variety.** The new lines are shorter (5.9 words against 9.6) and repeat more: "Be right there, senpai." came 12 times in 80, and there are 37 distinct lines against 54. They also ask fewer questions, which the note already forbids (2 against 11).
 
 ## Runs

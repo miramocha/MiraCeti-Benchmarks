@@ -6,7 +6,7 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 
 ## Setup
 
-- Model: `google/gemma-4-e4b` in LM Studio, thinking off, temperature 0.6, max 300 tokens.
+- Model: `google/gemma-4-e4b` in LM Studio, thinking off, temperature 0.6, max 300 tokens. No `seed` was sent, arms ran one after another (not shuffled), and the CetiMind commit, LM Studio build, quantization and K/V cache setting were not recorded, so reruns won't match reply for reply. `bench.py` now takes `--seed` for later runs.
 - Prompt: CetiMind's `build_prompt` with `personas/ceti.toml` and the picture note. The photo goes on the user message as JPEG.
 - Image: `front.png`, a CetiSpace view screenshot. She stands in the middle facing the camera, with pin 4 (green) on the image's left and pin 3 (blue) on its right. `flipped` is the same image mirrored, so the pins swap sides and she still faces the camera.
 - Questions: "Look at this photo. What's on your left?" and "...your right?". Six repeats per cell.
@@ -87,13 +87,13 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - With no note, gemma-4-e4b reads "your left" as the image's left 21 times out of 24, the same way in both the normal and the mirrored image. It names the right pin and color, but from the camera's side.
 - Notes do not teach the flip. Telling it the girl is it, or giving the mapping from either side, mostly makes the replies vague ("some wireframe lines there"). Only 3 of 48 replies with a mapping note named the right pin.
 - The red "YOU" box does not help either. With no note the model still answers from the camera's side (19 of 24), though it now sometimes says "the figure is in the center" or "to my right". The box notes again mostly make the replies vague. Only 1 of 48 named the right pin.
-- The camera-side reading is very consistent. So the flip has to happen in code, not in the prompt. Two options:
+- The camera-side reading is very consistent. On gemma-4-e4b, with this scene, these two questions and her facing the camera, no prompt note fixed it, so the flip has to happen in code. Side-facing and back-facing poses are untested. Two options:
   - **Mirror the photo** before sending it when she faces the camera, so the image's left is her left. Run 8 tests this: 23 of 24 with no note. Cost: text in the image reads backwards, and "what's on *my* left" (the user's left) would then come out wrong.
   - **Say it in text from the room model.** CetiSpace knows her pose and the furniture and pins, so CetiLens or CetiMind can work out "on your left: pin 3; on your right: pin 4" and put that line in the turn. Vision then only names things the room model does not have.
 
-- Saying the sides in text from the room model works: the `room` arm named the right pin 24 of 24 times, on both images. The model still reads the pins and colors from the photo, but it takes the side from the note. That is what CetiLens sends now. Some replies come back as "Blue pin 3 is on your left", which echoes the note's "your" where she means her own left. Watch for that wording in live chat.
+- Saying the sides in text from the room model works: the `room` arm named the right pin 24 of 24 times, on both images. The note names the answer, so this shows the model follows the note, not that it can work out sides. A note that disagrees with the picture would show how much vision still does; that run is not done. The model still reads the pins and colors from the photo, but it takes the side from the note. That is what CetiLens sends now. Some replies come back as "Blue pin 3 is on your left", which echoes the note's "your" where she means her own left. Watch for that wording in live chat.
 
-- Finding things by side in the picture is still unreliable:
+- Finding things by side in the picture is still unreliable. The labels also carry the answer ("YOUR LEFT" is written on her left), so these arms test reading and copying a label as much as sides:
   - `labelbare` led the visual arms in this table. "What's on your left?" got the right pin 10 of 12 times, since the model reads the "YOUR LEFT" label. "What's on your right?" got 0 of 12: the replies went vague ("a wireframe box").
   - Adding a note to the labeled photo (`label`) makes it vague again.
   - `crop` mixes the pictures up. In 3 of the 4 cells it named the pin from the other strip, or the camera's side of picture 1. Only "front, left" came out right (4 of 6). The crops themselves were checked and hold the right pin.
@@ -130,13 +130,13 @@ The red "YOU" box, the "YOUR LEFT" / "YOUR RIGHT" labels, and the two-tone capsu
 
 ## Files
 
-- `harness/bench.py`: the bench. Run with `uv run --with pillow python harness/bench.py --image front.png --out <dir>`, with CetiMind available to the runner.
+- `harness/bench.py`: the bench. Run with `uv run --project "$CETIMIND_DIR" --with pillow python harness/bench.py --image front.png --out <dir>`, where `CETIMIND_DIR` is a CetiMind checkout.
 - `grades.jsonl`: the hand grades behind the tables, one line per reply (`run`, `arm`, `variant`, `question`, `rep`, `grade`: `right`, `camera` or `vague`).
 - `run-gemma-4-e4b/`: the `none`, `you` and `side` arms (`raw-output.txt`).
 - `run2-objects-gemma-4-e4b/`: the `objects` arm (`raw-output-2.txt`).
+- `run3-marked-gemma-4-e4b/`: the `none`, `box` and `boxside` arms on the marked photos (`raw-output-3.txt`). Run with `--image marked-front.png --flipped-image marked-flipped.png --arms none box boxside`.
 - `run4-room-gemma-4-e4b/`: the `room` arm (`raw-output-4.txt`). Run with `--image front.png --arms room`.
 - `run5-label-crop-gemma-4-e4b/`: the `labelbare`, `label` and `crop` arms (`raw-output-5.txt`). Run with `--image front.png --arms labelbare label crop` after `harness/make_images.py`.
 - `run6-clean-gemma-4-e4b/`: seven arms on the wireframe-free screenshot (`raw-output-6.txt`). Run with `--image clean/front.png --arms none you side labelbare label crop room`.
 - `run7-capsule-gemma-4-e4b/`: the `capsule`, `twotone` and `twotoneroom` arms (`raw-output-7.txt`). Run with `--image clean/front.png --arms capsule twotone twotoneroom` after `make_images.py ... --capsule-top 240`.
 - `run8-mirror-gemma-4-e4b/`: the `mirrorbare` and `mirror` arms (`raw-output-8.txt`). Run with `--image clean/front.png --arms mirrorbare mirror`.
-- `run3-marked-gemma-4-e4b/`: the `none`, `box` and `boxside` arms on the marked photos (`raw-output-3.txt`). Run with `--image marked-front.png --flipped-image marked-flipped.png --arms none box boxside`.

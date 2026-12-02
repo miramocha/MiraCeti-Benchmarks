@@ -5,18 +5,24 @@ Arms:
   current  SPEECH_TAG_NOTE as shipped.
   noinvent SPEECH_TAG_NOTE plus "Do not invent other tags.", the sentence the card had before the list moved
            into the note.
+  sounds   SPEECH_TAG_NOTE plus "Each tag is a sound the voice makes. Never put a facial expression, a gesture, or
+           an action in brackets."
+A tag counts as invented when, lowercased with spaces and hyphens turned into underscores, it is not on the card's
+list, so [throat clearing] matches throat_clearing.
 History:
   clean    no earlier lines.
   tainted  two earlier assistant lines, one opening with [smiling]. The store strips only listed tags, so an
            invented one stays in history.
 Run from anywhere:
-    uv run --project D:/MiraGameDev/CetiMind python harness/bench.py --out run-qwen3.5-4b
+    uv run --project "$CETIMIND_DIR" python harness/bench.py --out run-qwen3.5-4b
+CETIMIND_DIR is the CetiMind checkout; --persona defaults to the card there.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -65,6 +71,12 @@ HISTORIES = {
 TAG = re.compile(r"\[([^\[\]\n]{1,40})\]")
 
 
+
+def normalize(tag: str) -> str:
+    """A tag as the card spells it: lowercase, with spaces and hyphens as underscores."""
+    return re.sub(r"[\s\-]+", "_", tag.strip().lower())
+
+
 def ask(args: argparse.Namespace, messages) -> str:
     body = {
         "model": args.model,
@@ -84,7 +96,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--model", default="qwen3.5-4b")
     parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
-    parser.add_argument("--persona", type=Path, default=Path("D:/MiraGameDev/CetiMind/personas/natsuki.toml"))
+    parser.add_argument("--persona", type=Path, default=Path(os.environ.get("CETIMIND_DIR", "CetiMind"), "personas/natsuki.toml"))
     parser.add_argument("--user", default="Mira")
     parser.add_argument("--temperature", type=float, default=0.6)
     parser.add_argument("--repeats", type=int, default=5)
@@ -96,7 +108,7 @@ def main() -> int:
     persona = load_persona(args.persona)
     if args.tags is not None:
         persona = replace(persona, speech_tags=tuple(args.tags))
-    allowed = {tag.lower() for tag in persona.speech_tags}
+    allowed = {normalize(tag) for tag in persona.speech_tags}
     rows = []
     for arm in args.arms:
         prompt.SPEECH_TAG_NOTE = NOTES[arm]  # speech_tag_note reads the module global
@@ -106,7 +118,7 @@ def main() -> int:
                 for rep in range(args.repeats):
                     reply = ask(args, build_prompt(persona, line, context))
                     tags = [tag.strip() for tag in TAG.findall(reply)]
-                    invented = [tag for tag in tags if tag.lower() not in allowed]
+                    invented = [tag for tag in tags if normalize(tag) not in allowed]
                     rows.append(
                         {
                             "arm": arm, "history": history, "line": line, "rep": rep, "tags": tags,

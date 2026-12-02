@@ -25,7 +25,8 @@ Arms (a line put before the question, as CetiLens would add it):
 With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
 mirroring --image.
 Run from anywhere:
-    uv run --with pillow python harness/bench.py --image <png> --out run-gemma-4-e4b
+    uv run --project "$CETIMIND_DIR" --with pillow python harness/bench.py --image <png> --out run-gemma-4-e4b
+CETIMIND_DIR is the CetiMind checkout; --persona defaults to the card there.
 """
 
 from __future__ import annotations
@@ -34,6 +35,7 @@ import argparse
 import base64
 import io
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -46,12 +48,10 @@ from cetimind.app.persona import load_persona
 from cetimind.core.prompt import PromptContext, build_prompt
 
 YOU = "(Photo note: the girl in this photo is you.)"
-SIDE = {
-    "front": "(Photo note: the girl in this photo is you. You stand in the middle of the image, facing the camera, "
-    "so your left is the image's right side and your right is the image's left side.)",
-    "flipped": "(Photo note: the girl in this photo is you. You stand in the middle of the image, facing the camera, "
-    "so your left is the image's right side and your right is the image's left side.)",
-}
+SIDE = (
+    "(Photo note: the girl in this photo is you. You stand in the middle of the image, facing the camera, "
+    "so your left is the image's right side and your right is the image's left side.)"
+)
 OBJECTS = (
     "(Photo note: the girl in the middle of this photo is you, facing the camera. Anything in the right half of the "
     "image is on your left. Anything in the left half of the image is on your right.)"
@@ -134,7 +134,25 @@ def jpeg(path: Path, flip: bool) -> bytes:
 
 
 def note(arm: str, variant: str) -> str:
-    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant], "labelbare": "", "label": LABEL, "crop": CROP, "capsule": CAPSULE, "twotone": TWOTONE, "twotoneroom": TWOTONE_ROOM[variant], "mirrorbare": "", "mirror": MIRROR}[arm]
+    """The line put before the question for this arm. Only room and twotoneroom differ by variant."""
+    notes = {
+        "none": "",
+        "you": YOU,
+        "side": SIDE,
+        "objects": OBJECTS,
+        "box": BOX,
+        "boxside": BOXSIDE,
+        "room": ROOM[variant],
+        "labelbare": "",
+        "label": LABEL,
+        "crop": CROP,
+        "capsule": CAPSULE,
+        "twotone": TWOTONE,
+        "twotoneroom": TWOTONE_ROOM[variant],
+        "mirrorbare": "",
+        "mirror": MIRROR,
+    }
+    return notes[arm]
 
 
 def ask(args: argparse.Namespace, messages, pictures: list[bytes]) -> str:
@@ -150,6 +168,8 @@ def ask(args: argparse.Namespace, messages, pictures: list[bytes]) -> str:
         "max_tokens": 300,
         "reasoning_effort": "none",
     }
+    if args.seed is not None:
+        body["seed"] = args.seed
     request = urllib.request.Request(
         f"{args.base_url.rstrip('/')}/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"}
     )
@@ -174,10 +194,11 @@ def main() -> int:
     parser.add_argument("--flipped-image", type=Path)
     parser.add_argument("--model", default="google/gemma-4-e4b")
     parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
-    parser.add_argument("--persona", type=Path, default=Path("D:/MiraGameDev/CetiMind/personas/ceti.toml"))
+    parser.add_argument("--persona", type=Path, default=Path(os.environ.get("CETIMIND_DIR", "CetiMind"), "personas/ceti.toml"))
     parser.add_argument("--user", default="Mira")
     parser.add_argument("--temperature", type=float, default=0.6)
     parser.add_argument("--repeats", type=int, default=6)
+    parser.add_argument("--seed", type=int, help="sent as the request seed (runs 1-8 sent none)")
     parser.add_argument("--arms", nargs="*", default=list(ARMS))
     parser.add_argument("--variants", nargs="*", default=list(IMAGE_SIDES))
     parser.add_argument("--out", type=Path, required=True)

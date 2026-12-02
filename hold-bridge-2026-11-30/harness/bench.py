@@ -7,13 +7,15 @@ refusing hold and after a neutral hold. It counts replies that open with a short
 Wanted: refusing hold -> correction; neutral hold -> no correction.
 
 Run from the CetiMind checkout so its package imports:
-    uv run --project D:/MiraGameDev/CetiMind python harness/bench.py --out run-qwen3.5-4b
+    uv run --project "$CETIMIND_DIR" python harness/bench.py --out run-qwen3.5-4b
+CETIMIND_DIR is the CetiMind checkout; --persona defaults to the card there.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -267,7 +269,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--model", default="qwen3.5-4b")
     parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
-    parser.add_argument("--persona", type=Path, default=Path("D:/MiraGameDev/CetiMind/personas/natsuki.toml"))
+    parser.add_argument("--persona", type=Path, default=Path(os.environ.get("CETIMIND_DIR", "CetiMind"), "personas/natsuki.toml"))
     parser.add_argument("--user", default="Mira")
     parser.add_argument("--temperature", type=float, default=0.6)
     parser.add_argument("--repeats", type=int, default=5)

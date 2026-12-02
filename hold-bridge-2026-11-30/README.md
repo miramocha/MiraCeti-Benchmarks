@@ -31,6 +31,8 @@ When `web_search` is the only tool picked, the turn speaks an open hold line (`H
 
 Round 1's narrow pattern missed "I can't tell you" and "I don't have", so round 1's `new` count of 0 is not a real zero.
 
+CetiMind now ships the `new` sentence in `HOLD_NOTE_OPEN` ("Do not say you do not know, do not understand, or cannot help."). Round 2 shows that wording still refuses 16 of 40 times.
+
 | Reply wording | Bridged after refusing hold | Bridged after neutral hold |
 | --- | --- | --- |
 | old | 0/10 | 0/10 |
@@ -38,9 +40,11 @@ Round 1's narrow pattern missed "I can't tell you" and "I don't have", so round 
 | gated (code decides) | 10/10 | 0/10 |
 | open (always, after an open hold) | 10/10 | 9/10 |
 
-The `open` arm (`run3-open-qwen3.5-4b/`) is the wording proposed for shipping: "That line did not answer the question, and the results do. Start with a short in-character turn such as "Actually," or "Oh wait," and then say what the results show." It also ran after a brush-off hold ("New York's weather doesn't matter to me. Just focus on your work, senpai."), where 10/10 replies bridged. The one neutral-hold miss opens with a voice tag and then "Actually,", so in practice all 30 bridged. Two of 30 replies apologise ("Sorry I made you…").
+The `open` arm (`run3-open-qwen3.5-4b/`) was an intermediate wording. Part C later showed it pulls Japanese replies into English, so the Takeaway recommends `word` instead. Its text: "That line did not answer the question, and the results do. Start with a short in-character turn such as "Actually," or "Oh wait," and then say what the results show." It also ran after a brush-off hold ("New York's weather doesn't matter to me. Just focus on your work, senpai."), where 10/10 replies bridged. The one neutral-hold miss opens with a voice tag and then "Actually,", so in practice all 30 bridged. Two of 30 replies apologise ("Sorry I made you…").
 
-Saying "the results" or "the data" out loud is not new: the shipped `old` wording did it in 17/20 replies, and `open` in 22/30.
+Saying "the results" or "the data" out loud is not new: the shipped `old` wording did it in 17/20 replies, and `open` in 22/30. `harness/analyze.py` recounts these from the saved replies.
+
+How to read the bridge counts: `BRIDGE` matches a reply that opens with a correction word, but also with "oh", "so", "well", "hey", "okay" and similar, so it can count a plain opener as a bridge. `open` quotes "Actually," and "Oh wait,", which `BRIDGE` matches, so its 30/30 measures following the instruction, not how the bridge reads. `gated` is 10/10 and 0/10 by construction: code adds the instruction only when `REFUSE` matched the hold. Part B is one question with fixed holds.
 
 - **The old open hold refuses most of the time.** Typical: "I don't know who won last night since I never follow those games anyway."
 - **Neither new note stops it.** `new` moves it to "I can't tell you…" and "I don't have the score…". `react` gives more topic remarks but also brush-offs ("I don't care about movies anyway") and a few made-up answers ("they must be blooming somewhere nearby"). One run of 40 per arm can't tell `new` and `react` apart.
@@ -58,9 +62,9 @@ The same reply after an open hold, with the bridge always on (code decides), in 
 | plain: "admits the line above was off" | 6/20 / 9/20 | 14/20 / 19/20 | most, by reading | 5/60 |
 | word: "the user's language's word for "actually"" | 3/20 / 3/20 | 19/20 / 19/20 | 20/20 | 1/60 |
 | word + "Reply in the same language as the user's message." | 7/20 / 7/20 | 19/20 / 19/20 | 20/20 | 0/60 |
-| surprise: "a brief turn of surprise", no examples | 4/20 / 8/20 | 14/20 / 20/20 | 13/20 | not counted |
+| surprise: "a brief turn of surprise", no examples | 4/20 / 8/20 | 14/20 / 20/20 | 13/20 | 0/60 |
 
-Japanese bridges were matched by a pattern for openers such as 実は, 実際, あ, ごめん, 待って. `plain` bridged in English in most replies by reading, although the pattern missed it, but it dwelt on the hold ("that joke was a bit of a lie") and apologised often.
+Japanese bridges were matched by a pattern for openers such as 実は, 実際, あ, ごめん, 待って. The pattern is loose: it counts any reply that starts with あ, え, へ or お, so "ありがとう" or "えっと" would count as a bridge. The `none` rows stay at 0 to 1 of 20, so it hasn't produced obvious errors, but it may inflate `plain` and `surprise`. The Echo column comes from `harness/analyze.py`. `plain` bridged in English in most replies by reading, although the pattern missed it, but it dwelt on the hold ("that joke was a bit of a lie") and apologised often.
 
 - **Quoting English words pulls the reply into English.** With the reply language unset, `open` answered all 20 Japanese questions in English.
 - **`word` bridges in the reply's language when the language is set.** Its Japanese replies open with 実は or 実際 (19/20) and are in Japanese (19/20). English: 20/20.
@@ -68,6 +72,9 @@ Japanese bridges were matched by a pattern for openers such as 実は, 実際, �
 - Runs: `run4-lang-qwen3.5-4b/` (open, plain), `run5-lang-baseline-qwen3.5-4b/` (none), `run6-wording-qwen3.5-4b/` (word, surprise), `run7-word-lang-qwen3.5-4b/` (word + same-language line).
 
 ## Takeaway
+
+All runs are on `qwen3.5-4b`. The app's chat model is now `gemma-4-e4b`, which behaves differently on hold lines (see the move hold-line bench), so these are qwen3.5-4b findings until rerun on gemma-4-e4b.
+
 
 An open hold never has the answer, so a reply that follows it with search results is always a turn of direction. Gating the bridge in code on "the hold was open and the search ran" covers refusals, brush-offs and guesses alike, with no refusal pattern to maintain. A closed hold ("let me check") keeps the shipped wording.
 
