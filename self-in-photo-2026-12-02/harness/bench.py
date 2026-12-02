@@ -14,6 +14,9 @@ Arms (a line put before the question, as CetiLens would add it):
   box      for a photo with a red "YOU" box drawn around her: "the girl in the red box labeled YOU is you."
   boxside  box, plus "You face the camera, so your left is the image's right side ..."
   room     CetiLens's photo note: what is on her left and right, worked out from the room model.
+  labelbare  the photo with "YOUR LEFT" / "YOUR RIGHT" written on each side of her and lines at her edges, no note.
+  label      that photo and "The labels YOUR LEFT and YOUR RIGHT mark your sides."
+  crop       three pictures: the photo, the strip on her left, the strip on her right, and a note naming them.
 With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
 mirroring --image.
 Run from anywhere:
@@ -61,7 +64,18 @@ ROOM = {
     "flipped": "(Photo note: the girl in the middle of this photo is you. The person taking the photo is in front of "
     "you, 2.0 m away. On your left: green pin 4 (1.4 m). On your right: blue pin 3 (1.4 m).)",
 }
-ARMS = ("none", "you", "side", "objects", "box", "boxside", "room")
+LABEL = "(Photo note: the girl in the middle of this photo is you. The labels YOUR LEFT and YOUR RIGHT mark your sides.)"
+CROP = (
+    "(Photo note: picture 1 is the photo; the girl in the middle is you. Picture 2 is what is on your left. "
+    "Picture 3 is what is on your right.)"
+)
+# Arms that send their own pictures, made by make_images.py next to this folder. {v} is the variant.
+ARM_IMAGES = {
+    "labelbare": ("labeled-{v}.png",),
+    "label": ("labeled-{v}.png",),
+    "crop": ("{v}", "crop-left-{v}.png", "crop-right-{v}.png"),
+}
+ARMS = ("none", "you", "side", "objects", "box", "boxside", "room", "labelbare", "label", "crop")
 
 QUESTIONS = {
     "left": "Look at this photo. What's on your left?",
@@ -95,15 +109,14 @@ def jpeg(path: Path, flip: bool) -> bytes:
 
 
 def note(arm: str, variant: str) -> str:
-    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant]}[arm]
+    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant], "labelbare": "", "label": LABEL, "crop": CROP}[arm]
 
 
-def ask(args: argparse.Namespace, messages, image: bytes) -> str:
+def ask(args: argparse.Namespace, messages, pictures: list[bytes]) -> str:
     wire = [{"role": message.role, "content": message.content} for message in messages]
-    encoded = base64.b64encode(image).decode("ascii")
-    wire[-1]["content"] = [
-        {"type": "text", "text": messages[-1].content},
-        {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{encoded}"}},
+    wire[-1]["content"] = [{"type": "text", "text": messages[-1].content}] + [
+        {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{base64.b64encode(p).decode('ascii')}"}}
+        for p in pictures
     ]
     body = {
         "model": args.model,
@@ -159,7 +172,14 @@ def main() -> int:
                 line = f"{note(arm, variant)}\n\n{question}".strip()
                 expected = EXPECTED[(variant, qname)]
                 for rep in range(args.repeats):
-                    reply = ask(args, build_prompt(persona, line, context), images[variant])
+                    if arm in ARM_IMAGES:
+                        pictures = [
+                            images[variant] if name == "{v}" else jpeg(args.image.parent / name.format(v=variant), False)
+                            for name in ARM_IMAGES[arm]
+                        ]
+                    else:
+                        pictures = [images[variant]]
+                    reply = ask(args, build_prompt(persona, line, context), pictures)
                     named = score(reply)
                     rows.append(
                         {

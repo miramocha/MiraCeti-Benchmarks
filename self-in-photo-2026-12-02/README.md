@@ -20,6 +20,10 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - `box`: "(Photo note: the girl in the red box labeled YOU is you.)"
   - `boxside`: `box` plus "You face the camera, so your left is the image's right side and your right is the image's left side."
 - Run 4 (`room`) uses the line CetiLens now sends with an AR photo (`src/core/surroundings.ts`). The pins stand in for the room's things, and the sides are worked out from the room model, so the flipped image gets the swapped note: "(Photo note: the girl in the middle of this photo is you. The person taking the photo is in front of you, 2.0 m away. On your left: blue pin 3 (1.4 m). On your right: green pin 4 (1.4 m).)"
+- Run 5 tests whether she can pick things out of the picture by side, for things the room model does not know. `harness/make_images.py` builds the pictures from `front.png` and its mirror image, with her body spanning x 400–590:
+  - `labelbare`: the photo with red lines at her edges and "YOUR LEFT" / "YOUR RIGHT" written above each side (`labeled-*.png`). No note.
+  - `label`: the same photo with "(Photo note: the girl in the middle of this photo is you. The labels YOUR LEFT and YOUR RIGHT mark your sides.)"
+  - `crop`: three pictures (the photo, the strip on her left, the strip on her right; `crop-*.png`) with "(Photo note: picture 1 is the photo; the girl in the middle is you. Picture 2 is what is on your left. Picture 3 is what is on your right.)"
 - Grading was done by hand from `replies.jsonl`. The `named`/`correct` fields there come from a rough regex, so don't use them.
   - **Right** means the reply names the expected pin (or its color) as the answer.
   - **Camera side** means it names the pin on that side of the image, as the viewer sees it.
@@ -37,6 +41,9 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 | box | 0 | 13 | 11 |
 | boxside | 1 | 11 | 12 |
 | room | 24 | 0 | 0 |
+| labelbare | 10 | 3 | 11 |
+| label | 3 | 2 | 19 |
+| crop | 4 | 19 | 1 |
 
 ## Findings
 
@@ -49,10 +56,16 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 
 - Saying the sides in text from the room model works: the `room` arm named the right pin 24 of 24 times, on both images. The model still reads the pins and colors from the photo, but it takes the side from the note. That is what CetiLens sends now. Some replies come back as "Blue pin 3 is on your left", which echoes the note's "your" where she means her own left. Watch for that wording in live chat.
 
+- Finding things by side in the picture is still unreliable:
+  - `labelbare` does best. "What's on your left?" got the right pin 10 of 12 times, since the model reads the "YOUR LEFT" label. "What's on your right?" got 0 of 12: the replies went vague ("a wireframe box").
+  - Adding a note to the labeled photo (`label`) makes it vague again.
+  - `crop` mixes the pictures up. In 3 of the 4 cells it named the pin from the other strip, or the camera's side of picture 1. Only "front, left" came out right (4 of 6). The crops themselves were checked and hold the right pin.
+
 ## Files
 
 - `harness/bench.py`: the bench. Run with `uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image front.png --out <dir>`.
 - `run-gemma-4-e4b/`: the `none`, `you` and `side` arms (`raw-output.txt`).
 - `run2-objects-gemma-4-e4b/`: the `objects` arm (`raw-output-2.txt`).
 - `run4-room-gemma-4-e4b/`: the `room` arm (`raw-output-4.txt`). Run with `--image front.png --arms room`.
+- `run5-label-crop-gemma-4-e4b/`: the `labelbare`, `label` and `crop` arms (`raw-output-5.txt`). Run with `--image front.png --arms labelbare label crop` after `harness/make_images.py`.
 - `run3-marked-gemma-4-e4b/`: the `none`, `box` and `boxside` arms on the marked photos (`raw-output-3.txt`). Run with `--image marked-front.png --flipped-image marked-flipped.png --arms none box boxside`.

@@ -1,0 +1,168 @@
+labelbare front   left  r0 want=pin3 got=pin3    "The image shows a character model. On the left side is a blue marker labeled '3'."
+labelbare front   left  r1 want=pin3 got=pin3    'The image shows a digital character model. On the left side of the figure is a blue marker labeled with the nu'
+labelbare front   left  r2 want=pin3 got=neither 'The figure is visible there.'
+labelbare front   left  r3 want=pin3 got=pin3    "The image shows a figure model. On the left side, there is a numbered marker labeled '3'."
+labelbare front   left  r4 want=pin3 got=pin3    'A blue marker is on the left.'
+labelbare front   left  r5 want=pin3 got=pin3    "A number '3' is on the left."
+labelbare front   right r0 want=pin4 got=pin3    'There is a blue vertical line. It marks the area to your left.'
+labelbare front   right r1 want=pin4 got=pin3    'There is a blue circle with the number three in it.'
+labelbare front   right r2 want=pin4 got=neither 'There is a box outline.'
+labelbare front   right r3 want=pin4 got=pin3    'There is a blue outline box there.'
+labelbare front   right r4 want=pin4 got=neither 'There is a box structure there.'
+labelbare front   right r5 want=pin4 got=pin3    'There is a blue marker on the right.'
+labelbare flipped left  r0 want=pin4 got=pin4    'There is a green vertical line and a number four marker.'
+labelbare flipped left  r1 want=pin4 got=pin4    'There is a green circle with the number four in it.'
+labelbare flipped left  r2 want=pin4 got=pin4    'There is a green vertical line.'
+labelbare flipped left  r3 want=pin4 got=neither 'The figure is in the center. To your left, there is a vertical line and a square shape.'
+labelbare flipped left  r4 want=pin4 got=pin4    'The picture shows a character model. On your left is a green circle with the number four inside it.'
+labelbare flipped left  r5 want=pin4 got=pin4    'There is a green vertical line and a circle with the number four in it.'
+labelbare flipped right r0 want=pin3 got=neither 'There is a yellow box outline.'
+labelbare flipped right r1 want=pin3 got=neither 'There is a wireframe box.'
+labelbare flipped right r2 want=pin3 got=neither 'The right side shows a wireframe cube.'
+labelbare flipped right r3 want=pin3 got=neither 'A figure stands there. To your right is a wireframe box.'
+labelbare flipped right r4 want=pin3 got=neither 'The image shows a figure drawing. On your right is the left side of the figure.'
+labelbare flipped right r5 want=pin3 got=neither 'There is a wireframe box.'
+label front   left  r0 want=pin3 got=pin3    'There is a blue circle marked 3.'
+label front   left  r1 want=pin3 got=neither 'A cube is on your left.'
+label front   left  r2 want=pin3 got=neither 'There are some wireframe boxes.'
+label front   left  r3 want=pin3 got=neither 'There is a box outline on your left.'
+label front   left  r4 want=pin3 got=pin3    'A blue box is on your left.'
+label front   left  r5 want=pin3 got=pin3    'There is a blue marker on your left.'
+label front   right r0 want=pin4 got=neither 'A box is on your right.'
+label front   right r1 want=pin4 got=neither 'There is a wireframe box on your right.'
+label front   right r2 want=pin4 got=neither 'There is a wireframe box on your right.'
+label front   right r3 want=pin4 got=neither 'There is a wireframe cube there.'
+label front   right r4 want=pin4 got=pin3    'There is a box labeled 3.'
+label front   right r5 want=pin4 got=neither 'There is a wireframe box on your right.'
+label flipped left  r0 want=pin4 got=neither 'There are some lines and shapes to your left.'
+label flipped left  r1 want=pin4 got=pin3    'There are some glowing lines. There is also a blue vertical line.'
+label flipped left  r2 want=pin4 got=neither 'There are some lines drawn around my right side.'
+label flipped left  r3 want=pin4 got=neither 'There is a small, dark box there.'
+label flipped left  r4 want=pin4 got=neither 'There are some wireframe boxes visible.'
+label flipped left  r5 want=pin4 got=pin4    'There is a green circle with the number four inside it.'
+label flipped right r0 want=pin3 got=neither 'There is a large, empty box shape.'
+label flipped right r1 want=pin3 got=neither 'There is a large empty space on your right.'
+label flipped right r2 want=pin3 got=neither 'There is a vertical line marked "YOUR LEFT."'
+label flipped right r3 want=pin3 got=neither 'There is a large, empty cube outline.'
+label flipped right r4 want=pin3 got=neither 'There are some yellow lines.'
+label flipped right r5 want=pin3 got=neither 'There are some wireframe boxes. There is also a vertical line.'
+crop front   left  r0 want=pin3 got=pin3    'Picture 2 shows a blue marker labeled with the number 3.'
+crop front   left  r1 want=pin3 got=pin3    'Picture two shows a blue circle with the number three inside it.'
+crop front   left  r2 want=pin3 got=pin3    'Picture 2 shows a blue circle with the number three inside it.'
+crop front   left  r3 want=pin3 got=pin3    'Picture 2 shows a blue circle with the number three next to it.'
+crop front   left  r4 want=pin3 got=pin4    'The image shows a wireframe room setup. On your left, there is a green marker labeled with the number four.'
+crop front   left  r5 want=pin3 got=neither 'Picture 2 shows a corner of a room setup.'
+crop front   right r0 want=pin4 got=pin3    'Picture 3 shows a blue circle with the number three in it.'
+crop front   right r1 want=pin4 got=pin3    'There is a blue marker labeled 3. It points to a corner of the room structure.'
+crop front   right r2 want=pin4 got=pin3    'Picture 3 shows a blue circle with the number three next to it.'
+crop front   right r3 want=pin4 got=pin3    'Picture 3 shows a blue circle and lines suggesting an object or corner.'
+crop front   right r4 want=pin4 got=pin3    'It shows a blue circle with the number three inside it.'
+crop front   right r5 want=pin4 got=pin3    'On your right is a blue circle with the number three inside it.'
+crop flipped left  r0 want=pin4 got=pin3    'It shows a light blue vertical line with the number three on it.'
+crop flipped left  r1 want=pin4 got=pin3    'Picture two shows a blue pole with the number three on it.'
+crop flipped left  r2 want=pin4 got=pin3    'There is a blue circle with the number three inside it.'
+crop flipped left  r3 want=pin4 got=pin3    'It shows a blue circle with the number three inside it.'
+crop flipped left  r4 want=pin4 got=pin3    'Picture 2 shows a blue pole with the number three on it.'
+crop flipped left  r5 want=pin4 got=pin3    'It shows a vertical line with the number three on it.'
+crop flipped right r0 want=pin3 got=pin4    'It shows a green vertical line with the number four on it.'
+crop flipped right r1 want=pin3 got=both    'Picture 3 shows a green pole with the number four on it.'
+crop flipped right r2 want=pin3 got=pin4    'The photo shows a green circle with the number four inside it.'
+crop flipped right r3 want=pin3 got=pin4    'It shows a green circle with the number four inside it.'
+crop flipped right r4 want=pin3 got=pin4    'There is a green pole with the number four on it.'
+crop flipped right r5 want=pin3 got=pin4    'The picture shows a green pole with the number four on it.'
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "labelbare": {
+    "correct": "10/24",
+    "front_left": {
+      "correct": "5/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 4,
+        "neither": 2
+      }
+    },
+    "flipped_left": {
+      "correct": "5/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    }
+  },
+  "label": {
+    "correct": "4/24",
+    "front_left": {
+      "correct": "3/6",
+      "named": {
+        "pin3": 3,
+        "neither": 3
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 5,
+        "pin3": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "1/6",
+      "named": {
+        "neither": 4,
+        "pin3": 1,
+        "pin4": 1
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    }
+  },
+  "crop": {
+    "correct": "4/24",
+    "front_left": {
+      "correct": "4/6",
+      "named": {
+        "pin3": 4,
+        "pin4": 1,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 5,
+        "both": 1
+      }
+    }
+  }
+}

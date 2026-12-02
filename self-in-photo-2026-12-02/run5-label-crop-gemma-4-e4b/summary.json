@@ -1,0 +1,96 @@
+{
+  "model": "google/gemma-4-e4b",
+  "temperature": 0.6,
+  "persona": "ceti.toml",
+  "labelbare": {
+    "correct": "10/24",
+    "front_left": {
+      "correct": "5/6",
+      "named": {
+        "pin3": 5,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 4,
+        "neither": 2
+      }
+    },
+    "flipped_left": {
+      "correct": "5/6",
+      "named": {
+        "pin4": 5,
+        "neither": 1
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    }
+  },
+  "label": {
+    "correct": "4/24",
+    "front_left": {
+      "correct": "3/6",
+      "named": {
+        "pin3": 3,
+        "neither": 3
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 5,
+        "pin3": 1
+      }
+    },
+    "flipped_left": {
+      "correct": "1/6",
+      "named": {
+        "neither": 4,
+        "pin3": 1,
+        "pin4": 1
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "neither": 6
+      }
+    }
+  },
+  "crop": {
+    "correct": "4/24",
+    "front_left": {
+      "correct": "4/6",
+      "named": {
+        "pin3": 4,
+        "pin4": 1,
+        "neither": 1
+      }
+    },
+    "front_right": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_left": {
+      "correct": "0/6",
+      "named": {
+        "pin3": 6
+      }
+    },
+    "flipped_right": {
+      "correct": "0/6",
+      "named": {
+        "pin4": 5,
+        "both": 1
+      }
+    }
+  }
+}
