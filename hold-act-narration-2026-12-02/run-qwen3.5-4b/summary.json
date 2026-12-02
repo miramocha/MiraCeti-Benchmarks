@@ -1,0 +1,27 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.6,
+  "repeats": 10,
+  "old_narrated": "0/80",
+  "old_by_line": {
+    "Sit down?": "0/10",
+    "Go to side desk": "0/10",
+    "Walk to the door": "0/10",
+    "Follow me": "0/10",
+    "Come here": "0/10",
+    "Go to the window": "0/10",
+    "Go sit at your desk": "0/10",
+    "Head over to the shelf": "0/10"
+  },
+  "new_narrated": "0/80",
+  "new_by_line": {
+    "Sit down?": "0/10",
+    "Go to side desk": "0/10",
+    "Walk to the door": "0/10",
+    "Follow me": "0/10",
+    "Come here": "0/10",
+    "Go to the window": "0/10",
+    "Go sit at your desk": "0/10",
+    "Head over to the shelf": "0/10"
+  }
+}
