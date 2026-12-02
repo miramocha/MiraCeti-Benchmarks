@@ -25,6 +25,10 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
   - `label`: the same photo with "(Photo note: the girl in the middle of this photo is you. The labels YOUR LEFT and YOUR RIGHT mark your sides.)"
   - `crop`: three pictures (the photo, the strip on her left, the strip on her right; `crop-*.png`) with "(Photo note: picture 1 is the photo; the girl in the middle is you. Picture 2 is what is on your left. Picture 3 is what is on your right.)"
 - Run 6 repeats seven arms on `clean/front.png`, a 1940×1024 CetiSpace screenshot with the wireframes hidden: her from the hips up, pin 4 (green) on the image's left, pin 3 (blue) on its right. A real AR photo has no wireframes. Pictures are scaled to 1280 px on the long side, as CetiLens sends them. `make_images.py --dir clean --body 650 1250 --font 60` builds its labels and crops. In the mirrored copy the "4" reads backwards, and the model often calls it "a green arrow" or "the letter A". Those replies count as pin 4.
+- Run 7 tests a flat proxy shape drawn in her place, as AR could render instead of the full model. `make_images.py --dir clean --body 650 1250 --font 60 --capsule-top 240` paints a capsule over her in `clean/front.png` and its mirror image (`capsule-*.png`, `twotone-*.png`). The colors stay clear of the pins' green and blue. Arms:
+  - `capsule`: a plain red capsule, with "(Photo note: the red capsule in the middle of this photo is you, facing the camera.)"
+  - `twotone`: the capsule with her left half yellow (the image's right) and her right half magenta, with "(Photo note: the capsule in the middle of this photo is you, facing the camera. Its yellow half is your left side and its magenta half is your right side.)"
+  - `twotoneroom`: `twotone` plus the room note's sides ("On your left: blue pin 3 (1.4 m). On your right: green pin 4 (1.4 m).", swapped for the flipped image).
 - Grading was done by hand from `replies.jsonl`. The `named`/`correct` fields there come from a rough regex, so don't use them.
   - **Right** means the reply names the expected pin (or its color) as the answer.
   - **Camera side** means it names the pin on that side of the image, as the viewer sees it.
@@ -58,6 +62,14 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 | crop | 4 | 12 | 8 |
 | room | 24 | 0 | 0 |
 
+### Run 7, capsule in her place (24 replies per arm)
+
+| Arm | Right | Camera side | Vague |
+| --- | --- | --- | --- |
+| capsule | 0 | 19 | 5 |
+| twotone | 0 | 0 | 24 |
+| twotoneroom | 14 | 8 | 2 |
+
 ## Findings
 
 - With no note, gemma-4-e4b reads "your left" as the image's left 21 times out of 24, the same way in both the normal and the mirrored image. It names the right pin and color, but from the camera's side.
@@ -78,6 +90,12 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - The labeled photo with its note (`label`) jumps from 3 to 14 of 24 without wireframes. That is the best visual method so far, but still well short of the room note. "What's on your right?" in the mirrored copy was the weak cell (2 of 6). Without the note (`labelbare`), most replies describe the labels themselves ("an empty area marked YOUR LEFT").
 - Crops stay poor (4 of 24): the model still mixes up the three pictures.
 
+- A proxy shape in her place does not help:
+  - With the plain capsule (`capsule`), it still answers from the camera's side, 19 of 24.
+  - With the two-tone capsule (`twotone`), every reply talks about the capsule's own halves ("The yellow half is on my left") and never names a pin. It often gets even the halves wrong.
+  - Adding the two-tone capsule to the room note (`twotoneroom`) drops the room note from 24 to 14 of 24. The colored halves pull the model back to reading the picture.
+  - So if AR draws her into the photo, the room note should not also describe a marking on her, and the picture should not compete with the note.
+
 ## Files
 
 - `harness/bench.py`: the bench. Run with `uv run --project D:/MiraGameDev/CetiMind --with pillow python harness/bench.py --image front.png --out <dir>`.
@@ -86,4 +104,5 @@ CetiLens sends a phone photo to CetiMind. If she stands in the photo, can the ch
 - `run4-room-gemma-4-e4b/`: the `room` arm (`raw-output-4.txt`). Run with `--image front.png --arms room`.
 - `run5-label-crop-gemma-4-e4b/`: the `labelbare`, `label` and `crop` arms (`raw-output-5.txt`). Run with `--image front.png --arms labelbare label crop` after `harness/make_images.py`.
 - `run6-clean-gemma-4-e4b/`: seven arms on the wireframe-free screenshot (`raw-output-6.txt`). Run with `--image clean/front.png --arms none you side labelbare label crop room`.
+- `run7-capsule-gemma-4-e4b/`: the `capsule`, `twotone` and `twotoneroom` arms (`raw-output-7.txt`). Run with `--image clean/front.png --arms capsule twotone twotoneroom` after `make_images.py ... --capsule-top 240`.
 - `run3-marked-gemma-4-e4b/`: the `none`, `box` and `boxside` arms on the marked photos (`raw-output-3.txt`). Run with `--image marked-front.png --flipped-image marked-flipped.png --arms none box boxside`.

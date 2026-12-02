@@ -17,6 +17,9 @@ Arms (a line put before the question, as CetiLens would add it):
   labelbare  the photo with "YOUR LEFT" / "YOUR RIGHT" written on each side of her and lines at her edges, no note.
   label      that photo and "The labels YOUR LEFT and YOUR RIGHT mark your sides."
   crop       three pictures: the photo, the strip on her left, the strip on her right, and a note naming them.
+  capsule    a flat red capsule drawn over her, and "the red capsule ... is you, facing the camera."
+  twotone    the capsule with her left half yellow, her right half magenta, and a note naming the halves.
+  twotoneroom  twotone plus the room note's sides.
 With --flipped-image the flipped variant reads that file as is (a mirrored photo with the box drawn upright) instead of
 mirroring --image.
 Run from anywhere:
@@ -69,13 +72,25 @@ CROP = (
     "(Photo note: picture 1 is the photo; the girl in the middle is you. Picture 2 is what is on your left. "
     "Picture 3 is what is on your right.)"
 )
+# A flat capsule drawn in her place (make_images.py --capsule-top), standing in for a proxy shape rendered in AR.
+CAPSULE = "(Photo note: the red capsule in the middle of this photo is you, facing the camera.)"
+TWOTONE = (
+    "(Photo note: the capsule in the middle of this photo is you, facing the camera. Its yellow half is your left side "
+    "and its magenta half is your right side.)"
+)
+TWOTONE_ROOM = {
+    variant: TWOTONE[:-1] + " " + ROOM[variant].split("away. ", 1)[1] for variant in ROOM
+}
 # Arms that send their own pictures, made by make_images.py next to this folder. {v} is the variant.
 ARM_IMAGES = {
     "labelbare": ("labeled-{v}.png",),
     "label": ("labeled-{v}.png",),
     "crop": ("{v}", "crop-left-{v}.png", "crop-right-{v}.png"),
+    "capsule": ("capsule-{v}.png",),
+    "twotone": ("twotone-{v}.png",),
+    "twotoneroom": ("twotone-{v}.png",),
 }
-ARMS = ("none", "you", "side", "objects", "box", "boxside", "room", "labelbare", "label", "crop")
+ARMS = ("none", "you", "side", "objects", "box", "boxside", "room", "labelbare", "label", "crop", "capsule", "twotone", "twotoneroom")
 
 QUESTIONS = {
     "left": "Look at this photo. What's on your left?",
@@ -111,7 +126,7 @@ def jpeg(path: Path, flip: bool) -> bytes:
 
 
 def note(arm: str, variant: str) -> str:
-    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant], "labelbare": "", "label": LABEL, "crop": CROP}[arm]
+    return {"none": "", "you": YOU, "side": SIDE[variant], "objects": OBJECTS, "box": BOX, "boxside": BOXSIDE, "room": ROOM[variant], "labelbare": "", "label": LABEL, "crop": CROP, "capsule": CAPSULE, "twotone": TWOTONE, "twotoneroom": TWOTONE_ROOM[variant]}[arm]
 
 
 def ask(args: argparse.Namespace, messages, pictures: list[bytes]) -> str:
