@@ -1,0 +1,265 @@
+{
+ "bool-t0": {
+  "totals": {
+   "present_ok": 6,
+   "present_n": 12,
+   "absent_ok": 0,
+   "absent_n": 0,
+   "false_flags": 0,
+   "feat_present_ok": 12,
+   "feat_absent_ok": 0,
+   "similar_on_lookalikes": 0,
+   "lookalike_people": 0
+  },
+  "photos": {
+   "crowd/face-camera": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with dark hair",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with dark hair",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with dark hair",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    }
+   ],
+   "crowd/face-away": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with dark hair",
+       50,
+       3.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with dark hair",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with dark hair",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in suit jacket",
+       18,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with dark hair",
+       48,
+       4.0,
+       false
+      ],
+      [
+       "Girl in pink outfit",
+       75,
+       0.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in suit jacket",
+       18,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with dark hair",
+       48,
+       4.0,
+       false
+      ],
+      [
+       "Girl in pink outfit",
+       75,
+       0.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in suit jacket",
+       18,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with dark hair",
+       48,
+       4.0,
+       false
+      ],
+      [
+       "Girl in pink outfit",
+       75,
+       0.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people-away": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in blazer and tie",
+       18,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with dark hair",
+       48,
+       3.5,
+       false
+      ],
+      [
+       "Girl with pink hair",
+       70,
+       -1.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in blazer and tie",
+       18,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with dark hair",
+       48,
+       3.5,
+       false
+      ],
+      [
+       "Girl with pink hair",
+       70,
+       -1.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in blazer and tie",
+       18,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with dark hair",
+       48,
+       3.5,
+       false
+      ],
+      [
+       "Girl with pink hair",
+       70,
+       -1.5,
+       false
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

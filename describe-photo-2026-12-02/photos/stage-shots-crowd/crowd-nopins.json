@@ -1,0 +1,39 @@
+{
+  "pose": "camera",
+  "yaw_deg": 0,
+  "her": {
+    "left": null,
+    "right": null,
+    "front": null,
+    "behind": null
+  },
+  "pins": [],
+  "width": 1280,
+  "height": 720,
+  "others": [
+    {
+      "name": "AvatarSample_Z",
+      "her_side": "right",
+      "image_side": "left",
+      "image_x": 342
+    },
+    {
+      "name": "AvatarSample_E",
+      "her_side": "left",
+      "image_side": "right",
+      "image_x": 938
+    },
+    {
+      "name": "AvatarSample_F",
+      "her_side": "right",
+      "image_side": "left",
+      "image_x": 224
+    },
+    {
+      "name": "AvatarSample_G",
+      "her_side": "left",
+      "image_side": "right",
+      "image_x": 1056
+    }
+  ]
+}

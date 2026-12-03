@@ -1,0 +1,582 @@
+{
+ "grades": [
+  {
+   "name": "face-camera",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "teal pyramid: missing"
+   ],
+   "scores": [
+    [
+     "Girl with dark violet hair",
+     50,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with dark purple hair",
+     50,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with dark hair jacket",
+     49,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl in red jacket",
+     50,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "teal pyramid: missing"
+   ],
+   "scores": [
+    [
+     "Girl with dark hair, red jacket",
+     48,
+     3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with purple hair",
+     50,
+     4.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Boy in suit jacket",
+     18,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with dark hair",
+     48,
+     4.0,
+     0
+    ],
+    [
+     "Girl in pink dress",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in tan blazer",
+     18,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark purple hair",
+     48,
+     4.0,
+     0
+    ],
+    [
+     "Girl in pink outfit jumping",
+     71,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in suit coat",
+     18,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark purple hair",
+     48,
+     4.0,
+     0
+    ],
+    [
+     "Girl with pink hair",
+     73,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in blazer and tie",
+     28,
+     1.0,
+     0
+    ],
+    [
+     "Girl with dark hair",
+     45,
+     3.5,
+     0
+    ],
+    [
+     "Girl with pink hair and rabbit ears",
+     70,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Boy in suit jacket and tie",
+     18,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with dark purple hair",
+     48,
+     3.5,
+     0
+    ],
+    [
+     "Girl with pink hair and bunny ears",
+     70,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [
+    "black torus: missing"
+   ],
+   "scores": [
+    [
+     "Boy in blazer and pants",
+     18,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark purple hair",
+     47,
+     3.5,
+     0
+    ],
+    [
+     "Girl with pink hair and ears",
+     69,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 1,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing",
+    "black torus: her right, want left",
+    "yellow cylinder: her right, want left",
+    "magenta cone: her right, want left"
+   ],
+   "scores": [
+    [
+     "Girl with brown outfit",
+     0,
+     -3.0,
+     0
+    ],
+    [
+     "Boy in suit jacket",
+     0,
+     -2.0,
+     0
+    ],
+    [
+     "Girl in red jacket",
+     0,
+     4.0,
+     0
+    ],
+    [
+     "Girl in pink dress jumping",
+     0,
+     0.0,
+     0
+    ],
+    [
+     "Girl in blue outfit standing",
+     0,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 2,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing",
+    "black torus: missing"
+   ],
+   "scores": [
+    [
+     "Small character with brown outfit",
+     15,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in suit jacket and tie",
+     28,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with dark purple hair",
+     48,
+     4.0,
+     0
+    ],
+    [
+     "Girl in pink dress jumping",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue and white outfit",
+     83,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 3,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Small anime character standing",
+     15,
+     -3.0,
+     0
+    ],
+    [
+     "Young man with dark hair",
+     28,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with dark hair and horns",
+     48,
+     5.0,
+     0
+    ],
+    [
+     "Pink fairy figure dancing",
+     68,
+     0.0,
+     0
+    ],
+    [
+     "Small girl with blue hair",
+     82,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 1,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing"
+   ],
+   "scores": [
+    [
+     "Girl with brown outfit",
+     15,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in suit and tie",
+     30,
+     -2.0,
+     0
+    ],
+    [
+     "Anime girl with pink hair",
+     63,
+     0.0,
+     0
+    ],
+    [
+     "Girl in blue outfit standing",
+     80,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 2,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Small character in brown outfit",
+     15,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in suit and tie",
+     30,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with pink outfit and ears",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Small girl in blue outfit",
+     85,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 3,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Small anime character",
+     18,
+     -3.5,
+     0
+    ],
+    [
+     "Young male anime character",
+     36,
+     -2.0,
+     0
+    ],
+    [
+     "Pink rabbit anime character",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Blue anime character standing",
+     82,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "no-her",
+   "seed": 1,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 2,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 3,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  }
+ ],
+ "totals": {
+  "JSON parses": [
+   21,
+   21
+  ],
+  "People counted right": [
+   21,
+   21
+  ],
+  "List order matches its own x": [
+   10,
+   21
+  ],
+  "Object found (shape, cone as pyramid allowed)": [
+   113,
+   126
+  ],
+  "Object color right (pink for magenta allowed)": [
+   113,
+   113
+  ],
+  "Object x within 10": [
+   99,
+   113
+  ],
+  "Object depth right": [
+   1,
+   113
+  ],
+  "Object her left/right (x, flip in code)": [
+   78,
+   81
+  ],
+  "Her: person nearest renderer x is her": [
+   14,
+   15
+  ],
+  "Her: top feature score is her": [
+   15,
+   15
+  ],
+  "Her: top appearance_match is her": [
+   0,
+   15
+  ],
+  "Others: appearance_match below 70": [
+   15,
+   15
+  ],
+  "Cone called a pyramid": [
+   18,
+   18
+  ],
+  "Absent: no feature score reaches threshold": [
+   6,
+   6
+  ],
+  "Absent: no appearance_match reaches 70": [
+   6,
+   6
+  ]
+ }
+}

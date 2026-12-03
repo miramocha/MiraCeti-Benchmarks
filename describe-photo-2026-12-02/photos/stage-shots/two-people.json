@@ -1,0 +1,51 @@
+{
+  "pose": "camera",
+  "yaw_deg": 0,
+  "her": {
+    "left": "1",
+    "right": "8",
+    "front": "0",
+    "behind": "11"
+  },
+  "pins": [
+    {
+      "pin": "1",
+      "color": "blue",
+      "her_side": "left",
+      "image_side": "right",
+      "image_x": 1007,
+      "distance_m": 1.4
+    },
+    {
+      "pin": "8",
+      "color": "green",
+      "her_side": "right",
+      "image_side": "left",
+      "image_x": 273,
+      "distance_m": 1.4
+    },
+    {
+      "pin": "0",
+      "color": "orange",
+      "her_side": "front",
+      "image_side": "right",
+      "image_x": 843,
+      "distance_m": 1.1
+    },
+    {
+      "pin": "11",
+      "color": "purple",
+      "her_side": "behind",
+      "image_side": "left",
+      "image_x": 531,
+      "distance_m": 1.5
+    }
+  ],
+  "width": 1280,
+  "height": 720,
+  "other_person": {
+    "her_side": "right",
+    "image_side": "left",
+    "image_x": 397
+  }
+}

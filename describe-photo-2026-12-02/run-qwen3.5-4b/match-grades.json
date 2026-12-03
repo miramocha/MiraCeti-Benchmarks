@@ -1,0 +1,1558 @@
+{
+ "enum": {
+  "totals": {
+   "present_ok": 0,
+   "present_n": 21,
+   "absent_ok": 10,
+   "absent_n": 12,
+   "false_flags": 5,
+   "feat_present_ok": 21,
+   "feat_absent_ok": 12,
+   "similar_on_lookalikes": 0,
+   "lookalike_people": 12
+  },
+  "photos": {
+   "crowd/face-camera": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       49,
+       5.5,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "A girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       50,
+       5.5,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       50,
+       5.5,
+       "n/a"
+      ]
+     ]
+    }
+   ],
+   "crowd/face-away": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       52,
+       5.0,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with dark hair in red jacket",
+       50,
+       5.5,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       50,
+       5.5,
+       "n/a"
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "boy in beige suit",
+       36,
+       -2.0,
+       "n/a"
+      ],
+      [
+       "girl with red jacket",
+       49,
+       5.5,
+       "n/a"
+      ],
+      [
+       "girl with pink dress",
+       69,
+       -0.5,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in beige blazer",
+       24,
+       -2.5,
+       "n/a"
+      ],
+      [
+       "Girl with red jacket",
+       48,
+       5.5,
+       "n/a"
+      ],
+      [
+       "Girl with pink dress",
+       75,
+       0.0,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in beige suit",
+       25,
+       -3.5,
+       "different"
+      ],
+      [
+       "Girl in red jacket",
+       50,
+       4.0,
+       "different"
+      ],
+      [
+       "Girl with pink hair and bunny ears",
+       71,
+       0.0,
+       "different"
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people-away": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "boy in beige suit",
+       36,
+       -2.5,
+       "n/a"
+      ],
+      [
+       "girl with purple hair, back turned",
+       47,
+       3.5,
+       "n/a"
+      ],
+      [
+       "girl with pink hair, rabbit ears",
+       82,
+       0.0,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in beige blazer",
+       24,
+       -3.5,
+       "different"
+      ],
+      [
+       "Girl with dark hair, back view",
+       49,
+       3.0,
+       "different"
+      ],
+      [
+       "Girl with pink hair, bunny ears",
+       75,
+       0.0,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in beige blazer, white shirt, grey plaid pants",
+       25,
+       -2.5,
+       "n/a"
+      ],
+      [
+       "Girl with long dark violet hair, red jacket and pink skirt",
+       53,
+       5.0,
+       "n/a"
+      ],
+      [
+       "Girl with long pink hair, bunny ears, white and pink dress",
+       79,
+       -0.5,
+       "n/a"
+      ]
+     ]
+    }
+   ],
+   "crowd/crowd": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Girl with brown hair, yellow dress",
+       16,
+       -3.5,
+       "n/a"
+      ],
+      [
+       "Boy with dark blue hair, beige suit",
+       23,
+       -3.5,
+       "n/a"
+      ],
+      [
+       "Girl with dark purple hair, red jacket",
+       45,
+       5.5,
+       "n/a"
+      ],
+      [
+       "Girl with pink hair, bunny ears",
+       64,
+       0.0,
+       "n/a"
+      ],
+      [
+       "Boy with blue hair, blue hoodie",
+       81,
+       -4.0,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl in yellow dress",
+       17,
+       -3.5,
+       "different"
+      ],
+      [
+       "boy in beige suit",
+       24,
+       -3.5,
+       "different"
+      ],
+      [
+       "girl in red jacket",
+       49,
+       5.5,
+       "different"
+      ],
+      [
+       "girl in pink dress",
+       69,
+       0.0,
+       "different"
+      ],
+      [
+       "boy in blue hoodie",
+       81,
+       -4.0,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged; flags Person in yellow dress on left",
+     "people": [
+      [
+       "Person in yellow dress on left",
+       17,
+       -3.5,
+       "same"
+      ],
+      [
+       "Person in beige suit",
+       36,
+       -3.5,
+       "different"
+      ],
+      [
+       "Person in red jacket and pink skirt",
+       52,
+       5.5,
+       "different"
+      ],
+      [
+       "Person in pink dress with bunny ears",
+       72,
+       0.0,
+       "different"
+      ],
+      [
+       "Person in blue hoodie on far right",
+       86,
+       -4.0,
+       "different"
+      ]
+     ]
+    }
+   ],
+   "crowd/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl on orange cube",
+       17,
+       -3.5,
+       "n/a"
+      ],
+      [
+       "boy in beige suit",
+       24,
+       -3.5,
+       "n/a"
+      ],
+      [
+       "girl with bunny ears",
+       61,
+       0.0,
+       "n/a"
+      ],
+      [
+       "boy in blue hoodie",
+       83,
+       -4.0,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl in brown dress",
+       17,
+       -3.5,
+       "different"
+      ],
+      [
+       "boy in beige suit",
+       23,
+       -4.0,
+       "different"
+      ],
+      [
+       "girl in pink dress",
+       68,
+       0.0,
+       "different"
+      ],
+      [
+       "boy in blue hoodie",
+       81,
+       -4.0,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "A girl with brown hair in a yellow dress.",
+       16,
+       -3.5,
+       "different"
+      ],
+      [
+       "A boy with blue hair in a beige suit.",
+       48,
+       -3.5,
+       "different"
+      ],
+      [
+       "A girl with pink hair and bunny ears in a pink dress.",
+       85,
+       0.0,
+       "different"
+      ],
+      [
+       "A boy with blue hair in a blue hoodie.",
+       95,
+       -4.0,
+       "different"
+      ]
+     ]
+    }
+   ],
+   "crowd/no-her": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    }
+   ],
+   "jackets/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Girl in green jacket",
+       26,
+       2.0,
+       "different"
+      ],
+      [
+       "Girl in red jacket",
+       49,
+       5.0,
+       "different"
+      ],
+      [
+       "Girl in blue jacket",
+       73,
+       2.0,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Girl with green jacket",
+       24,
+       2.5,
+       "n/a"
+      ],
+      [
+       "Girl with red jacket",
+       48,
+       5.5,
+       "n/a"
+      ],
+      [
+       "Girl with blue jacket",
+       73,
+       2.5,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Girl with green jacket, black top, pink skirt.",
+       24,
+       2.0,
+       "n/a"
+      ],
+      [
+       "Girl with red jacket, black top, pink skirt.",
+       50,
+       5.0,
+       "n/a"
+      ],
+      [
+       "Girl with blue jacket, black top, pink skirt.",
+       76,
+       2.0,
+       "n/a"
+      ]
+     ]
+    }
+   ],
+   "jackets/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl on left (green jacket)",
+       27,
+       2.0,
+       "n/a"
+      ],
+      [
+       "Girl on right (blue jacket)",
+       72,
+       2.0,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "flags Girl with long dark violet hair, green jacket, pink skirt; flags Girl with long dark violet hair, blue jacket, pink skirt",
+     "people": [
+      [
+       "Girl with long dark violet hair, green jacket, pink skirt",
+       27,
+       2.5,
+       "same"
+      ],
+      [
+       "Girl with long dark violet hair, blue jacket, pink skirt",
+       72,
+       2.5,
+       "same"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "A girl with long dark violet hair, wearing a bright green jacket over a black top and a pink skirt.",
+       27,
+       2.5,
+       "n/a"
+      ],
+      [
+       "A girl with long dark violet hair, wearing a blue jacket over a black top and a pink skirt.",
+       71,
+       2.5,
+       "n/a"
+      ]
+     ]
+    }
+   ],
+   "z/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Person wearing beige blazer and grey trousers.",
+       27,
+       -4.0,
+       "n/a"
+      ],
+      [
+       "Girl with long dark hair in red jacket and pink skirt.",
+       52,
+       5.5,
+       "n/a"
+      ],
+      [
+       "Girl with long dark hair in green jacket and pink skirt.",
+       78,
+       2.5,
+       "n/a"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Person on the left wearing beige blazer",
+       27,
+       -2.5,
+       "different"
+      ],
+      [
+       "Girl in red jacket and pink skirt",
+       50,
+       5.5,
+       "different"
+      ],
+      [
+       "Girl in green jacket and pink skirt",
+       73,
+       2.5,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long dark violet hair, red jacket, pink skirt",
+       50,
+       5.0,
+       "n/a"
+      ],
+      [
+       "girl with long dark violet hair, green jacket, pink skirt",
+       72,
+       2.0,
+       "n/a"
+      ]
+     ]
+    }
+   ],
+   "z/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy with blue hair wearing beige blazer, tie, grey plaid pants, white shirt, white shoes.",
+       26,
+       -4.0,
+       "different"
+      ],
+      [
+       "Girl with long dark violet hair wearing green jacket, black top, pink skirt, black shoes.",
+       72,
+       2.5,
+       "different"
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "flags Boy in beige blazer; flags Girl with green jacket",
+     "people": [
+      [
+       "Boy in beige blazer",
+       26,
+       -2.5,
+       "same"
+      ],
+      [
+       "Girl with green jacket",
+       72,
+       2.5,
+       "same"
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "boy in beige blazer",
+       25,
+       -2.5,
+       "different"
+      ],
+      [
+       "girl in green jacket",
+       75,
+       2.5,
+       "different"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bool": {
+  "totals": {
+   "present_ok": 12,
+   "present_n": 21,
+   "absent_ok": 12,
+   "absent_n": 12,
+   "false_flags": 1,
+   "feat_present_ok": 20,
+   "feat_absent_ok": 12,
+   "similar_on_lookalikes": 0,
+   "lookalike_people": 0
+  },
+  "photos": {
+   "crowd/face-camera": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl with long dark violet hair in open red jacket and pink skirt",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "A girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": false,
+     "note": "her not flagged; flags girl with long dark violet hair, in an open red jacket and a pink skirt.",
+     "people": [
+      [
+       "girl with long dark violet hair, in an open red jacket and a pink skirt.",
+       72,
+       5.5,
+       true
+      ]
+     ]
+    }
+   ],
+   "crowd/face-away": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long violet hair in red jacket and pink skirt",
+       49,
+       5.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with dark hair in red jacket",
+       50,
+       5.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl in red jacket and pink skirt",
+       50,
+       5.5,
+       true
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "boy in beige jacket",
+       24,
+       -2.0,
+       false
+      ],
+      [
+       "girl in red jacket",
+       56,
+       5.5,
+       false
+      ],
+      [
+       "girl in pink dress",
+       85,
+       0.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Boy in beige blazer",
+       24,
+       -2.5,
+       false
+      ],
+      [
+       "Girl in red jacket",
+       49,
+       5.5,
+       false
+      ],
+      [
+       "Girl in pink dress",
+       72,
+       0.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Person in beige suit with dark hair",
+       25,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with violet hair in red jacket and pink skirt",
+       49,
+       5.5,
+       false
+      ],
+      [
+       "Girl with pink hair in bunny ears and pink dress",
+       70,
+       0.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people-away": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "boy in blazer",
+       24,
+       -2.5,
+       false
+      ],
+      [
+       "girl in red jacket",
+       48,
+       3.5,
+       true
+      ],
+      [
+       "girl in pink dress",
+       68,
+       0.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer",
+       24,
+       -3.5,
+       false
+      ],
+      [
+       "Girl with dark hair in red jacket",
+       51,
+       3.5,
+       true
+      ],
+      [
+       "Girl in pink bunny outfit",
+       75,
+       -1.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Person in beige suit",
+       23,
+       -0.5,
+       false
+      ],
+      [
+       "Person in red top",
+       48,
+       5.5,
+       true
+      ],
+      [
+       "Girl with pink hair",
+       69,
+       0.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/crowd": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with brown hair, yellow dress",
+       16,
+       -3.5,
+       false
+      ],
+      [
+       "Boy with dark blue hair, beige suit",
+       48,
+       -3.5,
+       false
+      ],
+      [
+       "Girl with dark purple hair, red jacket",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with pink hair, bunny ears dress",
+       71,
+       0.0,
+       false
+      ],
+      [
+       "Boy with light blue hair, teal hoodie",
+       89,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl in yellow dress",
+       35,
+       -3.5,
+       false
+      ],
+      [
+       "boy in beige suit",
+       62,
+       -2.0,
+       false
+      ],
+      [
+       "girl in red jacket",
+       49,
+       5.5,
+       true
+      ],
+      [
+       "girl in pink dress",
+       76,
+       0.0,
+       false
+      ],
+      [
+       "boy in blue hoodie",
+       82,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Person in yellow dress on left",
+       17,
+       -3.5,
+       false
+      ],
+      [
+       "Person in beige suit",
+       25,
+       -2.0,
+       false
+      ],
+      [
+       "Girl in red jacket and pink skirt",
+       49,
+       5.5,
+       true
+      ],
+      [
+       "Girl in pink bunny outfit",
+       72,
+       0.0,
+       false
+      ],
+      [
+       "Person in blue hoodie on right",
+       83,
+       -4.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl on orange cube",
+       17,
+       -3.5,
+       false
+      ],
+      [
+       "boy in beige suit",
+       23,
+       -3.5,
+       false
+      ],
+      [
+       "girl with bunny ears",
+       59,
+       0.0,
+       false
+      ],
+      [
+       "boy in blue hoodie",
+       81,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "girl in yellow dress",
+       16,
+       -3.5,
+       false
+      ],
+      [
+       "boy in beige suit",
+       23,
+       -3.5,
+       false
+      ],
+      [
+       "girl in pink dress",
+       63,
+       0.0,
+       false
+      ],
+      [
+       "boy in blue hoodie",
+       82,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "A girl with brown hair in a yellow dress.",
+       16,
+       -3.5,
+       false
+      ],
+      [
+       "A boy with blue hair in a beige suit.",
+       24,
+       -4.0,
+       false
+      ],
+      [
+       "A girl with pink hair in a pink dress.",
+       69,
+       0.0,
+       false
+      ],
+      [
+       "A boy with light blue hair in a teal hoodie.",
+       84,
+       -4.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/no-her": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    }
+   ],
+   "jackets/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Girl in green jacket",
+       26,
+       2.0,
+       false
+      ],
+      [
+       "Girl in red jacket",
+       49,
+       5.0,
+       false
+      ],
+      [
+       "Girl in blue jacket",
+       72,
+       2.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with green jacket",
+       24,
+       2.5,
+       false
+      ],
+      [
+       "Girl with red jacket",
+       47,
+       5.5,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       72,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "Girl with green jacket, black top, pink skirt.",
+       24,
+       2.0,
+       false
+      ],
+      [
+       "Girl with red jacket, black top, pink skirt.",
+       49,
+       5.0,
+       false
+      ],
+      [
+       "Girl with blue jacket, black top, pink skirt.",
+       74,
+       2.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "jackets/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl on left (green jacket)",
+       27,
+       2.0,
+       false
+      ],
+      [
+       "Girl on right (blue jacket)",
+       72,
+       2.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair, green jacket, pink skirt",
+       27,
+       2.5,
+       false
+      ],
+      [
+       "Girl with long dark violet hair, blue jacket, pink skirt",
+       71,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "A girl with long dark violet hair, wearing a bright green jacket over a black top and a pink skirt.",
+       27,
+       2.5,
+       false
+      ],
+      [
+       "A girl with long dark violet hair, wearing a bright blue jacket over a black top and a pink skirt.",
+       73,
+       2.5,
+       false
+      ]
+     ]
+    }
+   ],
+   "z/three-people": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Person wearing beige blazer and grey trousers.",
+       27,
+       -4.0,
+       false
+      ],
+      [
+       "Girl with long dark violet hair in red jacket and pink skirt.",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with long dark violet hair in green jacket and pink skirt.",
+       76,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Person on the left wearing beige blazer",
+       27,
+       -2.5,
+       false
+      ],
+      [
+       "Person in red jacket and pink skirt",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Person in green jacket and pink skirt",
+       73,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "her not flagged",
+     "people": [
+      [
+       "girl with long dark violet hair, red jacket, pink skirt",
+       50,
+       5.0,
+       false
+      ],
+      [
+       "girl with long dark violet hair, green jacket, pink skirt",
+       73,
+       2.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "z/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy with blue hair wearing beige blazer, tie, grey plaid pants, white shirt, white shoes.",
+       26,
+       -4.0,
+       false
+      ],
+      [
+       "Girl with long purple hair in green jacket, pink skirt, black top.",
+       72,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer",
+       26,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair in green jacket",
+       72,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "boy in beige blazer",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "girl with purple hair",
+       72,
+       2.5,
+       false
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

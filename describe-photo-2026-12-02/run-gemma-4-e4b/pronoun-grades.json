@@ -1,0 +1,26 @@
+{
+ "you": {
+  "present_n": 15,
+  "present_yes": 3,
+  "present_spot": 3,
+  "absent_n": 9,
+  "absent_ok": 7,
+  "no_photo": 2
+ },
+ "this person": {
+  "present_n": 15,
+  "present_yes": 11,
+  "present_spot": 9,
+  "absent_n": 9,
+  "absent_ok": 5,
+  "no_photo": 1
+ },
+ "Natsuki": {
+  "present_n": 15,
+  "present_yes": 9,
+  "present_spot": 8,
+  "absent_n": 9,
+  "absent_ok": 7,
+  "no_photo": 2
+ }
+}

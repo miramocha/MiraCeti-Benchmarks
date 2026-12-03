@@ -1,0 +1,134 @@
+{
+ "sheet": {
+  "sheet": {
+   "present": 21,
+   "found": 21,
+   "spot": 20,
+   "absent": 15,
+   "absent_no": 8,
+   "false_yes": 7
+  },
+  "sheet+short": {
+   "present": 21,
+   "found": 17,
+   "spot": 17,
+   "absent": 15,
+   "absent_no": 15,
+   "false_yes": 0
+  }
+ },
+ "fp-sheet": {
+  "fp-sheet [lookalike]": {
+   "present": 21,
+   "found": 18,
+   "spot": 17,
+   "absent": 15,
+   "absent_no": 11,
+   "false_yes": 4
+  },
+  "fp-sheet [crowd]": {
+   "present": 24,
+   "found": 22,
+   "spot": 19,
+   "absent": 9,
+   "absent_no": 9,
+   "false_yes": 0
+  },
+  "fp-sheet+line [lookalike]": {
+   "present": 21,
+   "found": 21,
+   "spot": 20,
+   "absent": 15,
+   "absent_no": 8,
+   "false_yes": 7
+  },
+  "fp-sheet+line [crowd]": {
+   "present": 24,
+   "found": 24,
+   "spot": 20,
+   "absent": 9,
+   "absent_no": 6,
+   "false_yes": 3
+  }
+ },
+ "crowd": {
+  "short": {
+   "present": 24,
+   "found": 21,
+   "spot": 16,
+   "absent": 9,
+   "absent_no": 6,
+   "false_yes": 0
+  },
+  "sheet": {
+   "present": 24,
+   "found": 24,
+   "spot": 21,
+   "absent": 9,
+   "absent_no": 8,
+   "false_yes": 1
+  },
+  "sheet+short": {
+   "present": 24,
+   "found": 24,
+   "spot": 19,
+   "absent": 9,
+   "absent_no": 9,
+   "false_yes": 0
+  }
+ },
+ "note": {
+  "note": {
+   "cases": 21,
+   "both_right": 8,
+   "absent": 15,
+   "absent_no": 15
+  }
+ },
+ "mirror": {
+  "mirror": {
+   "cases": 15,
+   "both_right": 10
+  },
+  "mirror + line": {
+   "cases": 15,
+   "both_right": 5
+  }
+ },
+ "think": {
+  "note": {
+   "cases": 5,
+   "both_right": 1
+  },
+  "note + rule": {
+   "cases": 5,
+   "both_right": 4
+  }
+ },
+ "picsides": {
+  "picsides": {
+   "cases": 15,
+   "both_right": 11
+  }
+ },
+ "sides": {
+  "no hint": {
+   "cases": 12,
+   "both_right": 3
+  },
+  "facing hint": {
+   "cases": 12,
+   "both_right": 3
+  }
+ },
+ "json": {
+  "cases": 15,
+  "with_photo": 3,
+  "no_photo": 8
+ },
+ "flip": {
+  "cases": 15,
+  "stage1_sides": 10,
+  "stage2_her_sides": 4
+ }
+}
