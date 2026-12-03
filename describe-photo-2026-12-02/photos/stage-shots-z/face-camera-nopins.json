@@ -1,0 +1,14 @@
+{
+  "pose": "camera",
+  "yaw_deg": 0,
+  "her": {
+    "left": null,
+    "right": null,
+    "front": null,
+    "behind": null
+  },
+  "pins": [],
+  "width": 1280,
+  "height": 720,
+  "others": []
+}

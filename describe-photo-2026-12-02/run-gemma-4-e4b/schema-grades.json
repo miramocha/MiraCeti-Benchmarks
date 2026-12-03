@@ -1,0 +1,570 @@
+{
+ "grades": [
+  {
+   "name": "face-camera",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl in red jacket",
+     50,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with dark purple hair",
+     51,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl in red jacket and pink skirt",
+     51,
+     5.5,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with dark hair",
+     49,
+     5.5,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with dark purple hair",
+     48,
+     5.5,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with purple hair",
+     52,
+     5.5,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in suit jacket",
+     18,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with black hair",
+     45,
+     3.5,
+     0
+    ],
+    [
+     "Girl in pink dress",
+     72,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [
+    "orange cube: her left, want right"
+   ],
+   "scores": [
+    [
+     "Boy in blazer suit",
+     20,
+     -2.5,
+     50
+    ],
+    [
+     "Girl with black hair",
+     49,
+     3.5,
+     30
+    ],
+    [
+     "Girl with pink hair",
+     68,
+     0.0,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in suit coat",
+     18,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark hair",
+     45,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink hair",
+     69,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in blazer and slacks",
+     15,
+     -2.5,
+     0
+    ],
+    [
+     "Girl in red and black outfit",
+     47,
+     2.5,
+     0
+    ],
+    [
+     "Girl in pink outfit jumping",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [
+    "black torus: missing"
+   ],
+   "scores": [
+    [
+     "Boy in light blazer, black tie.",
+     15,
+     -2.5,
+     0
+    ],
+    [
+     "Person with dark purple hair.",
+     48,
+     3.0,
+     0
+    ],
+    [
+     "Girl in pink dress, bunny ears.",
+     73,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in blazer and pants",
+     18,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark hair and tail",
+     48,
+     3.5,
+     0
+    ],
+    [
+     "Girl with pink hair and ears",
+     69,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 1,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing",
+    "black torus: missing"
+   ],
+   "scores": [
+    [
+     "Girl with brown outfit",
+     15,
+     -3.0,
+     50
+    ],
+    [
+     "Boy in suit and tie",
+     29,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with black hair",
+     48,
+     3.5,
+     0
+    ],
+    [
+     "Girl in pink dress",
+     67,
+     0.0,
+     0
+    ],
+    [
+     "Girl in blue outfit",
+     83,
+     -3.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 2,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "Small character with brown hair",
+     15,
+     -3.5,
+     50
+    ],
+    [
+     "Boy in suit and tie",
+     28,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with dark hair and horns",
+     47,
+     4.0,
+     50
+    ],
+    [
+     "Girl with pink hair and ears",
+     65,
+     0.0,
+     10
+    ],
+    [
+     "Boy with light blue hair",
+     83,
+     -3.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 3,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Small anime character on left",
+     18,
+     -3.5,
+     0
+    ],
+    [
+     "Man in suit and tie",
+     32,
+     -2.0,
+     0
+    ],
+    [
+     "Girl with dark hair and red jacket",
+     47,
+     4.0,
+     0
+    ],
+    [
+     "Girl in pink dress jumping",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Girl in light blue outfit",
+     83,
+     -3.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 1,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Girl with brown outfit",
+     15,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in suit and tie",
+     32,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with pink outfit",
+     62,
+     0.0,
+     100
+    ],
+    [
+     "Girl with blue outfit",
+     85,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 2,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Small character in brown outfit",
+     15,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in blazer and tie",
+     32,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with pink hair and bunny ears",
+     63,
+     0.0,
+     0
+    ],
+    [
+     "Girl in blue outfit standing still",
+     84,
+     -3.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 3,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing"
+   ],
+   "scores": [
+    [
+     "Small anime character",
+     18,
+     -3.5,
+     0
+    ],
+    [
+     "Anime male character in suit",
+     32,
+     -2.0,
+     0
+    ],
+    [
+     "Anime girl with bunny ears",
+     65,
+     -2.0,
+     0
+    ],
+    [
+     "Anime girl in blue outfit",
+     81,
+     -3.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "no-her",
+   "seed": 1,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 2,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 3,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  }
+ ],
+ "totals": {
+  "JSON parses": [
+   21,
+   21
+  ],
+  "People counted right": [
+   21,
+   21
+  ],
+  "List order matches its own x": [
+   9,
+   21
+  ],
+  "Object found (shape, cone as pyramid allowed)": [
+   119,
+   126
+  ],
+  "Object color right (pink for magenta allowed)": [
+   119,
+   119
+  ],
+  "Object x within 10": [
+   116,
+   119
+  ],
+  "Object depth right": [
+   6,
+   119
+  ],
+  "Object her left/right (x, flip in code)": [
+   85,
+   86
+  ],
+  "Cone called a pyramid": [
+   21,
+   21
+  ],
+  "Her: person nearest renderer x is her": [
+   15,
+   15
+  ],
+  "Her: top feature score is her": [
+   13,
+   15
+  ],
+  "Her: top appearance_match is her": [
+   6,
+   15
+  ],
+  "Others: appearance_match below 70": [
+   15,
+   15
+  ],
+  "Absent: no feature score reaches threshold": [
+   6,
+   6
+  ],
+  "Absent: no appearance_match reaches 70": [
+   5,
+   6
+  ]
+ }
+}

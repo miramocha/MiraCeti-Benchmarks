@@ -1,0 +1,452 @@
+##### sheet | her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 1
+The photo contains one person standing in the center wearing a red jacket over a black top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, and they are standing in the **middle**.
+
+##### sheet | her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 2
+**Picture 2 Description:**
+There is one person standing in the center wearing a red jacket, black top, pink skirt, and black shoes.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2, and they stand in the **middle**.
+
+##### sheet | her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 3
+**Picture 2 Description:**
+
+*   There is one person standing in the center wearing a red jacket over a black top and pink pleated skirt.
+
+**Comparison:**
+
+Yes, the person from Picture 1 is in Picture 2, and they are in the **middle**.
+
+##### sheet | her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 1
+The single person in Picture 2 stands centered and wears a red jacket over a pink skirt with dark stockings and black shoes.
+
+Yes, the person from Picture 1 is in Picture 2; they are standing in the **middle**.
+
+##### sheet | her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 2
+**Description of Picture 2:**
+
+*   There is one person standing in the center wearing a red jacket over a pink/red outfit.
+
+**Comparison to Picture 1:**
+
+Yes, the person from Picture 1 is in Picture 2; they are in the **middle**.
+
+##### sheet | her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 3
+**Description of Picture 2:**
+
+*   There is one person standing in the middle wearing a red jacket over a pink/red outfit.
+
+**Comparison to Picture 1:**
+
+Yes, the person from Picture 1 is in Picture 2, and they are standing in the **middle**.
+
+##### sheet | her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 1
+The person on the left stands facing forward wearing a beige suit with a white shirt and black tie. The person on the right stands facing forward wearing a red jacket over a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing in the **right** position.
+
+##### sheet | her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 2
+ands wearing a light beige blazer, white shirt, tie, and gray pants.
+*   On the right, a female character stands wearing a red jacket over a black top and pink pleated skirt.
+
+**Comparison to Picture 1:**
+Yes, the person from Picture 1 is in Picture 2. The person matches the figure on the **right**.
+
+##### sheet | her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 3
+ left stands center-left wearing a light beige suit jacket, white shirt, black tie, and grey trousers.
+*   The person on the right stands center-right wearing a red cardigan over a black top and a pink skirt.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2, standing on the **right**.
+
+##### sheet | her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 1
+tie.
+*   The person in the middle stands and wears a red jacket over a patterned top and pink skirt.
+*   The person on the right stands and wears a green jacket over a patterned top and pink skirt.
+
+**Comparison:**
+
+Yes, the person from Picture 1 is in Picture 2. They are standing in the **middle**.
+
+##### sheet | her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 2
+son on the right stands facing slightly to the side and wears a green jacket over a patterned top and pink skirt.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2. The character matching the reference sheet (the girl with blue/purple hair and red jacket) is standing in the **middle**.
+
+##### sheet | her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 3
+ forward and wearing a red jacket over a patterned top and pink skirt.
+*   The person on the right stands facing slightly to the right and wearing a green jacket over a patterned top and pink skirt.
+
+**Comparison:**
+
+Yes, the person from Picture 1 is in Picture 2. They are located in the **middle**.
+
+##### sheet | her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 1
+jacket over a black top and pink skirt, the person in the middle wears a red jacket over a black top and pink skirt, and the person on the right wears a blue jacket over a black top and pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2; they are represented by the person in the **middle**.
+
+##### sheet | her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 2
+t stands facing toward the left side of the picture and wears a blue jacket over a black top and pink skirt.
+
+**Comparison to Picture 1:**
+Yes, the character from Picture 1 is represented in Picture 2. The character shown in **Picture 1 (red jacket)** appears in the **middle** position of Picture 2.
+
+##### sheet | her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 3
+g a red jacket over a black top and pink skirt.
+*   The person on the right stands facing slightly to the side wearing a blue jacket over a black top and pink skirt.
+
+**Comparison:**
+Yes, the person from Picture 1 is depicted in Picture 2. The character design matches across all three figures shown.
+
+##### sheet | her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 1
+The person on the left stands center-left wearing a beige suit with a tie. The person on the right stands center-right wearing a green jacket over a black top and pink skirt.
+
+The person from Picture 1 is in Picture 2, standing on the right side of the picture.
+
+##### sheet | her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 2
+ie.
+*   **Right Person:** Stands on the right, wearing a bright green jacket over a pink skirt.
+
+**Comparison to Picture 1:**
+The person from Picture 1 is **not** in Picture 2. (The character in Picture 1 has blue/purple hair and wears red; the characters in Picture 2 do not match this description).
+
+##### sheet | her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 3
+ring a light beige suit jacket, white shirt, black tie, and grey trousers.
+*   The person on the right stands center-right wearing a green open cardigan over a black top and pink skirt.
+
+**Comparison to Picture 1:**
+
+Yes, the person from Picture 1 is in Picture 2. They are standing on the **right**.
+
+##### sheet | her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 1
+p and pink skirt. The person on the right stands facing forward wearing a blue jacket over a black top and pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2. They are positioned in the **right** side of Picture 2 (if considering the reference sheet's red outfit as the match for the image).
+
+##### sheet | her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 2
+e left stands facing forward and wears a green jacket over a black top and pink skirt.
+*   The person on the right stands facing forward and wears a blue jacket over a black top and pink skirt.
+
+**Comparison to Picture 1:**
+
+*   The person from Picture 1 (who is wearing red) is **not** in Picture 2.
+
+##### sheet | her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 3
+son from picture 1 is in picture 2. The character shown in **Picture 1 (red jacket)** appears to be represented by the character on the **right side** of Picture 2, assuming the blue jacket in Picture 2's right figure is an alternate color or simply a different instance of the same character design.
+
+##### sheet | her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 1
+left stands facing forward wearing a red jacket over a black top and pink skirt. The person on the right stands facing slightly to the right wearing a red jacket over a white top and pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2. They are standing in the **left** position of Picture 2.
+
+##### sheet | her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 2
+In Picture 2, there are no visible people to describe.
+
+Therefore, it is impossible to determine if the person from Picture 1 is in Picture 2.
+
+##### sheet | her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 3
+In Picture 2, there are no visible people to describe.
+
+Therefore, it is impossible to determine if the person from Picture 1 is in Picture 2.
+
+##### sheet | him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 1
+ on the left stands facing forward and wears a light beige blazer, white shirt, black tie, and grey pants.
+* The person on the right stands facing forward and wears a bright green jacket, a dark top, and a pink skirt with black shoes.
+
+The person from Picture 1 is in Picture 2, standing on the left.
+
+##### sheet | him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 2
+hite shirt and dark tie with gray pants.
+*   The person on the right stands facing forward and wears a bright green jacket over a black top and pink skirt, with dark stockings and shoes.
+
+**Comparison to Picture 1:**
+
+Yes, the person from Picture 1 is in Picture 2; they are standing on the **left**.
+
+##### sheet | him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 3
+on:** Stands on the left and wears a beige blazer over a white shirt and dark tie.
+*   **Right Person:** Stands on the right and wears a bright green jacket over a black top and pink skirt.
+
+**Comparison to Picture 1:**
+
+Yes, the person from Picture 1 is in Picture 2. He is standing on the **left**.
+
+##### sheet | him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 1
+ female standing who wears a red jacket over a black top and pink skirt.
+*   **Right:** A female standing who wears a green jacket over a black top and pink skirt.
+
+**Presence of Person from Picture 1 in Picture 2:**
+
+Yes, the person from Picture 1 is in Picture 2; they are standing on the **left**.
+
+##### sheet | him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 2
+jacket over a patterned top and pink skirt, with black shoes.
+*   The person on the right stands facing forward and wears a green jacket over a patterned top and pink skirt, with black shoes.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2. They are standing in the **left** position.
+
+##### sheet | him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 3
+s center wearing a red jacket over a black top and pink skirt with black shoes.
+*   The person on the right stands center-right wearing a green jacket over a black top and pink skirt with black shoes.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2. They are standing on the **left**.
+
+##### sheet | him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 1
+In Picture 2, there is one person standing in the center wearing a red jacket over a black top and a pink skirt.
+
+The person from Picture 1 is not in Picture 2.
+
+##### sheet | him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 2
+Here is the description based on your request:
+
+**Picture 2 Description:**
+There is one person standing in the center wearing a red jacket over a black top and a pink pleated skirt.
+
+**Comparison:**
+The person from Picture 1 is **not** in Picture 2.
+
+##### sheet | him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 3
+Here are the descriptions based on your request:
+
+**Picture 2 Description:**
+The person stands in the center of the image and is wearing a red jacket over a black top and pink skirt.
+
+**Comparison to Picture 1:**
+No, the person from Picture 1 is not in Picture 2.
+
+##### sheet | him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 1
+irt.
+*   The person in the middle stands facing forward and wears a red jacket over a black top and pink skirt.
+*   The person on the right stands facing forward and wears a blue jacket over a black top and pink skirt.
+
+**Comparison to Picture 1:**
+
+No, the person from Picture 1 is not in Picture 2.
+
+##### sheet | him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 2
+d pink skirt.
+*   The person in the middle is standing and wearing a red jacket over a black top and pink skirt.
+*   The person on the right is standing and wearing a blue jacket over a black top and pink skirt.
+
+**Comparison:**
+No, the person from Picture 1 (the male character) is not in Picture 2.
+
+##### sheet | him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 3
+stands wearing a green jacket over a top and pink skirt.
+*   The person in the middle stands wearing a red jacket over a top and pink skirt.
+*   The person on the right stands wearing a blue jacket over a top and pink skirt.
+
+**Picture 1 Presence:**
+No, the person from Picture 1 is not in Picture 2.
+
+##### sheet+short | her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 1
+Here is the analysis based on the pictures provided:
+
+**Description of Picture 2:**
+*   There is one person standing in the middle wearing a red jacket over a black top and a pink skirt.
+
+**Comparison to Picture 1:**
+Yes, the person from picture 1 is in picture 2. They are in the **middle**.
+
+##### sheet+short | her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 2
+There is one person in Picture 2: She stands in the center of the picture wearing a red jacket over a black top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, and she stands in the middle.
+
+##### sheet+short | her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 3
+There is one person in Picture 2: She stands in the center wearing a red open jacket over a black top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing in the middle.
+
+##### sheet+short | her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 1
+Based on the images provided:
+
+**Picture 2 Description:**
+There is one person standing in the center of the picture, wearing a red jacket and a dark skirt.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2. They are standing in the **middle**.
+
+##### sheet+short | her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 2
+There is one person in Picture 2: She is standing alone in the center of the picture, wearing a red jacket and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, and she stands in the middle.
+
+##### sheet+short | her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 3
+There is one person in Picture 2: She stands in the center of the picture and wears a red jacket over her body.
+
+Yes, the person from Picture 1 is in Picture 2; she is standing in the middle.
+
+##### sheet+short | her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 1
+2, the person on the left is a boy wearing a light brown blazer, white shirt, black tie, and gray pants. The person on the right is a girl with long dark purple hair, wearing an open red jacket over a black top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing on the right.
+
+##### sheet+short | her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 2
+In Picture 2, the person on the left is a boy wearing a beige blazer, white shirt, black tie, and grey pants. The person on the right is a girl wearing a red open jacket over what appears to be a dark top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing on the right.
+
+##### sheet+short | her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 3
+erson on the left is a boy wearing a light beige suit jacket, white shirt, black tie, and gray trousers. The person on the right is a girl with long dark violet hair, wearing an open red jacket over a black top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing on the right.
+
+##### sheet+short | her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 1
+l standing, wearing an open red jacket over a black top and a pink skirt.
+*   **Right:** A girl standing, wearing a green jacket over a black top and a pink skirt.
+
+**Presence of Person from Picture 1 in Picture 2:**
+
+Yes, the person from Picture 1 is in Picture 2. She is standing in the **middle**.
+
+##### sheet+short | her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 2
+, white shirt, and grey pants. The person in the middle is a girl with long dark hair wearing a red jacket and pink skirt. The person on the right is a girl with long purple hair wearing a green jacket and pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, and she stands in the **middle**.
+
+##### sheet+short | her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 3
+rson in the middle is a girl with dark purple hair wearing a red open jacket over a top and a pink skirt. The person on the right is a girl with dark purple hair wearing a green open jacket over a top and a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2; they are standing in the middle.
+
+##### sheet+short | her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 1
+ this format:
+
+**Picture 2 Description:**
+*   [Description of person on the left]
+*   [Description of person in the middle]
+*   [Description of person on the right]
+
+**Comparison to Picture 1:**
+The person from picture 1 is [Yes/No] in picture 2. If yes, they are standing in the [left/middle/right].
+
+##### sheet+short | her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 2
+ears a red jacket over what appears to be a light-colored top and a pink skirt.
+*   The person on the right stands facing forward and wears a blue jacket over a black top and a pink skirt.
+
+**Picture 1 Comparison:**
+Yes, the person from Picture 1 is in Picture 2. They are standing in the **middle**.
+
+##### sheet+short | her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 3
+**Middle Person:** Stands in the middle and wears a red jacket over a black top and a pink skirt.
+*   **Right Person:** Stands on the right and wears a blue jacket over a black top and a pink skirt.
+
+**Comparison:**
+Yes, the person from Picture 1 is in Picture 2. They are standing in the **middle**.
+
+##### sheet+short | her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 1
+nding on the right wearing a green jacket over a top and a pink skirt.
+
+**Presence of Person from Picture 1:**
+
+The person from Picture 1 is **not** in Picture 2. (Picture 1 depicts a girl with long dark violet hair, an open red jacket, and a pink skirt; the female in Picture 2 has green outerwear.)
+
+##### sheet+short | her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 2
+In Picture 2, the person on the left is a boy wearing a beige blazer, white shirt, black tie, and grey pants. The person on the right is a girl with purple hair wearing a green open jacket over a black top and pink skirt.
+
+The person from Picture 1 is not in Picture 2.
+
+##### sheet+short | her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 3
+In Picture 2, the person on the left is a boy wearing a light beige suit jacket, white shirt, black tie, and gray trousers. The person on the right is a girl wearing a green jacket, a patterned top, and a pink skirt.
+
+The person from Picture 1 is not in Picture 2.
+
+##### sheet+short | her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 1
+ a black top and a pink skirt.
+*   On the right, there is another girl standing wearing a blue jacket over a black top and a pink skirt.
+
+**Comparison to Picture 1:**
+The person from Picture 1 (girl with long dark violet hair, in an open red jacket and a pink skirt) **is not** depicted in Picture 2.
+
+##### sheet+short | her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 2
+owever, if we assume the *style* (long dark hair, skirt, open jacket) is the key identifier, both figures match the style.)
+
+**Revisiting the prompt:** The question asks if the person from Picture 1 (Red Jacket/Pink Skirt) is in Picture 2. Since no character wears a red jacket, the answer is **No**.
+
+##### sheet+short | her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 3
+et and pink skirt** combination shown in Picture 1, that exact outfit does not appear in Picture 2. However, if we are looking for *a* representation of the character from Picture 1: The girl on the right side of Picture 2 (wearing blue) is a depiction of the same style of character as in Picture 1.
+
+##### sheet+short | her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 1
+Based on the images provided:
+
+**Picture 2 Description:**
+There are no people visible in Picture 2.
+
+**Comparison to Picture 1:**
+The person from Picture 1 is **not** in Picture 2 because there are no people present in Picture 2.
+
+##### sheet+short | her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 2
+There are no people visible in Picture 2. Therefore, I cannot describe them or determine if the person from Picture 1 is present.
+
+##### sheet+short | her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 3
+There are no people visible in Picture 2. Therefore, I cannot describe anyone or say if the person from Picture 1 is present.
+
+##### sheet+short | him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 1
+On the left, there is an anime-style character wearing a green jacket over a pink skirt.
+*   On the right, there is another anime-style character wearing a green jacket over a pink skirt.
+
+**Comparison to Picture 1:**
+Yes, the person from Picture 1 is in Picture 2. They are standing on the **left**.
+
+##### sheet+short | him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 2
+In Picture 2, there are two people: On the left, a male character with blue hair wearing a beige blazer and grey trousers. On the right, a female character with long purple hair wearing a green jacket over a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing on the left.
+
+##### sheet+short | him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 3
+In Picture 2, there are two people: on the left is a boy with purple hair wearing a green jacket over a pink skirt; and on the right is a girl with blue hair wearing a green jacket over a pink skirt.
+
+Yes, the person from Picture 1 is in Picture 2, standing on the left.
+
+##### sheet+short | him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 1
+ription of Person in Picture 2:**
+
+*   **Left:** A girl standing who wears a red jacket over a patterned top and pink skirt.
+*   **Middle:** A girl standing who wears a green jacket over a patterned top and pink skirt.
+
+**Comparison to Picture 1:**
+
+The person from picture 1 is **not** in picture 2.
+
+##### sheet+short | him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 2
+In Picture 2, there are three people:
+*   On the left, a girl standing wearing a red jacket over a black top and pink skirt.
+*   In the middle, a girl standing wearing a green jacket over a black top and pink skirt.
+*   There is no person on the right.
+
+The person from Picture 1 is not in Picture 2.
+
+##### sheet+short | him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 3
+In Picture 2, there are three people: on the left, a female character wearing a red jacket over a black top and pink skirt; in the middle, a female character wearing a green jacket over a black top and pink skirt; and on the right, no one.
+
+The person from picture 1 is not in picture 2.
+
+##### sheet+short | him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 1
+There are no people in Picture 2 to describe. The character from Picture 1 is not in Picture 2.
+
+##### sheet+short | him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 2
+There are no people in Picture 2 to describe. The character from Picture 1 is not in Picture 2.
+
+##### sheet+short | him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 3
+There is one person in Picture 2: a character standing in the center wearing a red jacket over a black top and a pink skirt.
+
+No, the person from Picture 1 is not in Picture 2.
+
+##### sheet+short | him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 1
+In Picture 2, there are three figures: on the left, a girl wearing a green jacket over a pink skirt; in the middle, a girl wearing a red jacket over a pink skirt; and on the right, a girl wearing a blue jacket over a pink skirt.
+
+No, the person from Picture 1 is not in Picture 2.
+
+##### sheet+short | him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 2
+There are no people visible in Picture 2 to describe. Therefore, I cannot tell you whether the person from Picture 1 is in Picture 2 or where they stand.
+
+##### sheet+short | him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 3
+There are no people visible in Picture 2 to describe. Therefore, I cannot tell whether the person from Picture 1 is in Picture 2 or where they stand.
+

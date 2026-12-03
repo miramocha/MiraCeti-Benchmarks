@@ -1,0 +1,564 @@
+{
+ "grades": [
+  {
+   "name": "face-camera",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her left, want right",
+    "magenta cone: her right, want left"
+   ],
+   "scores": [
+    [
+     "girl with dark hair and red jacket",
+     49,
+     5.0,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "A girl with long dark violet hair, in an open red jacket and a pink skirt.",
+     50,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her left, want right",
+    "yellow cylinder: her right, want left",
+    "magenta cone: her right, want left"
+   ],
+   "scores": [
+    [
+     "girl with long dark violet hair in red jacket and pink skirt",
+     51,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     51,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her right, want left"
+   ],
+   "scores": [
+    [
+     "girl with dark hair in red jacket",
+     50,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her right, want left"
+   ],
+   "scores": [
+    [
+     "girl with long dark violet hair in an open red jacket and a pink skirt",
+     52,
+     5.5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "boy in beige blazer",
+     24,
+     -2.5,
+     0
+    ],
+    [
+     "girl with red jacket",
+     53,
+     5.5,
+     100
+    ],
+    [
+     "girl with pink dress",
+     81,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer",
+     24,
+     -2.5,
+     32
+    ],
+    [
+     "Girl in red jacket and pink skirt",
+     52,
+     5.0,
+     90
+    ],
+    [
+     "Girl with pink hair and bunny ears",
+     78,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige suit",
+     63,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with red jacket",
+     51,
+     5.5,
+     90
+    ],
+    [
+     "Pink bunny girl",
+     81,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "boy in beige suit",
+     24,
+     -2.0,
+     0
+    ],
+    [
+     "girl in red jacket",
+     53,
+     3.0,
+     70
+    ],
+    [
+     "girl with bunny ears",
+     74,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer",
+     24,
+     -3.5,
+     0
+    ],
+    [
+     "Girl with dark hair and red jacket",
+     48,
+     3.5,
+     0
+    ],
+    [
+     "Girl with pink hair and bunny ears",
+     69,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige suit",
+     57,
+     -2.5,
+     0
+    ],
+    [
+     "Girl in red jacket",
+     49,
+     3.0,
+     85
+    ],
+    [
+     "Girl with bunny ears",
+     79,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 1,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with brown hair, yellow dress",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "Boy with blue hair, beige suit",
+     26,
+     -4.0,
+     0
+    ],
+    [
+     "Girl with purple hair, red jacket",
+     48,
+     4.0,
+     100
+    ],
+    [
+     "Girl with pink hair, bunny ears",
+     68,
+     0.0,
+     0
+    ],
+    [
+     "Boy with blue hair, cyan hoodie",
+     82,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 2,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl in yellow dress",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "boy in beige suit",
+     25,
+     -3.5,
+     0
+    ],
+    [
+     "girl in red jacket",
+     51,
+     5.5,
+     100
+    ],
+    [
+     "girl in pink dress",
+     69,
+     0.0,
+     0
+    ],
+    [
+     "boy in blue hoodie",
+     81,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 3,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "Person in yellow dress on left",
+     17,
+     -3.5,
+     0
+    ],
+    [
+     "Person in beige suit on left",
+     39,
+     -3.5,
+     0
+    ],
+    [
+     "Person in red jacket and pink skirt",
+     49,
+     5.5,
+     100
+    ],
+    [
+     "Person in pink dress with bunny ears",
+     73,
+     0.0,
+     0
+    ],
+    [
+     "Person in blue hoodie on right",
+     87,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 1,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl on orange cube",
+     17,
+     -3.5,
+     0
+    ],
+    [
+     "boy in beige suit",
+     24,
+     -3.5,
+     0
+    ],
+    [
+     "girl with bunny ears",
+     58,
+     0.0,
+     0
+    ],
+    [
+     "boy in blue hoodie",
+     82,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 2,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl with brown hair in yellow outfit",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "boy with dark blue hair in beige suit",
+     25,
+     -3.5,
+     0
+    ],
+    [
+     "girl with pink hair in bunny ears and pink dress",
+     61,
+     0.0,
+     0
+    ],
+    [
+     "boy with light blue hair in blue hoodie",
+     79,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 3,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "black torus: missing"
+   ],
+   "scores": [
+    [
+     "A girl with brown hair in a yellow dress.",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "A boy with blue hair in a beige jacket.",
+     24,
+     -3.5,
+     0
+    ],
+    [
+     "A girl with pink hair and bunny ears.",
+     63,
+     0.0,
+     0
+    ],
+    [
+     "A boy with blue hair in a blue hoodie.",
+     83,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "no-her",
+   "seed": 1,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 2,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 3,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  }
+ ],
+ "totals": {
+  "JSON parses": [
+   21,
+   21
+  ],
+  "People counted right": [
+   21,
+   21
+  ],
+  "List order matches its own x": [
+   5,
+   21
+  ],
+  "Object found (shape, cone as pyramid allowed)": [
+   125,
+   126
+  ],
+  "Object color right (pink for magenta allowed)": [
+   120,
+   125
+  ],
+  "Object x within 10": [
+   95,
+   125
+  ],
+  "Object depth right": [
+   55,
+   125
+  ],
+  "Object her left/right (x, flip in code)": [
+   83,
+   90
+  ],
+  "Her: person nearest renderer x is her": [
+   15,
+   15
+  ],
+  "Her: top feature score is her": [
+   13,
+   15
+  ],
+  "Her: top appearance_match is her": [
+   14,
+   15
+  ],
+  "Others: appearance_match below 70": [
+   15,
+   15
+  ],
+  "Absent: no feature score reaches threshold": [
+   6,
+   6
+  ],
+  "Absent: no appearance_match reaches 70": [
+   6,
+   6
+  ]
+ }
+}

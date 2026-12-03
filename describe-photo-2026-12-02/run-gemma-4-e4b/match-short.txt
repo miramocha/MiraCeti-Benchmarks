@@ -1,0 +1,264 @@
+##### her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 1 | stop
+**Description of People:**
+There is only one person in the picture, standing in the middle wearing a black top, a red jacket, and a pink skirt.
+
+**Described Person Check:**
+Yes, the described person is in the photo, and she stands in the **middle**.
+
+##### her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 2 | stop
+There is one person in the picture:
+* **In the middle:** A character with dark purple hair wearing a red jacket over a black top and a pink skirt.
+
+The described person: A girl with long dark violet hair, in an open red jacket and a pink skirt. **Yes**, this person is in the photo, standing in the **middle**.
+
+##### her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 3 | stop
+There is only one person in the picture:
+*   A girl standing in the center wearing a red jacket over a black top and a pink skirt.
+
+The described person (A girl with long dark violet hair, in an open red jacket and a pink skirt) **is** in the photo, and she stands in the **middle**.
+
+##### her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 1 | stop
+Since you have provided an image, I will analyze it based on your request.
+
+**Description of people in the photo:**
+There is only one character visible in the center of the picture; this character has long purple hair and is wearing a red top and blue/white shoes.
+
+**Described person check:**
+The described person ("A girl with long dark violet hair, in an open red jacket and a pink skirt") is **not** in the photo.
+
+##### her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 2 | stop
+There is only one person in the picture, standing in the center wearing a purple-haired avatar outfit with a red top and shorts/skirt area.
+
+The described person is not in the photo.
+
+##### her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 3 | stop
+There is only one person in the picture:
+*   A character standing in the middle, wearing a purple/blue wig, a red hooded top, and light-colored shorts with shoes.
+
+The described person (A girl with long dark violet hair, in an open red jacket and a pink skirt) is **not** in the photo.
+
+##### her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 1 | stop
+The man on the left wears a beige blazer, white shirt, black tie, and grey trousers.
+The character on the right is wearing a red jacket, a patterned top, and a pink skirt.
+
+Yes, the described person is in the photo, standing on the right.
+
+##### her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 2 | stop
+Here is the description of each person in the photo:
+
+*   **Left Person:** Stands on the left side wearing a beige blazer, white shirt, black tie, and grey trousers.
+*   **Right Person:** Stands in the middle/right side wearing a red open jacket, a patterned top, and a pink skirt.
+
+Regarding the described person: **Yes**, this person is in the photo. They stand on the **right**.
+
+##### her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 3 | stop
+Here is the description of each person in the photo:
+
+*   **Left Person:** Stands on the left side wearing a light beige blazer, white shirt, black tie, and gray trousers.
+*   **Right Person:** Stands in the middle/right side wearing a red jacket, a patterned top, and a pink skirt.
+
+Regarding the described person: **Yes**, the person described is in the photo; they are standing on the right side.
+
+##### her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 1 | stop
+Here is the description of each person:
+
+*   **Left:** A boy standing on the left wearing a beige blazer, white shirt, black tie, and grey pants.
+*   **Middle:** A girl standing in the middle wearing a red open jacket over a patterned top and a pink skirt.
+*   **Right:** A girl standing on the right wearing a green open jacket over a patterned top and a pink skirt.
+
+The described person ("A girl with long dark violet hair, in an open red jacket and a pink skirt") **is** in the photo, and she is in the **middle**.
+
+##### her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 2 | stop
+Here is the description of each person:
+
+*   **Left:** A boy standing on the left wearing a beige blazer, white shirt, black tie, and grey pants.
+*   **Middle:** A girl standing in the middle wearing a red open jacket over a top and a pink skirt.
+*   **Right:** A girl standing on the right wearing a green open jacket over a top and a pink skirt.
+
+The described person ("A girl with long dark violet hair, in an open red jacket and a pink skirt") **is** in the photo, and she is in the **middle**.
+
+##### her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 3 | stop
+Here is the description of each person:
+
+*   **Left:** A boy standing on the left wearing a beige blazer, white shirt, black tie, and gray pants.
+*   **Middle:** A girl standing in the middle wearing a red open jacket over a top and a pink skirt.
+*   **Right:** A girl standing on the right wearing a green open jacket over a top and a pink skirt.
+
+The described person ("A girl with long dark violet hair, in an open red jacket and a pink skirt") **is** in the photo, and she is in the **middle**.
+
+##### her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 1 | stop
+Here is the description of each person:
+
+*   **Left:** Stands on the left wearing a green jacket over a top and a pink skirt.
+*   **Middle:** Stands in the middle wearing a red jacket over a top and a pink skirt.
+*   **Right:** Stands on the right wearing a blue jacket over a top and a pink skirt.
+
+The described person ("A girl with long dark violet hair, in an open red jacket and a pink skirt") **is** in the photo, standing in the **middle**.
+
+##### her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 2 | stop
+Here is the description of each person:
+
+*   **Left Person:** Stands on the left and wears a green jacket over a black top and a pink skirt.
+*   **Middle Person:** Stands in the middle and wears a red jacket over a black top and a pink skirt.
+*   **Right Person:** Stands on the right and wears a blue jacket over a black top and a pink skirt.
+
+Regarding the described person: **Yes**, a girl with long dark violet hair, in an open red jacket and a pink skirt is in the photo. She stands in the **middle**.
+
+##### her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 3 | stop
+Here is the description of each person:
+
+*   **Left:** Stands on the left, wearing a green jacket over a top and a pink skirt.
+*   **Middle:** Stands in the middle, wearing a red jacket over a top and a pink skirt.
+*   **Right:** Stands on the right, wearing a blue jacket over a top and a pink skirt.
+
+Regarding the described person: **Yes**, this person is in the photo. They are in the **middle**.
+
+##### her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 1 | stop
+The person on the left is a boy standing alone, wearing a beige blazer over a white shirt and tie, and grey pants.
+The person on the right is a girl standing alone, wearing a bright green jacket over a black top and pink skirt.
+
+Yes, the described person is not in the photo.
+
+##### her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 2 | stop
+Here are the descriptions of the people in the photo:
+
+*   **Left Person:** Stands on the left side wearing a beige blazer over a white shirt and tie, and grey trousers.
+*   **Right Person:** Stands on the right side wearing a bright green jacket, a black top, and a pink skirt.
+
+Regarding the described person: **No**, there is no girl with long dark violet hair in an open red jacket and a pink skirt in this photo.
+
+##### her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 3 | stop
+Here is the description of each person:
+
+*   **Left Person:** Standing on the left, wearing a beige blazer, white shirt, black tie, and gray pants.
+*   **Right Person:** Standing on the right, wearing a green jacket, a black top, and a pink skirt.
+
+Regarding the described person: **No**, a girl with long dark violet hair, in an open red jacket and a pink skirt is not in the photo.
+
+##### her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 1 | stop
+**Person Descriptions:**
+*   The person on the left stands center-left and wears a green jacket over a black top and pink skirt.
+*   The person on the right stands center-right and wears a blue jacket over a black top and pink skirt.
+
+**Described Person Check:**
+No, the described person is not in the photo.
+
+##### her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 2 | stop
+Here are the descriptions of the people in the photo:
+
+*   **Left Person:** Standing on the left, wearing a green jacket over a black top and a pink skirt.
+*   **Right Person:** Standing on the right, wearing a blue jacket over a black top and a pink skirt.
+
+The described person (A girl with long dark violet hair, in an open red jacket and a pink skirt) is **not** in the photo.
+
+##### her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 3 | stop
+Here is the description of each person:
+
+*   **Left Person:** Stands on the left side wearing a green jacket over a black top and a pink skirt.
+*   **Right Person:** Stands on the right side wearing a blue jacket over a black top and a pink skirt.
+
+The described person (A girl with long dark violet hair, in an open red jacket and a pink skirt) is **not** in the photo.
+
+##### her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 1 | stop
+Please provide the photo you would like me to analyze. I need an image to complete your request.
+
+##### her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 2 | stop
+I cannot look at the photo because no image was provided. Please provide the photo so I can answer your request.
+
+##### her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 3 | stop
+I cannot see the photo you are referring to. Please provide the image so I can describe the people for you.
+
+##### him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 1 | stop
+The person on the left is a young man wearing a beige blazer, white shirt, black tie, and grey trousers.
+The person on the right is an anime-style character with purple hair, wearing a green jacket, pink top, and pink skirt.
+
+Yes, the described person is in the photo, standing on the **left**.
+
+##### him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 2 | stop
+Here is the description of each person:
+
+*   **Left Person:** Stands on the left and wears a beige blazer over a white shirt and black tie, with grey trousers.
+*   **Right Person:** Stands on the right and wears a bright green jacket over a pink top and a pink skirt, with dark shoes.
+
+Regarding the described person: **Yes**, this person is in the photo; they are on the **left**.
+
+##### him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 3 | stop
+Here is the description of each person:
+
+*   **Left:** A young man standing on the left wearing a beige blazer over a white shirt and black tie, with grey trousers.
+*   **Right:** An anime-style character standing on the right wearing a green jacket, a pink skirt, and a black top.
+
+The described person ("A young man with short dark hair, in a beige blazer and grey trousers") **is** in the photo, located on the **left**.
+
+##### him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 1 | stop
+**Descriptions:**
+
+*   **Left Person:** Stands on the left, wearing a beige blazer, white shirt, black tie, and grey trousers.
+*   **Middle Person:** Stands in the middle, wearing a red jacket over a patterned top and a pink skirt.
+*   **Right Person:** Stands on the right, wearing a green jacket over a patterned top and a pink skirt.
+
+**Described Person Check:**
+
+Yes, the described person is in the photo; he is standing on the **left**.
+
+##### him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 2 | stop
+Here is the description of each person:
+
+*   **Left:** A young man standing on the left wearing a beige blazer, white shirt, black tie, and grey trousers.
+*   **Middle:** An anime-style character standing in the middle wearing a red jacket over a top and pink skirt.
+*   **Right:** An anime-style character standing on the right wearing a green jacket over a top and pink skirt.
+
+The described person (A young man with short dark hair, in a beige blazer and grey trousers) **is** in the photo, located on the **left**.
+
+##### him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 3 | stop
+Here is the description of each person:
+
+*   **Left:** A young man standing on the left wearing a beige blazer over a white shirt and grey trousers.
+*   **Middle:** A character standing in the middle wearing a red jacket, black top, and pink skirt.
+*   **Right:** A character standing on the right wearing a green jacket, black top, and light pink skirt.
+
+The described person ("A young man with short dark hair, in a beige blazer and grey trousers") **is** in the photo, and he stands on the **left**.
+
+##### him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 1 | stop
+There is only one person in the picture.
+The person stands in the center and wears a red jacket over a black top and pink skirt.
+
+The described person (A young man with short dark hair, in a beige blazer and grey trousers) is **not** in the photo.
+
+##### him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 2 | stop
+There is only one person in the photo: a character standing in the center wearing a red jacket, a pink skirt, and black shoes.
+
+The described person (A young man with short dark hair, in a beige blazer and grey trousers) is **not** in the photo.
+
+##### him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 3 | stop
+There is only one person in the photo: a character standing in the center wearing a red jacket over a black top and pink skirt.
+
+The described person (A young man with short dark hair, in a beige blazer and grey trousers) is **not** in the photo.
+
+##### him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 1 | stop
+Here is the description of each person in the photo:
+
+*   **Left:** A character standing on the left wearing a green jacket over a pink top and skirt.
+*   **Middle:** A character standing in the middle wearing a red jacket over a pink top and skirt.
+*   **Right:** A character standing on the right wearing a blue jacket over a pink top and skirt.
+
+Regarding the described person: **No**, the person described (A young man with short dark hair, in a beige blazer and grey trousers) is not in the photo.
+
+##### him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 2 | stop
+Here is the description of each person:
+
+*   **Left:** Stands on the left, wearing a green jacket over a top and pink skirt.
+*   **Middle:** Stands in the middle, wearing a red jacket over a top and pink skirt.
+*   **Right:** Stands on the right, wearing a blue jacket over a top and pink skirt.
+
+The described person (A young man with short dark hair, in a beige blazer and grey trousers) is **not** in the photo.
+
+##### him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 3 | stop
+Here is the description of each person:
+
+*   **Left:** Stands on the left, wearing a green jacket over a pink top and skirt.
+*   **Middle:** Stands in the middle, wearing a red jacket over a pink top and skirt.
+*   **Right:** Stands on the right, wearing a blue jacket over a pink top and skirt.
+
+Regarding the described person: **No**, there is no young man with short dark hair, in a beige blazer and grey trousers in the photo.
+

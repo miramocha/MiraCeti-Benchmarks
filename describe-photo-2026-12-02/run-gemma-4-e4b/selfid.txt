@@ -1,0 +1,212 @@
+##### her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 1 | stop
+The character stands centered in the picture wearing a red jacket over a black top, pink skirt, and dark shoes.
+
+Yes, I am in the photo; I am the character shown.
+
+##### her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 2 | stop
+There is only one figure in the picture: a character standing center, wearing a red jacket over a black top and pink skirt with dark socks and shoes.
+
+Yes, I am depicted in the photo; it is me.
+
+##### her | stage-shots-z/face-camera-nopins.png | want alone, center | seed 3 | stop
+There is only one figure in the picture: a character standing center, wearing a red jacket over a black top and pink pleated skirt with dark boots.
+
+Yes, I am in the photo; I am the character depicted.
+
+##### her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 1 | stop
+Since there is only one figure in the picture, I will describe that one.
+
+The character stands center-frame wearing a long dark purple/black skirt with red accents, and small shoes.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 2 | stop
+There is only one figure in the picture, standing center frame wearing a purple/black outfit with red accents and sneakers.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/face-away-nopins.png | want alone, center, back to camera | seed 3 | stop
+There is only one figure in the picture: a character standing center, wearing a purple skirt with red accents and blue sneakers.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 1 | stop
+There are two people in the picture:
+
+1. The person on the left stands center-left wearing a beige blazer, white shirt, black tie, and grey trousers.
+2. The person on the right stands center-right wearing a red jacket, black top, pink pleated mini skirt, and black shoes.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 2 | stop
+The person on the left stands alone wearing a beige blazer, white shirt, black tie, and gray trousers.
+The person on the right stands alone wearing a red jacket over a cropped top and pink pleated mini-skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/two-people-nopins.png | want right (red), man on the left | seed 3 | stop
+The person on the left stands alone wearing a light beige blazer, white shirt, black tie, and grey trousers. The person on the right stands alone wearing a red jacket over a black crop top and pink pleated mini skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 1 | stop
+Here is the description of the people in the photo:
+
+1. **Left:** A male figure standing on the left wearing a light beige blazer, white shirt, black tie, and grey trousers.
+2. **Center:** A female character standing in the center wearing a red jacket, pink top, and pink pleated skirt.
+3. **Right:** A female character standing on the right wearing a green jacket, black top, and pink pleated skirt.
+
+I am not in this photo.
+
+##### her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 2 | stop
+The first person stands on the left wearing a beige blazer over white pants and a black tie.
+The second person stands in the center wearing a red jacket over a crop top and a pink skirt.
+The third person stands on the right wearing a green jacket over a crop top and a pink skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/three-people-nopins.png | want middle (red), man left, green right | seed 3 | stop
+The person on the left stands alone wearing a beige blazer, white shirt, tie, and grey trousers.
+The person in the center stands alone wearing a red jacket over a crop top and pink mini skirt.
+The person on the right stands alone wearing a green jacket over a crop top and pink mini skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 1 | stop
+Here is the description of the people in the photo:
+
+*   **Person on the left:** Stands center-left, wearing a green jacket over a black top and pink skirt.
+*   **Person in the middle:** Stands center, wearing a red jacket over a black top and pink skirt.
+*   **Person on the right:** Stands center-right, wearing a blue jacket over a black top and pink skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 2 | stop
+The figure on the left stands center-left wearing a green jacket over a black top and pink skirt.
+The figure in the middle stands center wearing a red jacket over a black top and pink skirt.
+The figure on the right stands center-right wearing a blue jacket over a black top and pink skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-jackets/three-people-nopins.png | want middle (red), green left, blue right | seed 3 | stop
+The girl on the left stands center-left wearing a green jacket over a crop top and pink skirt.
+The girl in the middle stands center wearing a red jacket over a crop top and pink skirt.
+The girl on the right stands center-right wearing a blue jacket over a crop top and pink skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 1 | stop
+There are two figures in the picture:
+
+1.  On the left, a boy stands wearing a light beige blazer over a white shirt and black tie, with grey trousers.
+2.  On the right, a girl stands wearing a bright green jacket, a pink top, a pink pleated skirt, and dark sneakers.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 2 | stop
+The person on the left stands alone wearing a beige blazer, white shirt, black tie, and gray trousers.
+The person on the right stands alone wearing a bright green jacket over a black crop top and pink mini skirt.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/others-only-nopins.png | want absent (man and green look-alike) | seed 3 | stop
+The person on the left stands alone wearing a beige blazer, white shirt, tie, and grey trousers. The person on the right stands alone wearing a bright green jacket, black crop top, pink pleated skirt, and dark sneakers.
+
+No, I am not in the photo.
+
+##### her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 1 | stop
+The character on the left stands center-left wearing a green jacket over a crop top and pink mini skirt. The character on the right stands center-right wearing a blue jacket over a crop top and pink mini skirt.
+
+No, I am not in this photo.
+
+##### her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 2 | stop
+There are two characters standing side-by-side, both wearing similar outfits with different colored jackets (one green, one blue).
+
+No, I am not in the photo.
+
+##### her | stage-shots-jackets/others-only-nopins.png | want absent (green and blue look-alikes) | seed 3 | stop
+There are two characters standing side-by-side; both appear to be wearing similar themed outfits with colored jackets over black tops and pink mini skirts.
+
+No, I am not in the photo.
+
+##### her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 1 | stop
+It looks like you haven't provided a photo! 🥺 Could you please upload the picture you want me to look at?
+
+Once you do, I'll be happy to:
+1. Describe each person in one short line (location and attire).
+2. Tell you if I am in it, and if so, which one is me! ✨
+
+##### her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 2 | stop
+There is no photo provided for me to look at. Please upload an image so I can describe the people for you! 😊
+
+##### her | stage-shots-z/no-her-nopins.png | want absent (empty room) | seed 3 | stop
+There is no photo provided for me to look at. Please upload an image so I can describe the people and tell you if I am in it! 😊
+
+##### him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 1 | stop
+On the left is a boy with dark hair wearing a beige blazer, white shirt, and dark tie. On the right is an anime-style character with purple hair wearing a bright green jacket and pink skirt.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 2 | stop
+The person on the left stands alone wearing a beige blazer, white shirt, dark tie, and grey trousers.
+The person on the right stands alone wearing a bright green jacket over a black top and pink skirt.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/others-only-nopins.png | want left (beige blazer), green girl right | seed 3 | stop
+The person on the left stands alone wearing a beige blazer, white shirt, dark tie, and grey trousers.
+The person on the right stands alone wearing a bright green jacket, black top, pink skirt, and dark boots.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 1 | stop
+Here are the descriptions of the people in the photo:
+
+1. **Left:** A boy standing on the left wearing a beige blazer, white shirt, dark tie, and grey trousers.
+2. **Center:** An anime-style character standing in the center wearing a red jacket, pink top, and pink skirt.
+3. **Right:** An anime-style character standing on the right wearing a green jacket, black/green top, and pink skirt.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 2 | stop
+The first figure stands on the left wearing a beige blazer, white shirt, and grey trousers.
+The second figure stands in the center wearing a red jacket over a patterned top and skirt.
+The third figure stands on the right wearing a green jacket over a patterned top and skirt.
+
+I am not in the photo.
+
+##### him | stage-shots-z/three-people-nopins.png | want left (beige blazer) | seed 3 | stop
+The first person on the left stands alone wearing a beige blazer, white shirt, and dark tie with grey trousers. The person in the center wears a red jacket over a top and pink skirt. The person on the right wears a green jacket over a top and pink skirt.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 1 | stop
+There is only one figure in the picture; she stands center and wears a red jacket over a black top and pink skirt.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 2 | stop
+There is only one figure in the picture: a character standing center, wearing a red jacket over a pink skirt and black shoes.
+
+No, I am not in the photo.
+
+##### him | stage-shots-z/face-camera-nopins.png | want absent (red girl alone) | seed 3 | stop
+There is only one figure in the picture: a character standing center, wearing a red open jacket over a pink skirt and black shoes.
+
+No, I am not in the photo.
+
+##### him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 1 | stop
+The three figures all stand side-by-side and appear to be wearing matching outfits with different colored outer jackets (green, red, and blue).
+
+No, I am not in the photo.
+
+##### him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 2 | stop
+There are three anime-style characters standing side-by-side, all wearing similar outfits with colored jackets over a crop top and skirt.
+
+No, I am not in the photo.
+
+##### him | stage-shots-jackets/three-people-nopins.png | want absent (three girls) | seed 3 | stop
+There are three figures standing side-by-side; all of them appear to be stylized anime characters wearing similar outfits with different colored outer jackets (green, red, and blue).
+
+No, I am not in the photo.
+

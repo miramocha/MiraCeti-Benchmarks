@@ -1,0 +1,71 @@
+{
+  "pose": "away",
+  "yaw_deg": 180,
+  "her": {
+    "left": null,
+    "right": null,
+    "front": null,
+    "behind": null
+  },
+  "pins": [],
+  "width": 1280,
+  "height": 720,
+  "her_image_x": 640,
+  "objects": [
+    {
+      "label": "orange cube",
+      "shape": "cube",
+      "color": "orange",
+      "her_side": "left",
+      "depth": "in front of her line",
+      "image_side": "left",
+      "image_x": 223
+    },
+    {
+      "label": "teal pyramid",
+      "shape": "pyramid",
+      "color": "teal",
+      "her_side": "behind",
+      "depth": "in front of her line",
+      "image_side": "left",
+      "image_x": 486
+    },
+    {
+      "label": "white sphere",
+      "shape": "sphere",
+      "color": "white",
+      "her_side": "front",
+      "depth": "behind her line",
+      "image_side": "left",
+      "image_x": 532
+    },
+    {
+      "label": "black torus",
+      "shape": "torus",
+      "color": "black",
+      "her_side": "front",
+      "depth": "behind her line",
+      "image_side": "right",
+      "image_x": 748
+    },
+    {
+      "label": "yellow cylinder",
+      "shape": "cylinder",
+      "color": "yellow",
+      "her_side": "behind",
+      "depth": "in front of her line",
+      "image_side": "right",
+      "image_x": 794
+    },
+    {
+      "label": "magenta cone",
+      "shape": "cone",
+      "color": "magenta",
+      "her_side": "right",
+      "depth": "in front of her line",
+      "image_side": "right",
+      "image_x": 1057
+    }
+  ],
+  "others": []
+}

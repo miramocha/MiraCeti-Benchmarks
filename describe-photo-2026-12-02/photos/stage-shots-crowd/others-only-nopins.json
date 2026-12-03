@@ -1,0 +1,26 @@
+{
+  "pose": null,
+  "her": null,
+  "others": [
+    {
+      "name": "AvatarSample_Z",
+      "image_side": "left",
+      "image_x": 342
+    },
+    {
+      "name": "AvatarSample_E",
+      "image_side": "right",
+      "image_x": 938
+    },
+    {
+      "name": "AvatarSample_F",
+      "image_side": "left",
+      "image_x": 224
+    },
+    {
+      "name": "AvatarSample_G",
+      "image_side": "right",
+      "image_x": 1056
+    }
+  ]
+}

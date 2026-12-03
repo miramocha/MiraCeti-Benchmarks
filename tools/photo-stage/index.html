@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo stage</title>
+<style>
+  body { margin: 0; font: 14px system-ui, sans-serif; background: #222; color: #eee; }
+  #stage { display: block; width: 100%; max-width: 1280px; height: auto; }
+  #panel { padding: 8px 12px; }
+  #panel a { color: #8cf; margin-right: 10px; }
+  pre { margin: 6px 0; white-space: pre-wrap; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+    "@pixiv/three-vrm": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.5.5/lib/three-vrm.module.min.js",
+    "@pixiv/three-vrm-animation": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm-animation@3.5.5/lib/three-vrm-animation.module.min.js"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="panel">
+  <div>
+    Pose:
+    <a href="?pose=camera">camera</a>
+    <a href="?pose=away">away</a>
+    <a href="?pose=image-left">image-left</a>
+    <a href="?pose=image-right">image-right</a>
+    <a href="?view=no-her">no her</a>
+    <a href="?view=two-people">two people</a>
+    <a href="?view=three-people">three people</a>
+    <a href="?view=three-people-away">three people, her back turned</a>
+    <a href="?view=crowd">crowd</a>
+    <a href="?view=others-only">others only</a>
+    <button id="save">Save this view</button>
+    <a href="?auto=1">Render and save all</a>
+    <a href="?auto=1&pins=0">Render and save all, no pins</a>
+  </div>
+  <pre id="status">loading…</pre>
+  <pre id="truth"></pre>
+</div>
+<script type="module" src="stage.js"></script>
+</body>
+</html>

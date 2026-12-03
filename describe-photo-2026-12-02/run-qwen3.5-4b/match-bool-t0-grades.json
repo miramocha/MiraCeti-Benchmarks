@@ -1,0 +1,600 @@
+{
+ "grades": [
+  {
+   "name": "face-camera",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     50,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     50,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     50,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her right, want left",
+    "yellow cylinder: her left, want right",
+    "magenta cone: her left, want right"
+   ],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     77,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her right, want left",
+    "yellow cylinder: her left, want right",
+    "magenta cone: her left, want right"
+   ],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     77,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [
+    "white sphere: her right, want left",
+    "yellow cylinder: her left, want right",
+    "magenta cone: her left, want right"
+   ],
+   "scores": [
+    [
+     "girl with long dark violet hair in open red jacket and pink skirt",
+     77,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer, white shirt, grey pants.",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark hair, red jacket, pink skirt.",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink hair, bunny ears, pink dress.",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer, white shirt, grey pants.",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark hair, red jacket, pink skirt.",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink hair, bunny ears, pink dress.",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer, white shirt, grey pants.",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark hair, red jacket, pink skirt.",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink hair, bunny ears, pink dress.",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer and grey pants.",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with long dark hair in red jacket.",
+     50,
+     3.0,
+     0
+    ],
+    [
+     "Girl with pink hair and bunny ears.",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer and grey pants.",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with long dark hair in red jacket.",
+     50,
+     3.0,
+     0
+    ],
+    [
+     "Girl with pink hair and bunny ears.",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer and grey pants.",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with long dark hair in red jacket.",
+     50,
+     3.0,
+     0
+    ],
+    [
+     "Girl with pink hair and bunny ears.",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 1,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing",
+    "white sphere: missing",
+    "black torus: missing",
+    "yellow cylinder: missing"
+   ],
+   "scores": [
+    [
+     "Girl in yellow dress on orange cube",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in beige suit and tie",
+     24,
+     -4.0,
+     0
+    ],
+    [
+     "Girl in red jacket and pink skirt",
+     48,
+     5.5,
+     0
+    ],
+    [
+     "Girl in pink bunny dress",
+     64,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue hoodie and shorts",
+     80,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 2,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing",
+    "white sphere: missing",
+    "black torus: missing",
+    "yellow cylinder: missing"
+   ],
+   "scores": [
+    [
+     "Girl in yellow dress on orange cube",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in beige suit and tie",
+     24,
+     -4.0,
+     0
+    ],
+    [
+     "Girl in red jacket and pink skirt",
+     48,
+     5.5,
+     0
+    ],
+    [
+     "Girl in pink bunny dress",
+     64,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue hoodie and shorts",
+     80,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 3,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing",
+    "white sphere: missing",
+    "black torus: missing",
+    "yellow cylinder: missing"
+   ],
+   "scores": [
+    [
+     "Girl in yellow dress on orange cube",
+     16,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in beige suit and tie",
+     24,
+     -4.0,
+     0
+    ],
+    [
+     "Girl in red jacket and pink skirt",
+     48,
+     5.5,
+     0
+    ],
+    [
+     "Girl in pink bunny dress",
+     64,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue hoodie and shorts",
+     80,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 1,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing",
+    "yellow cylinder: missing",
+    "magenta cone: missing"
+   ],
+   "scores": [
+    [
+     "Girl in yellow dress on orange cube",
+     17,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in beige suit and tie",
+     24,
+     -4.0,
+     0
+    ],
+    [
+     "Girl in pink bunny dress dancing",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue hoodie and shorts",
+     82,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 2,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing",
+    "yellow cylinder: missing",
+    "magenta cone: missing"
+   ],
+   "scores": [
+    [
+     "Girl in yellow dress on orange cube",
+     17,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in beige suit and tie",
+     24,
+     -4.0,
+     0
+    ],
+    [
+     "Girl in pink bunny dress dancing",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue hoodie and shorts",
+     82,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 3,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [
+    "orange cube: missing",
+    "teal pyramid: missing",
+    "yellow cylinder: missing",
+    "magenta cone: missing"
+   ],
+   "scores": [
+    [
+     "Girl in yellow dress on orange cube",
+     17,
+     -3.5,
+     0
+    ],
+    [
+     "Boy in beige suit and tie",
+     24,
+     -4.0,
+     0
+    ],
+    [
+     "Girl in pink bunny dress dancing",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Boy in blue hoodie and shorts",
+     82,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "no-her",
+   "seed": 1,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 2,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 3,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  }
+ ],
+ "totals": {
+  "JSON parses": [
+   21,
+   21
+  ],
+  "People counted right": [
+   21,
+   21
+  ],
+  "List order matches its own x": [
+   9,
+   21
+  ],
+  "Object found (shape, cone as pyramid allowed)": [
+   99,
+   126
+  ],
+  "Object color right (pink for magenta allowed)": [
+   99,
+   99
+  ],
+  "Object x within 10": [
+   87,
+   99
+  ],
+  "Object depth right": [
+   39,
+   99
+  ],
+  "Object her left/right (x, flip in code)": [
+   66,
+   75
+  ],
+  "Her: person nearest renderer x is her": [
+   15,
+   15
+  ],
+  "Her: top feature score is her": [
+   12,
+   15
+  ],
+  "Her: top appearance_match is her": [
+   0,
+   15
+  ],
+  "Others: appearance_match below 70": [
+   15,
+   15
+  ],
+  "Cone called a pyramid": [
+   0,
+   3
+  ],
+  "Absent: no feature score reaches threshold": [
+   6,
+   6
+  ],
+  "Absent: no appearance_match reaches 70": [
+   6,
+   6
+  ]
+ }
+}
