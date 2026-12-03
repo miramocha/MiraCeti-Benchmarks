@@ -41,6 +41,7 @@ Performance and accuracy experiments for the MiraCeti apps. One directory per ex
 | 2026-11-30 | [Invented speech tags](speech-tags-2026-11-30/README.md) | CetiMind | Accuracy | How often a chat reply invents a bracketed tag that is not on the persona's list, with clean vs tainted history. |
 | 2026-12-02 | [Move hold line narrating her](hold-act-narration-2026-12-02/README.md) | CetiMind | Accuracy | How often a move hold line narrates her in the third person, with the shipped note and a first-person note, on gemma-4-e4b (80 holds per arm). |
 | 2026-12-02 | [Her left in a photo she stands in (In Progress)](self-in-photo-2026-12-02/README.md) | CetiLens, CetiMind | Accuracy | Whether gemma-4-e4b names what is on her left or right in a photo she faces the camera in, and whether a note, a mark, a crop, or a mirrored photo fixes it (24 replies per arm). A room-model note and a mirrored photo work (24 and 23 of 24); notes, marks and crops don't. |
+| 2026-12-02 | [Speaking style: JSON schema vs goemotions](speaking-style-schema-2026-12-02/README.md) | CetiMind, MiraSpeak | Accuracy, speed | Whether the LLM can pick a line's speaking style through a style-first JSON schema instead of MiraSpeak's goemotions classifier (MiraCeti#93), on gemma-4-e4b and qwen3.5-4b. The schema's first sentence came 0.9 to 1.25 s later at the median, on 25 of 25 replies per model, against about 110 ms for the classifier. It picked `whisper` 20 times in 25 on both models. The classifier stays. |
 
 ## Setup notes
 

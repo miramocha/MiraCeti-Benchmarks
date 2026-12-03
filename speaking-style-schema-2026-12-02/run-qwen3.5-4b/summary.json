@@ -1,0 +1,82 @@
+{
+  "model": "qwen3.5-4b",
+  "temperature": 0.0,
+  "repeats": 5,
+  "thinking_budget": 256,
+  "note": "Schema versus plain latency is not the classifier latency check.",
+  "schema": {
+    "valid_json": 25,
+    "total": 25,
+    "misses": 0,
+    "miss_rate": 0.0,
+    "histogram": {
+      "whisper": 20,
+      "anger": 5
+    },
+    "spread_ok": true,
+    "timings": {
+      "total_ms": {
+        "median": 4191.2,
+        "p90": 4848.1,
+        "n": 25
+      },
+      "first_token_ms": {
+        "median": 91.9,
+        "p90": 121.8,
+        "n": 25
+      },
+      "first_text_ms": {
+        "median": 3295.3,
+        "p90": 3814.6,
+        "n": 25
+      },
+      "first_sentence_ms": {
+        "median": 4191.2,
+        "p90": 4848.1,
+        "n": 25
+      }
+    }
+  },
+  "plain": {
+    "ok": 25,
+    "total": 25,
+    "timings": {
+      "total_ms": {
+        "median": 3334.2,
+        "p90": 3558.9,
+        "n": 25
+      },
+      "first_token_ms": {
+        "median": 64.1,
+        "p90": 91.0,
+        "n": 25
+      },
+      "first_text_ms": {
+        "median": 3087.6,
+        "p90": 3200.6,
+        "n": 25
+      },
+      "first_sentence_ms": {
+        "median": 3187.3,
+        "p90": 3358.7,
+        "n": 25
+      }
+    }
+  },
+  "classifier": {
+    "skipped": false,
+    "model": "goemotions",
+    "n": 25,
+    "added_ms": {
+      "median": 112.7,
+      "p90": 136.4
+    },
+    "labels": {
+      "admiration": 5,
+      "disappointment": 5,
+      "remorse": 5,
+      "caring": 5,
+      "joy": 5
+    }
+  }
+}
