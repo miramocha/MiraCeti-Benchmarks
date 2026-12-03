@@ -9,7 +9,7 @@
 - **Date:** 2026-12-03.
 - **Chat model:** `google/gemma-4-e4b` (the chat profile in `settings.toml` that day), in LM Studio at `http://127.0.0.1:9977/v1` on an RTX 4070 (12 GB). Thinking off, temperature 0, K/V cache F16.
 - **Classifier:** CetiModel `intent` (the pinned DeBERTa xsmall zero-shot NLI model) on **CUDA**, after [CetiModel#7](https://github.com/miramocha/CetiModel/pull/7) merged (`main` at `658c6a9`). Its route is `POST 127.0.0.1:8010/v1/classify`, and each label is read as "The user wants to {label}". `goemotions` was loaded on CPU in the same process. Hartmann was not loaded.
-- **Harness:** CetiMind `bench/prompt_order/classifier_route_bench.py`. It is not committed yet; it sits on the working tree of `feat/speaking-styles`.
+- **Harness:** CetiMind `bench/prompt_order/classifier_route_bench.py`, on branch `bench/classifier-route` at commit `dc6c21c`. The run used the same script before one lint fix (binding the stop event in the load thread), which does not change behavior.
 - **Lines:** the 78 lines from `intent_bench.all_lines()` (39 English, 39 Japanese): the prompt-order cases, held-out cancel lines and near misses. They are hand-written bench lines, not real chat logs, and they carry no chat-intent labels (question, greeting, …). 3 repeats, with the arm order shuffled per line, giving 234 calls per arm.
 - **Tools:** `current_time`, `schedule_create`, `schedule_list`, `schedule_cancel`, `web_search`, `http_get`.
 
