@@ -2,14 +2,14 @@
 
 ## Question
 
-[MiraCeti#93](https://github.com/miramocha/MiraCeti/issues/93) proposed having CetiMind's LLM pick each line's speaking style through a strict JSON schema (`{"style": ..., "text": ...}`, style first). That would let MiraSpeak turn off its emotion classifier. The issue expected the change to be faster overall: the classifier pass goes away, at the cost of a few extra output tokens. Its done-when asked for valid output, a reasonable spread of styles, and latency no worse than with the classifier on.
+[MiraCeti#93](https://github.com/miramocha/MiraCeti/issues/93) proposed having CetiMind's LLM pick each line's speaking style through a strict JSON schema (`{"style": ..., "text": ...}`, style first). That would let MiraSpeak turn off its emotion classifier. The issue expected the change to be faster overall: the classifier pass goes away, at the cost of a few extra output tokens. The issue's acceptance criteria were valid output, a reasonable spread of styles, and latency no worse than with the classifier on.
 
 How much later does the first spoken sentence arrive with the schema than with a plain-text reply plus the goemotions classifier? And which one picks styles that fit?
 
 ## Setup
 
 - **Date:** 2026-12-02.
-- **Models:** `google/gemma-4-e4b` (the app's chat model in `settings.toml` that day) and `qwen3.5-4b` (the model the issue named), one at a time in LM Studio at `http://192.168.1.159:9977/v1` on the same machine. Thinking on (`reasoning_effort: low`) with `thinking_budget_tokens` 256, `max_tokens` 512, temperature 0.
+- **Models:** `google/gemma-4-e4b` (the app's chat model in `settings.toml` that day) and `qwen3.5-4b` (the model the issue named), one at a time in LM Studio at `http://127.0.0.1:9977/v1` on the same machine. Thinking on (`reasoning_effort: low`) with `thinking_budget_tokens` 256, `max_tokens` 512, temperature 0.
 - **Classifier:** CetiModel `goemotions` (`SamLowe/roberta-base-go_emotions`) on CPU, 2 threads, at `http://127.0.0.1:8010/v1/systemone`. This is the same route and request shape MiraSpeak's emotion module uses.
 - **Harness:** CetiMind `bench/prompt_order/speaking_style_bench.py`, on branch `feat/speaking-styles` ([CetiMind#175](https://github.com/miramocha/CetiMind/pull/175)) at commit `c048025`.
 - **Prompt:** the system line "You are a companion. Answer in one or two short sentences." plus one user line.

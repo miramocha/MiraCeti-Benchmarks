@@ -37,7 +37,7 @@ Diagrams such as pipelines are written in Mermaid inside the README, which GitHu
 
 ## Photo stage
 
-`photo-stage/` renders the companion's VRM in a plain room with four numbered pins, from one fixed camera, for the self-in-photo benches. Every render differs only by her pose, and the page works out the ground truth from the same positions it renders.
+`photo-stage/` renders the companion's VRM in a plain room from one fixed camera, for the [self-in-photo](../self-in-photo-2026-12-02/README.md) and [describe-photo](../describe-photo-2026-12-02/README.md) benches. The camera and room stay fixed. A render varies by her pose, the other people beside her, numbered pins or floor shapes, and an optional back-wall image. The page works out the ground truth from the same positions it renders.
 
 The VRMs are not in the repo. `serve.py` serves them from local paths and saves renders to `--out`. `--other` is optional and can be given up to four times: other people, for photos where she has to tell herself apart from someone else. The first two stand beside her, the next two in a back row. `--poses` names a folder of `.vrma` files; `--her-pose` and one `--other-pose` per `--other` (in order) pick a file stem each, and the first frame is held. Without a pose, a person stands with arms down. It needs Python 3.10+ only; the page loads three.js 0.180.0, three-vrm 3.5.5 and three-vrm-animation 3.5.5 (the CetiLens versions) from jsDelivr.
 
@@ -61,5 +61,7 @@ Open `http://127.0.0.1:8765/`:
 - `?auto=1` renders and saves every view the given VRMs allow, each PNG with its JSON (`no-her.png` has none).
 
 Renders are 1280 × 720, the size CetiLens sends. The pins are yellow 1, brown 8, orange 0 and purple 11. The labels read the same mirrored, and the colors stay clear of the red, green and blue jackets on the test avatars. Pin 1 is yellow, so the twotone capsule arm needs other colors. Facing the camera, pin 1 is on her left, 8 on her right, 0 in front and 11 behind.
+
+The pin colors changed after the describe-photo bench was rendered. Its `photos/stage-shots/` renders and their JSON use blue 1 and green 8; the current `stage.js` uses yellow 1 and brown 8. Those photos were not re-rendered.
 
 Each JSON file lists, per pin, the side of her it is on (`her_side`, the larger of its sideways and forward distances), the image half it is in, its x in pixels and its distance from her. `her` maps left, right, front and behind to a pin. `others` lists each other person shown by VRM file name, with the side of her they stand on and their image half.
