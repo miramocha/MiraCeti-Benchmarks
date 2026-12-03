@@ -9,7 +9,8 @@
 - **Date:** 2026-12-03.
 - **Chat model:** `google/gemma-4-e4b` (the chat profile in `settings.toml` that day), in LM Studio at `http://127.0.0.1:9977/v1` on an RTX 4070 (12 GB). Thinking off, temperature 0, K/V cache F16.
 - **Classifier:** CetiModel `intent` (the pinned DeBERTa xsmall zero-shot NLI model) on **CUDA**, after [CetiModel#7](https://github.com/miramocha/CetiModel/pull/7) merged (`main` at `658c6a9`). Its route is `POST 127.0.0.1:8010/v1/classify`, and each label is read as "The user wants to {label}". `goemotions` was loaded on CPU in the same process. Hartmann was not loaded.
-- **Harness:** CetiMind `bench/prompt_order/classifier_route_bench.py`, on branch `bench/classifier-route` at commit `dc6c21c`. The run used the same script before one lint fix (binding the stop event in the load thread), which does not change behavior.
+- **Harness:** CetiMind `bench/prompt_order/classifier_route_bench.py` ([CetiMind#177](https://github.com/miramocha/CetiMind/pull/177)). The run used `dc6c21c` before three later fixes: binding the stop event in the load thread, writing `latency.jsonl` as one record (`42f8fc3`; this run's file was rewritten into that form), and keeping going on a failed classify call (`07c00bc`). None of them changes the numbers.
+- **Seed:** 20261203 (the harness default), which sets the arm order per line.
 - **Lines:** the 78 lines from `intent_bench.all_lines()` (39 English, 39 Japanese): the prompt-order cases, held-out cancel lines and near misses. They are hand-written bench lines, not real chat logs, and they carry no chat-intent labels (question, greeting, …). 3 repeats, with the arm order shuffled per line, giving 234 calls per arm.
 - **Tools:** `current_time`, `schedule_create`, `schedule_list`, `schedule_cancel`, `web_search`, `http_get`.
 
@@ -33,6 +34,14 @@ Arms:
 
 The fine-tuned arm was skipped for this run.
 
+## Run it
+
+From a CetiMind checkout, with LM Studio serving the chat model and CetiModel serving `intent`:
+
+```text
+uv run python bench/prompt_order/classifier_route_bench.py --base-url http://127.0.0.1:9977/v1 --classify-url http://127.0.0.1:8010 --model google/gemma-4-e4b --repeats 3 --seed 20261203 --load --out DIR
+```
+
 ## Results
 
 ### Routing (234 calls per arm)
@@ -45,7 +54,8 @@ The fine-tuned arm was skipped for this run.
 
 - **Accuracy by language:** llm 0.974 en, 0.949 ja; zs_nl 0.436 en, 0.205 ja; zs_ids 0.231 en, 0.154 ja.
 - **The LLM's only misses** were on held-out cancel lines (`cancel_new`, 0.75). It made no false tool calls.
-- **Zero-shot never picks `no_tool`.** On every no-tool and near-miss line the no-tool label scored 0.001 to 0.02, and the line went to a tool. Its tool recall of 1.0 comes only from always picking a tool.
+- **zs_nl never picks `no_tool`** (0 of 234 calls). On every no-tool and near-miss line the no-tool label scored 0.0005 to 0.02, and the line went to a tool. Its tool recall of 1.0 comes only from always picking a tool. zs_ids picked `no_tool` on 30 of 234 calls, 9 of them right (on near-miss lines).
+- **Four lines need two tools** (`time-stretch` and `godot-try`, in both languages). The zero-shot arms return one label, so those 12 calls per arm are misses by design. They explain only a small part of the gap.
 - **`current_time` is the default pick.** It was the top label on 43 of 78 lines in one repeat. Right and wrong picks reach the same top score (0.991), so a cutoff cannot separate them.
 - **Natural-language labels beat raw ids** on accuracy (0.321 vs 0.192) and which tool (0.438 vs 0.208), but neither is close to usable.
 
