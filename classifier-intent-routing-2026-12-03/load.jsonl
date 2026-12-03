@@ -1,0 +1,16 @@
+{"busy": false, "first_token_ms": 117.5, "tokens": 152, "tok_per_s": 28.4}
+{"busy": true, "first_token_ms": 168.1, "tokens": 152, "tok_per_s": 24.6}
+{"busy": false, "first_token_ms": 116.8, "tokens": 152, "tok_per_s": 29.9}
+{"busy": true, "first_token_ms": 155.4, "tokens": 152, "tok_per_s": 24.3}
+{"busy": false, "first_token_ms": 117.8, "tokens": 152, "tok_per_s": 28.6}
+{"busy": true, "first_token_ms": 171.4, "tokens": 152, "tok_per_s": 24.4}
+{"busy": false, "first_token_ms": 109.9, "tokens": 152, "tok_per_s": 29.5}
+{"busy": true, "first_token_ms": 137.2, "tokens": 152, "tok_per_s": 21.0}
+{"busy": false, "first_token_ms": 118.3, "tokens": 152, "tok_per_s": 29.0}
+{"busy": true, "first_token_ms": 165.3, "tokens": 152, "tok_per_s": 25.2}
+{"busy": false, "first_token_ms": 105.1, "tokens": 152, "tok_per_s": 29.4}
+{"busy": true, "first_token_ms": 128.8, "tokens": 152, "tok_per_s": 24.7}
+{"busy": false, "first_token_ms": 108.6, "tokens": 152, "tok_per_s": 30.9}
+{"busy": true, "first_token_ms": 133.0, "tokens": 152, "tok_per_s": 25.2}
+{"busy": false, "first_token_ms": 102.9, "tokens": 152, "tok_per_s": 29.1}
+{"busy": true, "first_token_ms": 137.0, "tokens": 152, "tok_per_s": 24.1}
