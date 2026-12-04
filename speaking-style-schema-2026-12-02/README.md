@@ -10,7 +10,7 @@ How much later does the first spoken sentence arrive with the schema than with a
 
 - **Date:** 2026-12-02.
 - **Models:** `google/gemma-4-e4b` (the app's chat model in `settings.toml` that day) and `qwen3.5-4b` (the model the issue named), one at a time in LM Studio at `http://127.0.0.1:9977/v1` on the same machine. Thinking on (`reasoning_effort: low`) with `thinking_budget_tokens` 256, `max_tokens` 512, temperature 0.
-- **Classifier:** CetiModel `goemotions` (`SamLowe/roberta-base-go_emotions`) on CPU, 2 threads, at `http://127.0.0.1:8010/v1/systemone`. This is the same route and request shape MiraSpeak's emotion module uses.
+- **Classifier:** CetiModel `goemotions` (`SamLowe/roberta-base-go_emotions`) on CPU, 2 threads. This run posted to `http://127.0.0.1:8010/v1/systemone`. That process now serves `POST /v1/classify`. The request shape matches MiraSpeak's emotion module, which posts to CetiScope.
 - **Harness:** CetiMind `bench/prompt_order/speaking_style_bench.py`, on branch `feat/speaking-styles` ([CetiMind#175](https://github.com/miramocha/CetiMind/pull/175)) at commit `c048025`.
 - **Prompt:** the system line "You are a companion. Answer in one or two short sentences." plus one user line.
 - **Lines:** 5 lines, each written for one style:
