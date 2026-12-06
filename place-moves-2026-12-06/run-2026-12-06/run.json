@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "cetimind_commit": "d60128a4675aa56837c42dad5455e89b4047b22d",
+  "harness": "CetiMind bench/places/bench.py",
+  "model": "google/gemma-4-e4b",
+  "base_url": "http://127.0.0.1:9977/v1",
+  "chat_temperature": 0.6,
+  "chat_thinking": "on",
+  "think_tools": "follow",
+  "think_replies": "off",
+  "tool_mode": "custom",
+  "custom_tool_groups": ["timer", "web", "room"],
+  "arms": ["base", "names"],
+  "repeats": 3,
+  "cases": 14
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-05",
+  "cetimind_commit": "",
+  "harness": "CetiMind bench/places/bench.py",
+  "model": "google/gemma-4-e4b",
+  "arms": ["base"],
+  "repeats": 1,
+  "cases": 11,
+  "note": "Recorded before the commit field existed. The model is the folder name from that run. One base trial of the 11 English cases."
+}
