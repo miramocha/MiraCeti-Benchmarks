@@ -331,6 +331,31 @@ CHARTS = [
         ],
         note=WILSON,
     ),
+    Chart(
+        "llm-server-speed-2026-12-07/charts/decode",
+        "Decode speed",
+        "Median of 5 runs, 7 Dec 2026. Higher is faster.",
+        ["4070, Gemma", "Framework Desktop, Gemma", "Framework Desktop, MiniCPM"],
+        [
+            Series("Short answer", [_secs(82.7), _secs(52.8), _secs(99.8)]),
+            Series("Long prompt", [_secs(73.8), _secs(51.1), _secs(93.9)]),
+        ],
+        xmax=120.0,
+        ticks=[0, 30, 60, 90, 120],
+        unit=" tok/s",
+        note="Medians of 5 runs. No interval.",
+    ),
+    Chart(
+        "llm-server-speed-2026-12-07/charts/prefill",
+        "Long-prompt prefill",
+        "Prompt tokens divided by time to first token. Higher is faster.",
+        ["4070, Gemma", "Framework Desktop, Gemma", "Framework Desktop, MiniCPM"],
+        [Series("Prefill", [_secs(6231), _secs(2916), _secs(1819)])],
+        xmax=8000.0,
+        ticks=[0, 2000, 4000, 6000, 8000],
+        unit=" tok/s",
+        note="Medians of 5 runs. No interval.",
+    ),
 ]
 
 

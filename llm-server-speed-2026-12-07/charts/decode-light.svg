@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="t">Decode speed</title>
+<desc id="d">4070, Gemma: Short answer 82.7 tok/s, Long prompt 73.8 tok/s; Framework Desktop, Gemma: Short answer 52.8 tok/s, Long prompt 51.1 tok/s; Framework Desktop, MiniCPM: Short answer 99.8 tok/s, Long prompt 93.9 tok/s.</desc>
+<rect width="680" height="300" rx="8" fill="#fcfcfb"/>
+<text x="20" y="35" font-size="15" font-weight="600" fill="#0b0b0b">Decode speed</text>
+<text x="20" y="55" font-size="12" fill="#52514e">Median of 5 runs, 7 Dec 2026. Higher is faster.</text>
+<rect x="20" y="67" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="35" y="76" font-size="12" fill="#52514e">Short answer</text>
+<rect x="134.2" y="67" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="149.2" y="76" font-size="12" fill="#52514e">Long prompt</text>
+<line x1="207.6" y1="84" x2="207.6" y2="234" stroke="#e1e0d9"/>
+<text x="207.6" y="250" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0 tok/s</text>
+<line x1="303.2" y1="84" x2="303.2" y2="234" stroke="#e1e0d9"/>
+<text x="303.2" y="250" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">30 tok/s</text>
+<line x1="398.8" y1="84" x2="398.8" y2="234" stroke="#e1e0d9"/>
+<text x="398.8" y="250" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">60 tok/s</text>
+<line x1="494.4" y1="84" x2="494.4" y2="234" stroke="#e1e0d9"/>
+<text x="494.4" y="250" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">90 tok/s</text>
+<line x1="590.0" y1="84" x2="590.0" y2="234" stroke="#e1e0d9"/>
+<text x="590.0" y="250" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">120 tok/s</text>
+<line x1="207.6" y1="84" x2="207.6" y2="234" stroke="#c3c2b7"/>
+<text x="197.6" y="113.0" font-size="12" text-anchor="end" fill="#0b0b0b">4070, Gemma</text>
+<path d="M207.6,92.0 H467.1 Q471.1,92.0 471.1,96.0 V104.0 Q471.1,108.0 467.1,108.0 H207.6 Z" fill="#2a78d6"/>
+<text x="477.1" y="104.0" font-size="12" fill="#52514e">82.7 tok/s</text>
+<path d="M207.6,110.0 H438.8 Q442.8,110.0 442.8,114.0 V122.0 Q442.8,126.0 438.8,126.0 H207.6 Z" fill="#eb6834"/>
+<text x="448.8" y="122.0" font-size="12" fill="#52514e">73.8 tok/s</text>
+<text x="197.6" y="163.0" font-size="12" text-anchor="end" fill="#0b0b0b">Framework Desktop, Gemma</text>
+<path d="M207.6,142.0 H371.9 Q375.9,142.0 375.9,146.0 V154.0 Q375.9,158.0 371.9,158.0 H207.6 Z" fill="#2a78d6"/>
+<text x="381.9" y="154.0" font-size="12" fill="#52514e">52.8 tok/s</text>
+<path d="M207.6,160.0 H366.4 Q370.4,160.0 370.4,164.0 V172.0 Q370.4,176.0 366.4,176.0 H207.6 Z" fill="#eb6834"/>
+<text x="376.4" y="172.0" font-size="12" fill="#52514e">51.1 tok/s</text>
+<text x="197.6" y="213.0" font-size="12" text-anchor="end" fill="#0b0b0b">Framework Desktop, MiniCPM</text>
+<path d="M207.6,192.0 H521.6 Q525.6,192.0 525.6,196.0 V204.0 Q525.6,208.0 521.6,208.0 H207.6 Z" fill="#2a78d6"/>
+<text x="531.6" y="204.0" font-size="12" fill="#52514e">99.8 tok/s</text>
+<path d="M207.6,210.0 H502.8 Q506.8,210.0 506.8,214.0 V222.0 Q506.8,226.0 502.8,226.0 H207.6 Z" fill="#eb6834"/>
+<text x="512.8" y="222.0" font-size="12" fill="#52514e">93.9 tok/s</text>
+<text x="20" y="272" font-size="11" fill="#898781">Medians of 5 runs. No interval.</text>
+</svg>
