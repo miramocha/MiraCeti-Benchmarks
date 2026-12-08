@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="242" viewBox="0 0 680 242" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="314" viewBox="0 0 680 314" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
 <title id="t">Long-prompt prefill</title>
-<desc id="d">4070, Gemma: Prefill 6231 tok/s; Framework Desktop, Gemma: Prefill 3170 tok/s; Framework Desktop, MiniCPM: Prefill 1919 tok/s.</desc>
-<rect width="680" height="242" rx="8" fill="#1a1a19"/>
+<desc id="d">4070, Gemma: Prefill 6231 tok/s; Framework Desktop, Gemma: Prefill 3170 tok/s; Framework Desktop, MiniCPM: Prefill 1919 tok/s; Framework Desktop, Qwen4: Prefill 1138 tok/s; Framework Desktop, Bolt: Prefill 3164 tok/s.</desc>
+<rect width="680" height="314" rx="8" fill="#1a1a19"/>
 <text x="20" y="35" font-size="15" font-weight="600" fill="#f0efec">Long-prompt prefill</text>
 <text x="20" y="55" font-size="12" fill="#c3c2b7">Prompt tokens divided by time to first token. Higher is faster.</text>
-<line x1="207.6" y1="68" x2="207.6" y2="176" stroke="#2c2c2a"/>
-<text x="207.6" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0 tok/s</text>
-<line x1="303.2" y1="68" x2="303.2" y2="176" stroke="#2c2c2a"/>
-<text x="303.2" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">2000 tok/s</text>
-<line x1="398.8" y1="68" x2="398.8" y2="176" stroke="#2c2c2a"/>
-<text x="398.8" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">4000 tok/s</text>
-<line x1="494.4" y1="68" x2="494.4" y2="176" stroke="#2c2c2a"/>
-<text x="494.4" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">6000 tok/s</text>
-<line x1="590.0" y1="68" x2="590.0" y2="176" stroke="#2c2c2a"/>
-<text x="590.0" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">8000 tok/s</text>
-<line x1="207.6" y1="68" x2="207.6" y2="176" stroke="#383835"/>
+<line x1="207.6" y1="68" x2="207.6" y2="248" stroke="#2c2c2a"/>
+<text x="207.6" y="264" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0 tok/s</text>
+<line x1="303.2" y1="68" x2="303.2" y2="248" stroke="#2c2c2a"/>
+<text x="303.2" y="264" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">2000 tok/s</text>
+<line x1="398.8" y1="68" x2="398.8" y2="248" stroke="#2c2c2a"/>
+<text x="398.8" y="264" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">4000 tok/s</text>
+<line x1="494.4" y1="68" x2="494.4" y2="248" stroke="#2c2c2a"/>
+<text x="494.4" y="264" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">6000 tok/s</text>
+<line x1="590.0" y1="68" x2="590.0" y2="248" stroke="#2c2c2a"/>
+<text x="590.0" y="264" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">8000 tok/s</text>
+<line x1="207.6" y1="68" x2="207.6" y2="248" stroke="#383835"/>
 <text x="197.6" y="90.0" font-size="12" text-anchor="end" fill="#f0efec">4070, Gemma</text>
 <path d="M207.6,76.0 H501.4 Q505.4,76.0 505.4,80.0 V92.0 Q505.4,96.0 501.4,96.0 H207.6 Z" fill="#3987e5"/>
 <text x="511.4" y="90.0" font-size="12" fill="#c3c2b7">6231 tok/s</text>
@@ -24,5 +24,11 @@
 <text x="197.6" y="162.0" font-size="12" text-anchor="end" fill="#f0efec">Framework Desktop, MiniCPM</text>
 <path d="M207.6,148.0 H295.3 Q299.3,148.0 299.3,152.0 V164.0 Q299.3,168.0 295.3,168.0 H207.6 Z" fill="#3987e5"/>
 <text x="305.3" y="162.0" font-size="12" fill="#c3c2b7">1919 tok/s</text>
-<text x="20" y="214" font-size="11" fill="#898781">Medians of 5 runs. No interval.</text>
+<text x="197.6" y="198.0" font-size="12" text-anchor="end" fill="#f0efec">Framework Desktop, Qwen4</text>
+<path d="M207.6,184.0 H258.0 Q262.0,184.0 262.0,188.0 V200.0 Q262.0,204.0 258.0,204.0 H207.6 Z" fill="#3987e5"/>
+<text x="268.0" y="198.0" font-size="12" fill="#c3c2b7">1138 tok/s</text>
+<text x="197.6" y="234.0" font-size="12" text-anchor="end" fill="#f0efec">Framework Desktop, Bolt</text>
+<path d="M207.6,220.0 H354.8 Q358.8,220.0 358.8,224.0 V236.0 Q358.8,240.0 354.8,240.0 H207.6 Z" fill="#3987e5"/>
+<text x="364.8" y="234.0" font-size="12" fill="#c3c2b7">3164 tok/s</text>
+<text x="20" y="286" font-size="11" fill="#898781">Medians of 5 runs. No interval.</text>
 </svg>
