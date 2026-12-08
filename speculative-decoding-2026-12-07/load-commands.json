@@ -1,0 +1,69 @@
+{
+  "note": "llama-server arguments for the three measured loads, plus the Qwen4 reload after the measurements. Host, port, API key, the chat-template path, and absolute paths are omitted. Model files are repo-relative names.",
+  "shared": [
+    "--model lmstudio-community/Qwen4-35B-A3B-GGUF/Qwen4-35B-A3B-Q4_K_M.gguf",
+    "--verbosity 3",
+    "--no-webui",
+    "--jinja",
+    "--reasoning-budget-message  Reasoning budget exhausted. Let's answer now.",
+    "--lazy-mode auto",
+    "--ctx-size 16384",
+    "--n-gpu-layers 999999",
+    "--n-cpu-moe 0",
+    "--main-gpu 0",
+    "--tensor-split 0",
+    "--split-mode layer",
+    "--ctx-checkpoints 32",
+    "--batch-size 2048",
+    "--ubatch-size 512",
+    "--threads 12",
+    "--parallel 4",
+    "--cache-type-k q8_0",
+    "--cache-type-v q8_0",
+    "--mmproj lmstudio-community/Qwen4-35B-A3B-GGUF/mmproj-Qwen4-35B-A3B-BF16.gguf",
+    "--flash-attn on",
+    "--kv-offload",
+    "--kv-unified",
+    "--load-mode mmap",
+    "--reasoning-budget 512"
+  ],
+  "loads": {
+    "baseline": {
+      "lms": "lms load qwen/qwen4-35b-a3b -y --gpu max -c 16384 --parallel 4",
+      "extra": [],
+      "server_log": "n_slots = 4, n_ctx_slot = 16384, kv_unified = true, n_threads = 12"
+    },
+    "mtp": {
+      "lms": "lms load qwen/qwen4-35b-a3b -y --gpu max -c 16384 --parallel 4 --speculative-draft-mtp",
+      "extra": [
+        "--spec-type draft-mtp",
+        "--spec-draft-n-max 3",
+        "--spec-draft-n-min 0",
+        "--spec-draft-p-min 0"
+      ],
+      "server_log": "creating MTP draft context against the target model. Then n_slots = 4, n_ctx_slot = 16384, kv_unified = true, n_threads = 12. No separate draft context or draft GPU-layer flag was on the command."
+    },
+    "draft_qwen35_4b": {
+      "lms": "lms load qwen/qwen4-35b-a3b -y --gpu max -c 16384 --parallel 4 --speculative-draft-simple --speculative-draft-model qwen3.5-4b",
+      "extra": [
+        "--spec-type draft-simple",
+        "--spec-draft-model lmstudio-community/Qwen3.5-4B-GGUF/Qwen3.5-4B-Q4_K_M.gguf",
+        "--spec-draft-n-max",
+        "--spec-draft-n-min",
+        "--spec-draft-p-min"
+      ],
+      "values_not_retained": [
+        "--spec-draft-n-max",
+        "--spec-draft-n-min",
+        "--spec-draft-p-min"
+      ],
+      "server_log": "loading draft model Qwen3.5-4B-Q4_K_M.gguf. Then n_slots = 4, n_ctx_slot = 16384, kv_unified = true, n_threads = 12. The command had no --spec-draft-ngl, no draft context flag, and no draft KV-cache flags, so the draft's context and offload were not set apart from the target."
+    },
+    "restored_default": {
+      "lms": "lms load qwen/qwen4-35b-a3b -y --gpu max -c 16384 --parallel 4",
+      "extra": [],
+      "inspected_process_had_spec_flags": false,
+      "server_log": "n_slots = 4, n_ctx_slot = 16384, kv_unified = true"
+    }
+  }
+}
