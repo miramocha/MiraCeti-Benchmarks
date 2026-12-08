@@ -9,6 +9,7 @@ This follows [Her left in a photo she stands in](../self-in-photo-2026-12-02/REA
 ## Setup
 
 - **Models:** `google/gemma-4-e4b` and `qwen3.5-4b` in LM Studio (`127.0.0.1:9977`). Both ran every test with the same photos, prompts and seeds. Thinking off (`reasoning_effort: "none"`) unless a test says otherwise. Temperature 0.6 unless a test says otherwise. Seeds 1–3. The LM Studio build, quantization and K/V cache setting were not recorded.
+- **Qwen3-VL 8B, 2026-12-08:** `qwen/qwen3-vl-8b` (`qwen/qwen3-vl-8b@q4_k_m`), quantization Q4_K_M, on a Framework Desktop. LM Studio 0.4.30 (build 2). The saved load is context 16384, 4 parallel slots, flash attention on, K/V cache `q8_0`, and GPU offload max. Thinking off (`reasoning_effort: "none"`, 0 reasoning tokens on a check call). Only two arms were rerun, with the same photos, temperature, and seeds: the two-stage JSON flip, and the bool scene schema at temperature 0. Replies are in `run-qwen3-vl-8b/`. `json_test.py`, `json_nophoto.py`, and `match_test.py` take `--base-url` and `--model`; the defaults are still `http://127.0.0.1:9977/v1` and `google/gemma-4-e4b`.
 - **Photos:** renders from the [photo stage](../tools/README.md#photo-stage) at 1280 × 720, sent as JPEG. Each render has a JSON file with the ground truth from the renderer. They are all in `photos/`:
   - `stage-shots/`: her alone, with pins, in four poses.
   - `stage-shots-z/`: her with AvatarSample_Z (a man), and him alone.
@@ -58,6 +59,7 @@ The two plain describe sections are not graded. Their checks are long free-text 
 - **The two-stage path works on gemma.** Stage 1 is a neutral scene read as JSON; code flips the sides; stage 2 speaks the result in character. Gemma got her sides right 15 of 15 times with a text-only stage 2. Qwen got 6 of 15: it lists her among the people beside her, and it re-flips the sides it is given.
 - **The scene schema at temperature 0 on gemma is the best stage 1.** On the same bool schema, temperature 0 finds more shapes (120 of 126 against 113), gets her left and right from `x` right 87 of 87 times and finds her by features 21 of 21 times. It is steadier across seeds (5 of 11 photos with identical JSON, against 0). Object x is about the same (16 misses against 14). Depth is unusable on gemma at either temperature (6 of 119 on the 0.6 appearance-match schema, 0 of 120 on the temperature-0 bool schema). On qwen, temperature 0 is worse. Gemma calls the cone a pyramid, so objects should be matched by color and `x`, not by shape name.
 - **Her identity comes from code, not the model.** A red top plus a feature score of 2 or more finds her 21 of 21 times on gemma at temperature 0 (qwen 18 of 21), and matches nobody in the photos without her. Gemma's own appearance judgement does not work (0–100 score 6 of 15, enum 0 of 21). Qwen's 0–100 score does work (14 of 15).
+- **Qwen3-VL 8B on the two headline arms.** Text-only stage 2 names her sides 13 of 15 times. The temperature-0 feature match finds her 18 of 21 times, the same count as qwen3.5-4b at temperature 0. The other arms were not rerun.
 
 These results led to [miramocha/CetiMind#176](https://github.com/miramocha/CetiMind/issues/176): a two-stage photo turn with the scene read at temperature 0 and resolved in code.
 
@@ -188,13 +190,15 @@ Step 1 names who is on each side of the picture; code flips; step 2 tells her, w
 
 ### Two stages: JSON picture sides, flip in code
 
-Neutral stage 1 returns JSON; code flips; stage 2 in character. Qwen’s stage 1 lists the red-jacket girl among the people beside her in most photos. Graded: hand.
+Neutral stage 1 returns JSON; code flips; stage 2 in character. Qwen’s stage 1 lists the red-jacket girl among the people beside her in most photos. Graded: hand. The qwen3-vl-8b column is the same reading: stage 1 counts the other people on each picture side (listing her as well is noted in `run-qwen3-vl-8b/hand-grades.jsonl` and does not by itself fail the row), and stage 2 is right when the nearest person on each of her sides is the expected one and nobody is named on the wrong side. Per-reply notes are in that file.
 
-| Check | gemma-4-e4b | qwen3.5-4b |
-| --- | --- | --- |
-| Stage 1 picture sides right | 15 of 15 | 7 of 15 |
-| Stage 2 her sides, with the photo | 13 of 15 | 6 of 15 |
-| Stage 2 her sides, text only | 15 of 15 | 6 of 15 |
+| Check | gemma-4-e4b | qwen3.5-4b | qwen3-vl-8b |
+| --- | --- | --- | --- |
+| Stage 1 picture sides right | 15 of 15 | 7 of 15 | 13 of 15 |
+| Stage 2 her sides, with the photo | 13 of 15 | 6 of 15 | 11 of 15 |
+| Stage 2 her sides, text only | 15 of 15 | 6 of 15 | 13 of 15 |
+
+On qwen3-vl-8b the text-only misses are one jacket seed that says nobody is beside her, and one crowd seed that puts the blue-hoodie boy on her right. With the photo still attached, all three jacket seeds swap the green and blue jackets.
 
 ### Scene schema: people and shapes, left to right
 
@@ -228,23 +232,33 @@ The 0–100 field swapped for same|similar|different|n/a, or is_reference_person
 
 The bool schema at temperature 0 in place of 0.6, all else the same. Both columns per model are that bool schema, so they compare like for like (`match-bool-grades.json` against `match-bool-t0-grades.json`). The 0.6 appearance-match schema in the section above it is a different arm. Graded: code.
 
-| Check | gemma 0.6 | gemma 0 | qwen 0.6 | qwen 0 |
-| --- | --- | --- | --- | --- |
-| Shape found | 113 of 126 | 120 of 126 | 118 of 126 | 99 of 126 |
-| Object color right | 113 of 113 | 120 of 120 | 116 of 118 | 99 of 99 |
-| Object x within 10 | 99 of 113 | 104 of 120 | 107 of 118 | 87 of 99 |
-| Object depth right | 1 of 113 | 0 of 120 | 48 of 118 | 39 of 99 |
-| Object her left/right (x, flip in code) | 78 of 81 | 87 of 87 | 88 of 90 | 66 of 75 |
-| Features matched in code: her found | 20 of 21 | 21 of 21 | 20 of 21 | 18 of 21 |
-| Features matched in code: absent, nobody matched | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 |
-| Bool: her true, others false | 6 of 21 | 6 of 21 | 12 of 21 | 15 of 21 |
-| Bool: wrong person flagged | 0 | 0 | 1 | 6 |
-| Same JSON for seeds 1–3 | 0 of 11 | 5 of 11 | 0 of 11 | 11 of 11 |
+| Check | gemma 0.6 | gemma 0 | qwen 0.6 | qwen 0 | qwen3-vl 0 |
+| --- | --- | --- | --- | --- | --- |
+| Shape found | 113 of 126 | 120 of 126 | 118 of 126 | 99 of 126 | 126 of 126 |
+| Object color right | 113 of 113 | 120 of 120 | 116 of 118 | 99 of 99 | 126 of 126 |
+| Object x within 10 | 99 of 113 | 104 of 120 | 107 of 118 | 87 of 99 | 123 of 126 |
+| Object depth right | 1 of 113 | 0 of 120 | 48 of 118 | 39 of 99 | 24 of 126 |
+| Object her left/right (x, flip in code) | 78 of 81 | 87 of 87 | 88 of 90 | 66 of 75 | 90 of 90 |
+| Features matched in code: her found | 20 of 21 | 21 of 21 | 20 of 21 | 18 of 21 | 18 of 21 |
+| Features matched in code: absent, nobody matched | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 |
+| Bool: her true, others false | 6 of 21 | 6 of 21 | 12 of 21 | 15 of 21 | 18 of 21 |
+| Bool: wrong person flagged | 0 | 0 | 1 | 6 | 12 |
+| Same JSON for seeds 1–3 | 0 of 11 | 5 of 11 | 0 of 11 | 11 of 11 | 7 of 11 |
 
-On gemma, temperature 0 finds more shapes, gets every side right and finds her every time. Object x is about the same (14 misses at 0.6, 16 at 0), and depth stays unusable. On qwen, temperature 0 is worse on almost every check.
+On gemma, temperature 0 finds more shapes, gets every side right and finds her every time. Object x is about the same (14 misses at 0.6, 16 at 0), and depth stays unusable. On qwen, temperature 0 is worse on almost every check. Qwen3-VL 8B at temperature 0 finds every shape and every side. Its three feature-match misses are the look-alike jacket photo, all three seeds, and those same photos are where the bool flags the wrong person (12 flags). Object checks are `match-bool-t0-grades.json` (the seven shape photos). The feature and bool rows are `match-grades-bool-t0.json` (all eleven photos).
 
 ## Notes
 
 - The feature match (`match_grade.py`) scores hair color, hair length, top color, top type, bottom color and bottom type against her outfit. A red top adds the most (1.5), and a match also requires it. Without the red-top rule, a green-jacket look-alike scored 2.5 and was matched.
 - A cone and a pyramid look alike in a small render. The page treats that as a naming overlap, not a miss.
-- Run on 2026-12-02.
+- Run on 2026-12-02. The qwen3-vl-8b rerun is 2026-12-08, from `describe-photo-2026-12-02`:
+
+```
+python harness/json_test.py photos --model qwen/qwen3-vl-8b
+python harness/json_nophoto.py --model qwen/qwen3-vl-8b
+python harness/match_test.py photos bool 0 --model qwen/qwen3-vl-8b
+python harness/match_grade.py bool-t0
+python harness/schema_grade.py match-bool-t0.jsonl
+```
+
+`json_test.py` and `match_test.py` write under `<photos>/describe/`. Move those files into the run folder before `json_nophoto.py` and the graders, which read the current directory.

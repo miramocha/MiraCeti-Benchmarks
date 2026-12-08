@@ -6,6 +6,7 @@ Code: flip those lists into her own left and right from the renderer's facing (c
 Stage 2: persona chat; the note adds what she saw in stage 1, already flipped, and the user asks who is on her
 left and right. Thinking off, temperature 0.6, seeds 1-3.
 """
+import argparse
 import base64
 import io
 import json
@@ -16,7 +17,12 @@ from pathlib import Path
 from PIL import Image
 
 sys.stdout.reconfigure(encoding="utf-8")
-SCRATCH = Path(sys.argv[1])
+parser = argparse.ArgumentParser()
+parser.add_argument("scratch", type=Path)
+parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
+parser.add_argument("--model", default="google/gemma-4-e4b")
+args = parser.parse_args()
+SCRATCH = args.scratch
 SYSTEM = "You are a girl with long dark violet hair, in an open red jacket and a pink skirt."
 PLACE = {
     "camera": "you are in this photo, standing in the middle of the picture and facing the camera.",
@@ -60,12 +66,12 @@ def data_url(path: Path) -> str:
 
 
 def chat(messages, seed, schema=None):
-    body = {"model": "google/gemma-4-e4b", "temperature": 0.6, "max_tokens": 1500, "seed": seed,
+    body = {"model": args.model, "temperature": 0.6, "max_tokens": 1500, "seed": seed,
             "reasoning_effort": "none", "messages": messages}
     if schema:
         body["response_format"] = {"type": "json_schema", "json_schema": schema}
     req = urllib.request.Request(
-        "http://127.0.0.1:9977/v1/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"}
+        f"{args.base_url.rstrip('/')}/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"}
     )
     with urllib.request.urlopen(req, timeout=300) as r:
         return json.load(r)["choices"][0]["message"]["content"].strip()

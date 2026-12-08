@@ -8,6 +8,7 @@ own short description). Objects get shape and color. Every item gets x (0-100 ac
 (closer than / level with / farther than the people's line). Code then finds her three ways (renderer x, feature
 score, appearance_match) and flips sides. Photos: the -objects renders. Thinking off, temperature 0.6, seeds 1-3.
 """
+import argparse
 import base64
 import io
 import json
@@ -18,9 +19,16 @@ from pathlib import Path
 from PIL import Image
 
 sys.stdout.reconfigure(encoding="utf-8")
-SCRATCH = Path(sys.argv[1])
-ARM = sys.argv[2]
-TEMP = float(sys.argv[3]) if len(sys.argv) > 3 else 0.6
+parser = argparse.ArgumentParser()
+parser.add_argument("scratch", type=Path)
+parser.add_argument("arm")
+parser.add_argument("temp", nargs="?", type=float, default=0.6)
+parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
+parser.add_argument("--model", default="google/gemma-4-e4b")
+args = parser.parse_args()
+SCRATCH = args.scratch
+ARM = args.arm
+TEMP = args.temp
 TAG = "" if TEMP == 0.6 else f"-t{TEMP:g}"
 REFERENCE = "A girl with long dark violet hair, in an open red jacket and a pink skirt."
 COLORS = ["black", "white", "grey", "brown", "beige", "red", "orange", "yellow", "green", "teal", "blue", "purple",
@@ -97,13 +105,13 @@ for name in CASES:
     photo = {"type": "image_url", "image_url": {"url": data_url(SCRATCH / image_path)}}
     for seed in (1, 2, 3):
         body = {
-            "model": "google/gemma-4-e4b", "temperature": TEMP, "max_tokens": 4000, "seed": seed,
+            "model": args.model, "temperature": TEMP, "max_tokens": 4000, "seed": seed,
             "reasoning_effort": "none",
             "response_format": {"type": "json_schema", "json_schema": SCHEMA},
             "messages": [{"role": "user", "content": [{"type": "text", "text": PROMPT}, photo]}],
         }
         req = urllib.request.Request(
-            "http://127.0.0.1:9977/v1/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"}
+            f"{args.base_url.rstrip('/')}/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"}
         )
         with urllib.request.urlopen(req, timeout=600) as r:
             choice = json.load(r)["choices"][0]
