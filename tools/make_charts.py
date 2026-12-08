@@ -334,27 +334,28 @@ CHARTS = [
     Chart(
         "llm-server-speed-2026-12-07/charts/decode",
         "Decode speed",
-        "Median of 5 runs, 7 Dec 2026. Higher is faster.",
+        "Median of 5 runs, 2026-12-07. Higher is faster.",
         ["4070, Gemma", "Framework Desktop, Gemma", "Framework Desktop, MiniCPM", "Framework Desktop, Qwen4", "Framework Desktop, Bolt"],
         [
-            Series("Short answer", [_secs(82.7), _secs(55.2), _secs(101.8), _secs(57.2), Value(amount=54.0, label="54.0 tok/s")]),
-            Series("Long prompt", [_secs(73.8), _secs(52.2), _secs(97.3), _secs(56.5), _secs(51.4)]),
+            # _secs uses :g, which would print 54.0 as 54. Keep one decimal on this bar.
+            Series("Short answer", [_secs(58.1), _secs(55.2), _secs(101.8), _secs(57.2), Value(amount=54.0, label="54.0 tok/s")]),
+            Series("Long prompt", [_secs(49.7), _secs(52.2), _secs(97.3), _secs(56.5), _secs(51.4)]),
         ],
         xmax=120.0,
         ticks=[0, 30, 60, 90, 120],
         unit=" tok/s",
-        note="Medians of 5 runs. No interval.",
+        note="No interval.",
     ),
     Chart(
         "llm-server-speed-2026-12-07/charts/prefill",
-        "Long-prompt prefill",
-        "Prompt tokens divided by time to first token. Higher is faster.",
+        "Long-prompt first-token rate",
+        "Prompt tokens divided by time to first token. Median of 5 runs, 2026-12-07. Higher is faster.",
         ["4070, Gemma", "Framework Desktop, Gemma", "Framework Desktop, MiniCPM", "Framework Desktop, Qwen4", "Framework Desktop, Bolt"],
-        [Series("Prefill", [_secs(6231), _secs(3170), _secs(1919), _secs(1138), _secs(3164)])],
+        [Series("First-token", [_secs(4475), _secs(3170), _secs(1919), _secs(1138), _secs(3164)])],
         xmax=8000.0,
         ticks=[0, 2000, 4000, 6000, 8000],
         unit=" tok/s",
-        note="Medians of 5 runs. No interval.",
+        note="No interval.",
     ),
 ]
 

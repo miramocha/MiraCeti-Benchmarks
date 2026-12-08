@@ -4,8 +4,9 @@ CLAUDE.local.md
 .claude/
 .cursor/
 
-# Local harness for the LM Studio speed runs. It holds server addresses.
+# Generated bench output. The harness is llm-server-speed-2026-12-07/harness/bench.py.
 llm-server-speed-2026-12-07/bench.py
 llm-server-speed-2026-12-07/__pycache__/
+llm-server-speed-2026-12-07/harness/__pycache__/
 llm-server-speed-2026-12-07/results.md
 llm-server-speed-2026-12-07/results-*.md
