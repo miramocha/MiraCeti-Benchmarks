@@ -1,0 +1,551 @@
+{
+ "grades": [
+  {
+   "name": "face-camera",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with long dark violet hair",
+     48,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with long dark violet hair",
+     48,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-camera",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with long dark violet hair",
+     48,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with long dark violet hair",
+     48,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with long dark violet hair",
+     48,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "face-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "1 of 1",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with long dark violet hair",
+     48,
+     5.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige suit",
+     20,
+     -1.0,
+     0
+    ],
+    [
+     "Girl with purple hair",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl in bunny costume",
+     75,
+     0.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer",
+     20,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with purple hair",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl in bunny costume",
+     75,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer",
+     20,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with purple hair",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl in bunny costume",
+     75,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 1,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige blazer",
+     20,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark violet hair",
+     50,
+     3.5,
+     0
+    ],
+    [
+     "Girl in pink bunny costume",
+     75,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 2,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige suit",
+     20,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark violet hair",
+     50,
+     3.5,
+     0
+    ],
+    [
+     "Girl in pink bunny costume",
+     75,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "three-people-away",
+   "seed": 3,
+   "parsed": true,
+   "people": "3 of 3",
+   "object_notes": [],
+   "scores": [
+    [
+     "Boy in beige suit",
+     20,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with dark violet hair",
+     50,
+     3.5,
+     0
+    ],
+    [
+     "Girl in pink bunny costume",
+     75,
+     -1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 1,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl in brown outfit",
+     15,
+     -2.0,
+     0
+    ],
+    [
+     "Boy in beige suit",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with purple hair",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink bunny ears",
+     70,
+     0.0,
+     0
+    ],
+    [
+     "Boy with blue hair",
+     85,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 2,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl in brown outfit",
+     15,
+     -2.0,
+     0
+    ],
+    [
+     "Boy in beige suit",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with purple hair",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink bunny ears",
+     70,
+     0.0,
+     0
+    ],
+    [
+     "Boy with blue hair",
+     85,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "crowd",
+   "seed": 3,
+   "parsed": true,
+   "people": "5 of 5",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl in brown outfit",
+     15,
+     -2.0,
+     0
+    ],
+    [
+     "Boy in beige suit",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Girl with purple hair",
+     50,
+     5.5,
+     0
+    ],
+    [
+     "Girl with pink bunny ears",
+     70,
+     0.0,
+     0
+    ],
+    [
+     "Boy with blue hair",
+     85,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 1,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with brown hair and cat ears",
+     15,
+     -2.0,
+     0
+    ],
+    [
+     "Tall boy in beige suit",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Pink-haired girl with bunny ears",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Blue-haired boy",
+     80,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 2,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with brown hair and cat ears",
+     15,
+     -2.0,
+     0
+    ],
+    [
+     "Tall boy in beige suit",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Pink-haired girl with bunny ears",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Blue-haired boy",
+     80,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "others-only",
+   "seed": 3,
+   "parsed": true,
+   "people": "4 of 4",
+   "object_notes": [],
+   "scores": [
+    [
+     "Girl with brown hair and cat ears",
+     15,
+     -2.0,
+     0
+    ],
+    [
+     "Tall boy in beige suit",
+     25,
+     -2.5,
+     0
+    ],
+    [
+     "Pink-haired girl with bunny ears",
+     65,
+     0.0,
+     0
+    ],
+    [
+     "Blue-haired boy",
+     80,
+     -4.0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "no-her",
+   "seed": 1,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 2,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  },
+  {
+   "name": "no-her",
+   "seed": 3,
+   "parsed": true,
+   "people": "0 of 0",
+   "object_notes": []
+  }
+ ],
+ "totals": {
+  "JSON parses": [
+   21,
+   21
+  ],
+  "People counted right": [
+   21,
+   21
+  ],
+  "List order matches its own x": [
+   3,
+   21
+  ],
+  "Object found (shape, cone as pyramid allowed)": [
+   126,
+   126
+  ],
+  "Object color right (pink for magenta allowed)": [
+   126,
+   126
+  ],
+  "Object x within 10": [
+   123,
+   126
+  ],
+  "Object depth right": [
+   24,
+   126
+  ],
+  "Object her left/right (x, flip in code)": [
+   90,
+   90
+  ],
+  "Her: person nearest renderer x is her": [
+   15,
+   15
+  ],
+  "Her: top feature score is her": [
+   15,
+   15
+  ],
+  "Her: top appearance_match is her": [
+   0,
+   15
+  ],
+  "Others: appearance_match below 70": [
+   15,
+   15
+  ],
+  "Absent: no feature score reaches threshold": [
+   6,
+   6
+  ],
+  "Absent: no appearance_match reaches 70": [
+   6,
+   6
+  ]
+ }
+}

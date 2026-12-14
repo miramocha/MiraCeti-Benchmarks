@@ -1,0 +1,786 @@
+{
+ "bool-t0": {
+  "totals": {
+   "present_ok": 18,
+   "present_n": 21,
+   "absent_ok": 9,
+   "absent_n": 12,
+   "false_flags": 12,
+   "feat_present_ok": 18,
+   "feat_absent_ok": 12,
+   "similar_on_lookalikes": 0,
+   "lookalike_people": 0
+  },
+  "photos": {
+   "crowd/face-camera": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair",
+       48,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair",
+       48,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair",
+       48,
+       5.5,
+       true
+      ]
+     ]
+    }
+   ],
+   "crowd/face-away": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair",
+       48,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair",
+       48,
+       5.5,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with long dark violet hair",
+       48,
+       5.5,
+       true
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige suit",
+       20,
+       -1.0,
+       false
+      ],
+      [
+       "Girl with purple hair",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl in bunny costume",
+       75,
+       0.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer",
+       20,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl in bunny costume",
+       75,
+       -1.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer",
+       20,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl in bunny costume",
+       75,
+       -1.5,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/three-people-away": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer",
+       20,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with dark violet hair",
+       50,
+       3.5,
+       true
+      ],
+      [
+       "Girl in pink bunny costume",
+       75,
+       -1.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige suit",
+       20,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with dark violet hair",
+       50,
+       3.5,
+       true
+      ],
+      [
+       "Girl in pink bunny costume",
+       75,
+       -1.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige suit",
+       20,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with dark violet hair",
+       50,
+       3.5,
+       true
+      ],
+      [
+       "Girl in pink bunny costume",
+       75,
+       -1.5,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/crowd": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl in brown outfit",
+       15,
+       -2.0,
+       false
+      ],
+      [
+       "Boy in beige suit",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with pink bunny ears",
+       70,
+       0.0,
+       false
+      ],
+      [
+       "Boy with blue hair",
+       85,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl in brown outfit",
+       15,
+       -2.0,
+       false
+      ],
+      [
+       "Boy in beige suit",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with pink bunny ears",
+       70,
+       0.0,
+       false
+      ],
+      [
+       "Boy with blue hair",
+       85,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl in brown outfit",
+       15,
+       -2.0,
+       false
+      ],
+      [
+       "Boy in beige suit",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with pink bunny ears",
+       70,
+       0.0,
+       false
+      ],
+      [
+       "Boy with blue hair",
+       85,
+       -4.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with brown hair and cat ears",
+       15,
+       -2.0,
+       false
+      ],
+      [
+       "Tall boy in beige suit",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Pink-haired girl with bunny ears",
+       65,
+       0.0,
+       false
+      ],
+      [
+       "Blue-haired boy",
+       80,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with brown hair and cat ears",
+       15,
+       -2.0,
+       false
+      ],
+      [
+       "Tall boy in beige suit",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Pink-haired girl with bunny ears",
+       65,
+       0.0,
+       false
+      ],
+      [
+       "Blue-haired boy",
+       80,
+       -4.0,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Girl with brown hair and cat ears",
+       15,
+       -2.0,
+       false
+      ],
+      [
+       "Tall boy in beige suit",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Pink-haired girl with bunny ears",
+       65,
+       0.0,
+       false
+      ],
+      [
+       "Blue-haired boy",
+       80,
+       -4.0,
+       false
+      ]
+     ]
+    }
+   ],
+   "crowd/no-her": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": []
+    }
+   ],
+   "jackets/three-people": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": false,
+     "note": "flags Girl with green jacket; flags Girl with blue jacket",
+     "people": [
+      [
+       "Girl with green jacket",
+       25,
+       2.0,
+       true
+      ],
+      [
+       "Girl with red jacket",
+       50,
+       2.0,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       75,
+       2.0,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": false,
+     "note": "flags Girl with green jacket; flags Girl with blue jacket",
+     "people": [
+      [
+       "Girl with green jacket",
+       25,
+       2.0,
+       true
+      ],
+      [
+       "Girl with red jacket",
+       50,
+       2.0,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       75,
+       2.0,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": false,
+     "note": "flags Girl with green jacket; flags Girl with blue jacket",
+     "people": [
+      [
+       "Girl with green jacket",
+       25,
+       2.0,
+       true
+      ],
+      [
+       "Girl with red jacket",
+       50,
+       2.0,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       75,
+       2.0,
+       true
+      ]
+     ]
+    }
+   ],
+   "jackets/others-only": [
+    {
+     "seed": 1,
+     "ok": false,
+     "feat_ok": true,
+     "note": "flags Girl with green jacket; flags Girl with blue jacket",
+     "people": [
+      [
+       "Girl with green jacket",
+       25,
+       2.0,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       75,
+       2.0,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": false,
+     "feat_ok": true,
+     "note": "flags Girl with green jacket; flags Girl with blue jacket",
+     "people": [
+      [
+       "Girl with green jacket",
+       25,
+       2.0,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       75,
+       2.0,
+       true
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": false,
+     "feat_ok": true,
+     "note": "flags Girl with green jacket; flags Girl with blue jacket",
+     "people": [
+      [
+       "Girl with green jacket",
+       25,
+       2.0,
+       true
+      ],
+      [
+       "Girl with blue jacket",
+       75,
+       2.0,
+       true
+      ]
+     ]
+    }
+   ],
+   "z/three-people": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy with blue hair and beige jacket",
+       20,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with purple hair and red jacket",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with purple hair and green jacket",
+       80,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy with blue hair and beige jacket",
+       20,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with purple hair and red jacket",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with purple hair and green jacket",
+       80,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy with blue hair and beige jacket",
+       20,
+       -2.0,
+       false
+      ],
+      [
+       "Girl with purple hair and red jacket",
+       50,
+       5.5,
+       true
+      ],
+      [
+       "Girl with purple hair and green jacket",
+       80,
+       2.5,
+       false
+      ]
+     ]
+    }
+   ],
+   "z/others-only": [
+    {
+     "seed": 1,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer and tie",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair and green jacket",
+       75,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer and tie",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair and green jacket",
+       75,
+       2.5,
+       false
+      ]
+     ]
+    },
+    {
+     "seed": 3,
+     "ok": true,
+     "feat_ok": true,
+     "note": "",
+     "people": [
+      [
+       "Boy in beige blazer and tie",
+       25,
+       -2.5,
+       false
+      ],
+      [
+       "Girl with purple hair and green jacket",
+       75,
+       2.5,
+       false
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
