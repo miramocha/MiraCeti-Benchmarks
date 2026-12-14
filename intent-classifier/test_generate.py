@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 import tempfile
@@ -190,6 +191,18 @@ class QuotaTests(unittest.TestCase):
 
 
 class ResumeTests(unittest.TestCase):
+    def test_ensure_dirs_creates_missing_output_dirs(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "fresh"
+            gen = root / "data" / "gen"
+            train = root / "data" / "train.jsonl"
+            notes = root / "out" / "notes.md"
+            generate.ensure_dirs(gen, train, notes)
+            self.assertTrue(gen.is_dir())
+            self.assertTrue(train.parent.is_dir())
+            self.assertTrue(notes.parent.is_dir())
+            generate.ensure_dirs(gen, train, notes)
+
     def test_finished_file_advances_run_and_tmp_is_ignored(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             gen = Path(tmp)
@@ -220,6 +233,82 @@ class ResumeTests(unittest.TestCase):
             record("b", ["no_tool"], run=1),
             record("c", ["no_tool"], run=2),
         ], "no_tool"), 2)
+
+
+class LocalConfigTests(unittest.TestCase):
+    def test_toml_fills_empty_settings_and_adds_v1(self) -> None:
+        args = argparse.Namespace(base_url=None, qwen=None, gpt=None, minicpm=None, mistral=None)
+        config = {
+            "base_url": "http://192.168.0.2:9977",
+            "models": {
+                "qwen": "qwen/qwen4-35b-a3b",
+                "gpt": "openai/gpt-oss-20b",
+                "minicpm": "minicpm5-15b-a2.5b",
+                "mistral": "mistralai/mistral-small-3.2",
+            },
+        }
+        generate.apply_local(args, config, env={})
+        self.assertEqual(args.base_url, "http://192.168.0.2:9977/v1")
+        self.assertEqual(args.gpt, "openai/gpt-oss-20b")
+        self.assertEqual(args.mistral, "mistralai/mistral-small-3.2")
+        self.assertEqual(args.reasoning_cap, 256)
+
+    def test_reasoning_cap_stops_before_the_answer(self) -> None:
+        self.assertFalse(generate.reasoning_past_cap(100, "", 256))
+        self.assertTrue(generate.reasoning_past_cap(256 * 4 + 1, "", 256))
+        self.assertFalse(generate.reasoning_past_cap(5000, '{"text": "hi"}', 256))
+        self.assertFalse(generate.reasoning_past_cap(5000, "", 0))
+
+    def test_flag_and_env_override_toml(self) -> None:
+        args = argparse.Namespace(
+            base_url="http://10.0.0.1:1/v1",
+            qwen=None,
+            gpt="flag-gpt",
+            minicpm=None,
+            mistral=None,
+        )
+        config = {"base_url": "http://192.168.0.2:9977", "models": {"gpt": "toml-gpt", "qwen": "toml-qwen"}}
+        generate.apply_local(args, config, env={"INTENT_QWEN": "env-qwen"})
+        self.assertEqual(args.base_url, "http://10.0.0.1:1/v1")
+        self.assertEqual(args.gpt, "flag-gpt")
+        self.assertEqual(args.qwen, "env-qwen")
+
+    def test_one_model_does_its_checks_before_the_next_write(self) -> None:
+        ids = {"qwen": "qwen/qwen4", "gpt": "openai/gpt-oss-20b", "minicpm": "minicpm"}
+        self.assertEqual(
+            [model for model, _effort in generate.checker_pair("qwen", ids)],
+            ["minicpm", "openai/gpt-oss-20b"],
+        )
+        self.assertEqual(
+            [model for model, _effort in generate.checker_pair("gpt", ids)],
+            ["minicpm", "qwen/qwen4"],
+        )
+        targets = generate.targets_from(4, 4, 4)
+        counts = generate.empty_counts()
+        done = generate.empty_counts()
+        self.assertIn("no_tool", generate.pending_writes("qwen", counts, done, targets, 12, set(), set()))
+        self.assertEqual(
+            generate.pending_writes("qwen", counts, done, targets, 12, set(), {("qwen", "no_tool")}),
+            [label for label in generate.BATCH_LABELS if label != "no_tool"],
+        )
+
+    def test_progress_line_names_every_label(self) -> None:
+        counts = generate.empty_counts()
+        counts["no_tool"]["qwen"] = 10
+        counts["web_search"]["gpt"] = 4
+        targets = generate.targets_from(200, 300, 200)
+        line = generate.progress_line(counts, targets)
+        self.assertIn("no_tool 10/300", line)
+        self.assertIn("web_search 4/200", line)
+        self.assertIn("mixed 0/200", line)
+
+    def test_load_local_reads_file_and_missing_is_empty(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "local.toml"
+            path.write_text('base_url = "http://127.0.0.1:9"\n[models]\ngpt = "openai/gpt-oss-20b"\n', encoding="utf-8")
+            loaded = generate.load_local(path)
+            self.assertEqual(loaded["models"]["gpt"], "openai/gpt-oss-20b")
+            self.assertEqual(generate.load_local(Path(tmp) / "missing.toml"), {})
 
 
 class HoldoutFileTests(unittest.TestCase):

@@ -1,0 +1,12 @@
+# Copy to local.toml. That file is gitignored.
+# A host with no path is treated as the OpenAI base: http://HOST:PORT/v1
+base_url = "http://127.0.0.1:1234/v1"
+
+# Checkers stop if reasoning runs past this many tokens before the answer. 0 disables the stop.
+reasoning_cap = 256
+
+[models]
+qwen = "qwen/qwen4-35b-a3b"
+gpt = "openai/gpt-oss-20b"
+minicpm = "minicpm5-15b-a2.5b"
+mistral = "mistralai/mistral-small-3.2"

@@ -24,22 +24,22 @@ A plain tool line or a `no_tool` line is kept when 2 of 3 votes match. The store
 
 ## Run
 
-From this directory:
+From the repo root, with `intent-classifier/local.toml` filled in:
 
 ```
-uv run --with httpx python generate.py --base-url URL --gpt MODEL
+uv run --with httpx python intent-classifier/generate.py
 ```
 
-`--base-url` is LM Studio's OpenAI-compatible base, the one that ends in `/v1`. You can set `INTENT_BASE_URL`, `INTENT_GPT`, `INTENT_QWEN`, and `INTENT_MINICPM` instead of the flags. The seed is 20261214. Temperature 0.9 will not replay the same text.
+`local.toml` is gitignored. Copy `local.example.toml` and set `base_url` plus the model ids. A host with no path gets `/v1` added. Flags and `INTENT_BASE_URL`, `INTENT_GPT`, `INTENT_QWEN`, `INTENT_MINICPM`, and `INTENT_MISTRAL` override the file. The seed is 20261214. Temperature 0.9 will not replay the same text.
 
-The same command resumes. It skips a finished batch file and ignores a leftover temp file. Stop it and start it again with the same flags.
+The script prints each model call, how long it took, and the running keep count for every label. A pass runs every waiting call for one model before it switches, so LM Studio can keep that model loaded. `reasoning_cap` in `local.toml` stops a checker that reasons for more than that many tokens before the answer. The default is 256. The script retries that call once. The same command resumes. It skips a finished batch file and ignores a leftover temp file. Stop it and start it again with the same flags.
 
 After the run, `notes.md` has the quantization reported by LM Studio, the keep rate per label and per writer, how often each checker disagrees with the writer, and how often the tiebreaker was called. `data/train.jsonl` is the kept set.
 
 Spot check before any training:
 
 ```
-uv run --with httpx python generate.py --sample 30
+uv run --with httpx python intent-classifier/generate.py --sample 30
 ```
 
 That prints 30 kept lines, shuffled with the same seed, and rewrites `data/train.jsonl` from `data/gen/`.
@@ -61,7 +61,7 @@ Zip `data/gen/` onto the write-up when you keep a copy. Do not commit it.
 ## Tests
 
 ```
-python test_generate.py
+python intent-classifier/test_generate.py
 ```
 
 The tests cover voting, the writer half cap, resume, and normalized dedupe. They do not call a model.

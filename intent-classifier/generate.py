@@ -3,8 +3,8 @@
 Writers alternate. MiniCPM checks every line, and the writer that did not
 write the line checks it too. A restart skips finished batch files.
 
-    uv run --with httpx python generate.py --base-url URL --gpt MODEL
-    uv run --with httpx python generate.py --sample 30
+    uv run --with httpx python intent-classifier/generate.py
+    uv run --with httpx python intent-classifier/generate.py --sample 30
 
 Load Qwen4, GPT-OSS 20B, and MiniCPM before the first command. The script
 does not load or unload models.
@@ -18,6 +18,8 @@ import os
 import random
 import re
 import sys
+import time
+import tomllib
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -27,6 +29,7 @@ GEN_DIR = ROOT / "data" / "gen"
 TRAIN_PATH = ROOT / "data" / "train.jsonl"
 TEST_PATH = ROOT / "data" / "test.jsonl"
 NOTES_PATH = ROOT / "notes.md"
+LOCAL_PATH = ROOT / "local.toml"
 
 TOOLS = (
     "no_tool",
@@ -47,6 +50,8 @@ DEFAULT_BATCH = 50
 DEFAULT_MAX_BATCHES = 12
 DEFAULT_SEED = 20261214
 MAX_TOKENS = 8192
+DEFAULT_REASONING_CAP = 256
+CHARS_PER_TOKEN = 4
 QWEN_DEFAULT = "qwen/qwen4-35b-a3b"
 MINICPM_DEFAULT = "minicpm5-15b-a2.5b"
 
@@ -436,7 +441,7 @@ def read_batch(path: Path) -> list[dict]:
         if not line.strip():
             continue
         row = json.loads(line)
-        if row.get("complete"):
+        if "complete" in row and "text" not in row:
             continue
         rows.append(row)
     return rows
@@ -451,6 +456,13 @@ def load_records(gen_dir: Path) -> list[dict]:
             continue
         records.extend(read_batch(path))
     return records
+
+
+def ensure_dirs(*paths: Path) -> None:
+    """Create each directory. A file path creates its parent."""
+    for path in paths:
+        directory = path if path.suffix == "" else path.parent
+        directory.mkdir(parents=True, exist_ok=True)
 
 
 def write_batch(path: Path, rows: list[dict], trailer: dict) -> None:
@@ -470,6 +482,21 @@ def write_jsonl(path: Path, rows: list[dict]) -> None:
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
+def reasoning_piece(delta: dict) -> str:
+    for key in ("reasoning_content", "reasoning"):
+        value = delta.get(key)
+        if isinstance(value, str) and value:
+            return value
+    return ""
+
+
+def reasoning_past_cap(reasoning_chars: int, content: str, cap_tokens: int) -> bool:
+    """True when reasoning ran past the cap and the answer has not started."""
+    if cap_tokens <= 0 or content:
+        return False
+    return reasoning_chars > cap_tokens * CHARS_PER_TOKEN
+
+
 def chat(
     base: str,
     model: str,
@@ -477,6 +504,7 @@ def chat(
     temperature: float,
     seed: int | None = None,
     reasoning: str | None = None,
+    reasoning_cap: int | None = None,
 ) -> tuple[str, int, str]:
     import httpx
 
@@ -490,10 +518,19 @@ def chat(
         body["seed"] = seed
     if reasoning is not None:
         body["reasoning_effort"] = reasoning
+    cap = reasoning_cap or 0
+    if cap > 0:
+        body["stream"] = True
     url = base.rstrip("/") + "/chat/completions"
     timeout = httpx.Timeout(900.0, connect=10.0)
     try:
         with httpx.Client(timeout=timeout) as client:
+            if cap > 0:
+                with client.stream("POST", url, json=body) as response:
+                    if response.status_code >= 400:
+                        response.read()
+                        raise BatchFailed(f"HTTP {response.status_code}: {response.text[:300]}")
+                    return read_capped_stream(response, cap)
             response = client.post(url, json=body)
     except httpx.HTTPError as error:
         raise BatchFailed(str(error)) from error
@@ -510,6 +547,43 @@ def chat(
     return content, reasoning_tokens, finish
 
 
+def read_capped_stream(response, cap_tokens: int) -> tuple[str, int, str]:
+    """Read a streamed reply. Stop if reasoning runs past the cap before the answer."""
+    content: list[str] = []
+    reasoning_chars = 0
+    finish = ""
+    reported = 0
+    for line in response.iter_lines():
+        if not line.startswith("data:"):
+            continue
+        data = line[5:].strip()
+        if data == "[DONE]":
+            break
+        chunk = json.loads(data)
+        choice = (chunk.get("choices") or [{}])[0]
+        delta = choice.get("delta") or {}
+        reasoning_chars += len(reasoning_piece(delta))
+        piece = delta.get("content")
+        if isinstance(piece, str):
+            content.append(piece)
+        if choice.get("finish_reason"):
+            finish = choice["finish_reason"]
+        details = ((chunk.get("usage") or {}).get("completion_tokens_details") or {})
+        if details.get("reasoning_tokens"):
+            reported = int(details["reasoning_tokens"])
+        answer = "".join(content)
+        if reasoning_past_cap(reasoning_chars, answer, cap_tokens):
+            log(f"  reasoning cut at {cap_tokens} tokens")
+            return answer, cap_tokens, "reasoning_cap"
+    answer = "".join(content)
+    tokens = reported or (reasoning_chars // CHARS_PER_TOKEN)
+    return answer, tokens, finish
+
+
+def log(message: str) -> None:
+    print(message, flush=True)
+
+
 def call_json(
     base: str,
     model: str,
@@ -518,15 +592,25 @@ def call_json(
     seed: int | None,
     reasoning: str | None,
     expect: int | None = None,
+    reasoning_cap: int | None = None,
 ) -> tuple[list[dict], int]:
     last_error = "no attempt"
-    for _ in range(2):
+    for attempt in range(2):
+        if attempt:
+            log(f"  retry after {last_error}")
+        sent = prompt
+        if attempt and reasoning_cap:
+            sent = prompt + "\nDo not reason. Return the JSON lines now.\n"
         try:
-            content, reasoning_tokens, finish = chat(base, model, prompt, temperature, seed, reasoning)
+            content, reasoning_tokens, finish = chat(
+                base, model, sent, temperature, seed, reasoning, reasoning_cap
+            )
         except BatchFailed as error:
             last_error = str(error)
             continue
         try:
+            if finish == "reasoning_cap":
+                raise ValueError(f"reasoning cut at {reasoning_cap} tokens")
             if finish == "length":
                 raise ValueError("output hit max_tokens")
             rows = parse_jsonl(content)
@@ -536,6 +620,27 @@ def call_json(
         except (ValueError, json.JSONDecodeError) as error:
             last_error = str(error)
     raise BatchFailed(last_error)
+
+
+def call_logged(
+    base: str,
+    model: str,
+    prompt: str,
+    temperature: float,
+    seed: int | None,
+    reasoning: str | None,
+    role: str,
+    expect: int | None = None,
+    reasoning_cap: int | None = None,
+) -> tuple[list[dict], int]:
+    """One model call, with a start line and the elapsed time."""
+    log(f"  {role} {model}")
+    started = time.perf_counter()
+    rows, tokens = call_json(base, model, prompt, temperature, seed, reasoning, expect, reasoning_cap)
+    elapsed = time.perf_counter() - started
+    reasoning_note = f", reasoning tokens {tokens}" if tokens else ""
+    log(f"  {role} finished in {elapsed:.0f}s, {len(rows)} lines{reasoning_note}")
+    return rows, tokens
 
 
 def model_info(base: str) -> list[dict]:
@@ -585,7 +690,68 @@ def apply_decision(record: dict, decision: dict, tie: dict | None) -> None:
     record["tiebreak"] = tie
 
 
-def run_batch(
+def checker_pair(writer: str, model_ids: dict[str, str]) -> list[tuple[str, str | None]]:
+    """MiniCPM checks every line. The other writer checks the lines it did not write."""
+    if writer == "qwen":
+        return [(model_ids["minicpm"], "none"), (model_ids["gpt"], "low")]
+    return [(model_ids["minicpm"], "none"), (model_ids["qwen"], "none")]
+
+
+def pending_writes(
+    writer: str,
+    counts: dict,
+    done: dict,
+    targets: dict[str, int],
+    max_batches: int,
+    blocked: set[tuple[str, str]],
+    in_flight: set[tuple[str, str]],
+) -> list[str]:
+    """Labels this writer should generate. An unfinished batch blocks a second one."""
+    labels = []
+    for label in BATCH_LABELS:
+        if (writer, label) in blocked or (writer, label) in in_flight:
+            continue
+        if done[label][writer] >= max_batches:
+            continue
+        if not writer_room(counts, label, writer, targets):
+            continue
+        labels.append(label)
+    return labels
+
+
+def load_batches(gen_dir: Path) -> list[dict]:
+    if not gen_dir.exists():
+        return []
+    found = []
+    for path in sorted(gen_dir.glob("*.jsonl")):
+        if path.name.endswith(".tmp"):
+            continue
+        rows, trailer = read_saved(path)
+        found.append({"path": path, "rows": rows, "trailer": trailer})
+    return found
+
+
+def read_saved(path: Path) -> tuple[list[dict], dict]:
+    rows = []
+    trailer = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        if "complete" in row and "text" not in row:
+            trailer = row
+            continue
+        rows.append(row)
+    return rows, trailer
+
+
+def is_voted(record: dict) -> bool:
+    if record.get("drop_reason") == "illegal_labels":
+        return True
+    return record.get("votes") is not None or bool(record.get("drop_reason"))
+
+
+def produce_lines(
     base: str,
     label: str,
     writer: str,
@@ -594,13 +760,13 @@ def run_batch(
     batch_size: int,
     seed: int,
     note: str | None,
-    tiebreak: bool,
-    mistral: str | None,
 ) -> tuple[list[dict], dict]:
     source = model_ids[writer]
     prompt = generate_prompt(label, batch_size, run, note)
     reasoning = "low" if writer == "gpt" else None
-    raw_rows, writer_reasoning = call_json(base, source, prompt, 0.9, seed, reasoning)
+    raw_rows, writer_reasoning = call_logged(
+        base, source, prompt, 0.9, seed, reasoning, f"write {batch_size} {label}"
+    )
     prepared = []
     records = []
     for row in raw_rows:
@@ -632,97 +798,70 @@ def run_batch(
         record["hard"] = clean["hard"]
         prepared.append(record)
         records.append(record)
-    reasoning_log = [{"model": source, "role": "writer", "reasoning_tokens": writer_reasoning}]
-    if writer == "qwen":
-        checker_specs = [(model_ids["minicpm"], None), (model_ids["gpt"], "low")]
-    else:
-        checker_specs = [(model_ids["minicpm"], None), (model_ids["qwen"], "none")]
-    checker_models = [model for model, _effort in checker_specs]
-    if not prepared:
-        trailer = {
-            "complete": True,
-            "batch_label": label,
-            "writer": writer,
-            "source_model": source,
-            "checker_models": [],
-            "run": run,
-            "seed": seed,
-            "calls": reasoning_log,
-        }
-        return records, trailer
-
-    checker_outputs: list[tuple[list[dict], int]] = []
-    payload = [
-        {"text": row["text"], "labels": row["writer_labels"], "lang": "en", "hard": row["hard"]}
-        for row in prepared
-    ]
-    for model, effort in checker_specs:
-        parsed, tokens = call_json(
-            base, model, check_prompt(payload), 0, None, effort, expect=len(prepared)
-        )
-        checker_outputs.append((parsed, tokens))
-        reasoning_log.append({"model": model, "role": "checker", "reasoning_tokens": tokens, "effort": effort})
-
-    for index, record in enumerate(prepared):
-        checks = []
-        label_votes = []
-        for parsed, _tokens in checker_outputs:
-            item = parsed[index]
-            labels = item.get("labels")
-            checks.append(
-                {
-                    "labels": labels,
-                    "agree": item.get("agree"),
-                    "note": item.get("note") or "",
-                }
-            )
-            label_votes.append(labels)
-        record["checks"] = checks
-        record["checker_models"] = checker_models
-        record["checker_labels"] = label_votes
-        decision = decide(record["writer_labels"], label_votes, record["hard"], label)
-        tie_record = None
-        if decision["need_tie"] and tiebreak and mistral:
-            tie_rows, tie_tokens = call_json(
-                base,
-                mistral,
-                check_prompt([payload[index]]),
-                0,
-                None,
-                None,
-                expect=1,
-            )
-            reasoning_log.append({"model": mistral, "role": "tiebreak", "reasoning_tokens": tie_tokens})
-            tie_labels = tie_rows[0].get("labels") if tie_rows else None
-            tie_record = {"model": mistral, "labels": tie_labels}
-            decision = decide(
-                record["writer_labels"],
-                label_votes,
-                record["hard"],
-                label,
-                tie_labels,
-                tie_offered=True,
-            )
-        elif decision["need_tie"]:
-            decision = decide(
-                record["writer_labels"],
-                label_votes,
-                record["hard"],
-                label,
-                tie_offered=True,
-            )
-        apply_decision(record, decision, tie_record)
+    calls = [{"model": source, "role": "writer", "reasoning_tokens": writer_reasoning}]
+    pair = checker_pair(writer, model_ids)
     trailer = {
-        "complete": True,
+        "complete": not prepared,
         "batch_label": label,
         "writer": writer,
         "source_model": source,
-        "checker_models": checker_models,
+        "checker_models": [model for model, _effort in pair],
+        "checkers_done": [],
         "run": run,
         "seed": seed,
-        "calls": reasoning_log,
+        "calls": calls,
     }
     return records, trailer
+
+
+def checkable_rows(rows: list[dict]) -> list[dict]:
+    return [row for row in rows if row.get("drop_reason") != "illegal_labels" and row.get("writer_labels")]
+
+
+def store_checker(rows: list[dict], parsed: list[dict], model: str) -> None:
+    """Attach one checker's labels. Illegal writer lines are left out of the batch."""
+    usable = checkable_rows(rows)
+    for record, item in zip(usable, parsed):
+        found = record.setdefault("checks_by_model", {})
+        found[model] = {
+            "labels": item.get("labels"),
+            "agree": item.get("agree"),
+            "note": item.get("note") or "",
+        }
+
+
+def vote_record(
+    record: dict,
+    writer: str,
+    model_ids: dict[str, str],
+    tie_labels: object | None = None,
+    tie_ready: bool = False,
+) -> bool:
+    """Vote when both checkers are stored. A 1-1-1 split waits until the tiebreaker is ready."""
+    if is_voted(record):
+        return True
+    models = [model for model, _effort in checker_pair(writer, model_ids)]
+    found = record.get("checks_by_model") or {}
+    if any(model not in found for model in models):
+        return False
+    label_votes = [found[model]["labels"] for model in models]
+    decision = decide(record["writer_labels"], label_votes, record["hard"], record["batch_label"])
+    if decision["need_tie"] and not tie_ready:
+        return False
+    if decision["need_tie"]:
+        decision = decide(
+            record["writer_labels"],
+            label_votes,
+            record["hard"],
+            record["batch_label"],
+            tie_labels,
+            tie_offered=True,
+        )
+    apply_decision(record, decision, {"model": "tiebreak", "labels": tie_labels} if tie_labels is not None else None)
+    record["checker_models"] = models
+    record["checker_labels"] = label_votes
+    record["checks"] = [found[model] for model in models]
+    return True
 
 
 def sample_rows(rows: list[dict], count: int, seed: int) -> list[dict]:
@@ -810,6 +949,49 @@ def render_notes(summary: dict, info_lines: list[str], seed: int) -> str:
     return "\n".join(lines)
 
 
+def normalize_base(url: str) -> str:
+    """Use the OpenAI base. A host with no path gets /v1."""
+    url = url.strip().rstrip("/")
+    if not url:
+        return ""
+    if urlsplit(url).path in ("", "/"):
+        return url + "/v1"
+    return url
+
+
+def load_local(path: Path) -> dict:
+    """Read the gitignored local.toml. A missing file is an empty config."""
+    if not path.is_file():
+        return {}
+    with path.open("rb") as handle:
+        data = tomllib.load(handle)
+    return data if isinstance(data, dict) else {}
+
+
+def apply_local(args: argparse.Namespace, config: dict, env: dict[str, str] | None = None) -> None:
+    """Fill empty settings from the environment, then local.toml, then built-in defaults."""
+    env = os.environ if env is None else env
+    models = config.get("models") if isinstance(config.get("models"), dict) else {}
+
+    def pick(current: str | None, env_key: str, toml_value: object, fallback: str = "") -> str:
+        if current:
+            return str(current)
+        if env.get(env_key):
+            return str(env[env_key])
+        if toml_value:
+            return str(toml_value)
+        return fallback
+
+    args.base_url = normalize_base(pick(args.base_url, "INTENT_BASE_URL", config.get("base_url")))
+    args.qwen = pick(args.qwen, "INTENT_QWEN", models.get("qwen"), QWEN_DEFAULT)
+    args.gpt = pick(args.gpt, "INTENT_GPT", models.get("gpt"))
+    args.minicpm = pick(args.minicpm, "INTENT_MINICPM", models.get("minicpm"), MINICPM_DEFAULT)
+    args.mistral = pick(args.mistral, "INTENT_MISTRAL", models.get("mistral"))
+    if getattr(args, "reasoning_cap", None) is None:
+        raw_cap = config.get("reasoning_cap")
+        args.reasoning_cap = int(raw_cap) if raw_cap is not None else DEFAULT_REASONING_CAP
+
+
 def require_models(ids: list[str]) -> None:
     for model in ids:
         if "gemma" in model.lower():
@@ -820,11 +1002,13 @@ def require_models(ids: list[str]) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Generate English intent lines and cross-check the labels.")
-    parser.add_argument("--base-url", default=os.environ.get("INTENT_BASE_URL", ""))
-    parser.add_argument("--qwen", default=os.environ.get("INTENT_QWEN", QWEN_DEFAULT))
-    parser.add_argument("--gpt", default=os.environ.get("INTENT_GPT", ""))
-    parser.add_argument("--minicpm", default=os.environ.get("INTENT_MINICPM", MINICPM_DEFAULT))
-    parser.add_argument("--mistral", default=os.environ.get("INTENT_MISTRAL", ""))
+    parser.add_argument("--config", type=Path, default=LOCAL_PATH)
+    parser.add_argument("--base-url", default=None)
+    parser.add_argument("--qwen", default=None)
+    parser.add_argument("--gpt", default=None)
+    parser.add_argument("--minicpm", default=None)
+    parser.add_argument("--mistral", default=None)
+    parser.add_argument("--reasoning-cap", type=int, default=None)
     parser.add_argument("--tiebreak", action="store_true")
     parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
     parser.add_argument("--batch-size", type=int, default=DEFAULT_BATCH)
@@ -847,80 +1031,291 @@ def publish(records: list[dict], holdout: set[str], targets: dict[str, int], tra
     return chosen
 
 
+def progress_line(counts: dict, targets: dict[str, int]) -> str:
+    """One line of kept lines against each label's target."""
+    parts = []
+    for label in BATCH_LABELS:
+        total = counts[label]["qwen"] + counts[label]["gpt"]
+        parts.append(f"{label} {total}/{targets[label]}")
+    return ", ".join(parts)
+
+
 def print_sample(rows: list[dict], count: int, seed: int) -> None:
     for row in sample_rows(rows, count, seed):
         print(json.dumps(train_row(row), ensure_ascii=False))
 
 
+def save_batch(batch: dict) -> None:
+    write_batch(batch["path"], batch["rows"], batch["trailer"])
+
+
+def missing_checker(batch: dict, model: str) -> bool:
+    trailer = batch["trailer"]
+    if trailer.get("complete"):
+        return False
+    if model not in (trailer.get("checker_models") or []):
+        return False
+    return model not in (trailer.get("checkers_done") or [])
+
+
+def run_one_check(
+    base: str,
+    batch: dict,
+    model: str,
+    effort: str | None,
+    failed: set[tuple[str, str]],
+    reasoning_cap: int = 0,
+) -> bool:
+    key = (str(batch["path"]), model)
+    if key in failed or not missing_checker(batch, model):
+        return False
+    usable = checkable_rows(batch["rows"])
+    label = batch["trailer"].get("batch_label") or ""
+    if not usable:
+        done = batch["trailer"].setdefault("checkers_done", [])
+        if model not in done:
+            done.append(model)
+        save_batch(batch)
+        return True
+    try:
+        parsed, tokens = call_logged(
+            base,
+            model,
+            check_prompt(
+                [
+                    {"text": row["text"], "labels": row["writer_labels"], "lang": "en", "hard": row["hard"]}
+                    for row in usable
+                ]
+            ),
+            0,
+            None,
+            effort,
+            f"check {len(usable)} {label}",
+            expect=len(usable),
+            reasoning_cap=reasoning_cap,
+        )
+    except BatchFailed as error:
+        log(f"  skipped: {error}")
+        failed.add(key)
+        return False
+    store_checker(batch["rows"], parsed, model)
+    done = batch["trailer"].setdefault("checkers_done", [])
+    if model not in done:
+        done.append(model)
+    batch["trailer"].setdefault("calls", []).append(
+        {"model": model, "role": "checker", "reasoning_tokens": tokens, "effort": effort}
+    )
+    save_batch(batch)
+    if effort == "none" and tokens:
+        log(f"  {model} still used {tokens} reasoning tokens")
+    return True
+
+
+def vote_open(batches: list[dict], model_ids: dict[str, str], tie_ready: bool) -> int:
+    """Finish any batch whose checkers are both in. Returns how many became complete."""
+    finished = 0
+    for batch in batches:
+        if batch["trailer"].get("complete"):
+            continue
+        writer = batch["trailer"].get("writer")
+        if writer not in WRITERS:
+            continue
+        for record in checkable_rows(batch["rows"]):
+            tie = record.get("tiebreak") or {}
+            ready = tie_ready or bool(record.get("tiebreak"))
+            vote_record(record, writer, model_ids, tie.get("labels"), ready)
+        if checkable_rows(batch["rows"]) and all(is_voted(row) for row in checkable_rows(batch["rows"])):
+            batch["trailer"]["complete"] = True
+            finished += 1
+        save_batch(batch)
+    return finished
+
+
+def tie_lines(batches: list[dict], model_ids: dict[str, str]) -> list[tuple[dict, dict]]:
+    waiting = []
+    for batch in batches:
+        if batch["trailer"].get("complete"):
+            continue
+        writer = batch["trailer"].get("writer")
+        if writer not in WRITERS:
+            continue
+        for record in checkable_rows(batch["rows"]):
+            if is_voted(record) or record.get("tiebreak"):
+                continue
+            models = [model for model, _effort in checker_pair(writer, model_ids)]
+            found = record.get("checks_by_model") or {}
+            if any(model not in found for model in models):
+                continue
+            decision = decide(
+                record["writer_labels"],
+                [found[model]["labels"] for model in models],
+                record["hard"],
+                record["batch_label"],
+            )
+            if decision["need_tie"]:
+                waiting.append((batch, record))
+    return waiting
+
+
+def run_pass(
+    args: argparse.Namespace,
+    model_ids: dict[str, str],
+    holdout: set[str],
+    targets: dict[str, int],
+    blocked: set[tuple[str, str]],
+    failed_checks: set[tuple[str, str]],
+) -> bool:
+    """One pass: Qwen, then GPT-OSS, then MiniCPM, then the tiebreaker. True if work was saved."""
+    acted = False
+    batches = load_batches(args.gen_dir)
+    if vote_open(batches, model_ids, tie_ready=not args.tiebreak):
+        acted = True
+        batches = load_batches(args.gen_dir)
+    records = load_records(args.gen_dir)
+    chosen = select_train(records, holdout, targets)
+    counts = count_selected(chosen)
+    done = batches_done(args.gen_dir, model_ids)
+    in_flight = {
+        (batch["trailer"].get("writer"), batch["trailer"].get("batch_label"))
+        for batch in batches
+        if not batch["trailer"].get("complete")
+    }
+    # Qwen checks GPT's lines with reasoning off. GPT checks Qwen's lines at low effort.
+    efforts = {model_ids["qwen"]: "none", model_ids["gpt"]: "low", model_ids["minicpm"]: "none"}
+    for writer in ("qwen", "gpt", "minicpm"):
+        model = model_ids[writer]
+        checks = [batch for batch in load_batches(args.gen_dir) if missing_checker(batch, model)]
+        writes = (
+            pending_writes(writer, counts, done, targets, args.max_batches, blocked, in_flight)
+            if writer in WRITERS
+            else []
+        )
+        if not checks and not writes:
+            continue
+        if writes:
+            log(f"{writer} session: {len(checks)} checks, then {len(writes)} writes")
+        else:
+            log(f"{writer} session: {len(checks)} checks")
+        for batch in checks:
+            if run_one_check(
+                args.base_url,
+                batch,
+                model,
+                efforts[model],
+                failed_checks,
+                args.reasoning_cap if efforts[model] == "none" else 0,
+            ):
+                acted = True
+        for label in writes:
+            note = None
+            if kept_batch_count(records, label) >= 2:
+                note = hard_note(*hard_tally(chosen, label))
+            run = next_run(args.gen_dir, model, label)
+            log(f"{label} {writer} batch {run}")
+            try:
+                rows, trailer = produce_lines(
+                    args.base_url, label, writer, model_ids, run, args.batch_size, args.seed, note
+                )
+            except BatchFailed as error:
+                log(f"  skipped: {error}")
+                blocked.add((writer, label))
+                continue
+            path = batch_path(args.gen_dir, model, label, run)
+            write_batch(path, rows, trailer)
+            in_flight.add((writer, label))
+            done[label][writer] += 1
+            acted = True
+            if trailer.get("complete"):
+                kept = sum(1 for row in rows if row.get("vote_keep"))
+                log(f"  kept {kept} of {len(rows)}; no usable lines to check")
+    if args.tiebreak and args.mistral:
+        waiting = tie_lines(load_batches(args.gen_dir), model_ids)
+        if waiting:
+            log(f"mistral session: {len(waiting)} tiebreaks")
+            for batch, record in waiting:
+                try:
+                    parsed, tokens = call_logged(
+                        args.base_url,
+                        args.mistral,
+                        check_prompt(
+                            [
+                                {
+                                    "text": record["text"],
+                                    "labels": record["writer_labels"],
+                                    "lang": "en",
+                                    "hard": record["hard"],
+                                }
+                            ]
+                        ),
+                        0,
+                        None,
+                        None,
+                        f"tiebreak {record.get('batch_label')}",
+                        expect=1,
+                        reasoning_cap=args.reasoning_cap,
+                    )
+                except BatchFailed as error:
+                    log(f"  skipped: {error}")
+                    continue
+                record["tiebreak"] = {"model": args.mistral, "labels": parsed[0].get("labels") if parsed else None}
+                batch["trailer"].setdefault("calls", []).append(
+                    {"model": args.mistral, "role": "tiebreak", "reasoning_tokens": tokens}
+                )
+                save_batch(batch)
+                acted = True
+    finished = vote_open(load_batches(args.gen_dir), model_ids, tie_ready=not args.tiebreak)
+    if finished:
+        acted = True
+        counts = count_selected(select_train(load_records(args.gen_dir), holdout, targets))
+        log("kept so far: " + progress_line(counts, targets))
+    return acted
+
+
 def generate(args: argparse.Namespace) -> None:
     if not args.base_url:
-        raise SystemExit("Pass --base-url or set INTENT_BASE_URL.")
+        raise SystemExit("Pass --base-url, set INTENT_BASE_URL, or set base_url in local.toml.")
     if not args.gpt:
-        raise SystemExit("Pass --gpt or set INTENT_GPT. This repo does not record the GPT-OSS model id.")
+        raise SystemExit("Pass --gpt, set INTENT_GPT, or set models.gpt in local.toml.")
     if args.tiebreak and not args.mistral:
-        raise SystemExit("Pass --mistral or set INTENT_MISTRAL when using --tiebreak.")
+        raise SystemExit("Pass --mistral, set INTENT_MISTRAL, or set models.mistral in local.toml.")
     model_ids = {"qwen": args.qwen, "gpt": args.gpt, "minicpm": args.minicpm}
     watched = [args.qwen, args.gpt, args.minicpm]
     if args.mistral:
         watched.append(args.mistral)
     require_models(watched)
+    ensure_dirs(args.gen_dir, args.train, args.notes)
     targets = targets_from(args.target, args.target_no_tool, args.target_mixed)
     holdout = load_holdout(args.test, args.cetiscope)
     items = model_info(args.base_url)
     info = [info_line(items, model) for model in watched]
+    log(f"server {args.base_url}")
+    for line in info:
+        log(f"  {line}")
     blocked: set[tuple[str, str]] = set()
-    last: str | None = None
+    failed_checks: set[tuple[str, str]] = set()
+    started_run = time.perf_counter()
+    opening = select_train(load_records(args.gen_dir), holdout, targets)
+    log("kept so far: " + progress_line(count_selected(opening), targets))
+    log("Each pass keeps one model loaded: its checks, then its writes.")
     while True:
-        records = load_records(args.gen_dir)
-        chosen = select_train(records, holdout, targets)
-        counts = count_selected(chosen)
-        done = batches_done(args.gen_dir, model_ids)
-        request = next_request(counts, done, targets, args.max_batches, last, blocked)
-        if request is None:
+        if not run_pass(args, model_ids, holdout, targets, blocked, failed_checks):
             break
-        label, writer = request
-        run = next_run(args.gen_dir, model_ids[writer], label)
-        note = None
-        if kept_batch_count(records, label) >= 2:
-            note = hard_note(*hard_tally(chosen, label))
-        print(f"{label} {writer} batch {run}", flush=True)
-        try:
-            batch_rows, trailer = run_batch(
-                args.base_url,
-                label,
-                writer,
-                model_ids,
-                run,
-                args.batch_size,
-                args.seed,
-                note,
-                args.tiebreak,
-                args.mistral or None,
-            )
-        except BatchFailed as error:
-            print(f"  skipped: {error}", flush=True)
-            blocked.add((label, writer))
-            continue
-        path = batch_path(args.gen_dir, model_ids[writer], label, run)
-        write_batch(path, batch_rows, trailer)
-        kept = sum(1 for row in batch_rows if row.get("vote_keep"))
-        for call in trailer["calls"]:
-            tokens = call["reasoning_tokens"]
-            if call["role"] == "checker" and call["model"] == args.qwen and tokens:
-                print(f"  qwen checker reasoning_tokens={tokens}", flush=True)
-        print(f"  kept {kept} of {len(batch_rows)}", flush=True)
-        last = writer
     records = load_records(args.gen_dir)
     chosen = publish(records, holdout, targets, args.train)
     summary = summarize(records, chosen, targets)
+    ensure_dirs(args.notes)
     args.notes.write_text(render_notes(summary, info, args.seed), encoding="utf-8")
-    print(f"train {len(chosen)} lines -> {args.train}")
-    print(f"notes -> {args.notes}")
+    elapsed = time.perf_counter() - started_run
+    log(f"done in {elapsed / 60:.0f} min. " + progress_line(count_selected(chosen), targets))
+    log(f"train {len(chosen)} lines -> {args.train}")
+    log(f"notes -> {args.notes}")
 
 
 def main() -> None:
     args = build_parser().parse_args()
+    apply_local(args, load_local(args.config))
     if args.sample:
+        ensure_dirs(args.gen_dir, args.train)
         targets = targets_from(args.target, args.target_no_tool, args.target_mixed)
         holdout = load_holdout(args.test, args.cetiscope)
         records = load_records(args.gen_dir)
