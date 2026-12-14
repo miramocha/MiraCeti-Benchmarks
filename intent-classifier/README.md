@@ -34,7 +34,7 @@ uv run --with httpx python intent-classifier/generate.py
 
 The script prints each model call, how long it took, and the running keep count for every label. A pass runs every waiting call for one model before it switches, so LM Studio can keep that model loaded. `reasoning_cap` in `local.toml` stops a checker that reasons for more than that many tokens before the answer. The default is 256. The script retries that call once. The same command resumes. It skips a finished batch file and ignores a leftover temp file. Stop it and start it again with the same flags.
 
-After the run, `notes.md` has the quantization reported by LM Studio, the keep rate per label and per writer, how often each checker disagrees with the writer, and how often the tiebreaker was called. `data/train.jsonl` is the kept set.
+After the run, `notes.md` has the quantization reported by LM Studio, the keep rate per label and per writer, how often each checker disagrees with the writer, and how often the tiebreaker was called. The last section counts lines in `data/train.jsonl` by writer, the per-writer cap, and how many of those lines are hard.
 
 Spot check before any training:
 

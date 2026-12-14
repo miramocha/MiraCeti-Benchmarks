@@ -354,6 +354,15 @@ def count_selected(rows: list[dict]) -> dict[str, dict[str, int]]:
     return counts
 
 
+def hard_counts(rows: list[dict]) -> dict[str, int]:
+    """Hard lines in the kept set, by the label they landed under."""
+    counts = {label: 0 for label in BATCH_LABELS}
+    for row in rows:
+        if row.get("hard"):
+            counts[kept_label_name(row["labels"])] += 1
+    return counts
+
+
 def hard_tally(rows: list[dict], label: str) -> tuple[int, int]:
     matched = [row for row in rows if kept_label_name(row["labels"]) == label]
     hard = sum(1 for row in matched if row.get("hard"))
@@ -903,6 +912,7 @@ def summarize(records: list[dict], chosen: list[dict], targets: dict[str, int]) 
         "checked": checked,
         "tiebreaks": tiebreaks,
         "in_train": in_train,
+        "hard_in_train": hard_counts(chosen),
         "targets": targets,
     }
 
@@ -942,8 +952,10 @@ def render_notes(summary: dict, info_lines: list[str], seed: int) -> str:
         counts = summary["in_train"][label]
         target = summary["targets"][label]
         total = counts["qwen"] + counts["gpt"]
+        hard = summary["hard_in_train"][label]
         lines.append(
-            f"- {label}: {total} of {target} (qwen {counts['qwen']}, gpt {counts['gpt']}, half {target // 2})"
+            f"- {label}: {total} of {target} "
+            f"(qwen {counts['qwen']}, gpt {counts['gpt']}, cap {target // 2}, hard {hard})"
         )
     lines.append("")
     return "\n".join(lines)

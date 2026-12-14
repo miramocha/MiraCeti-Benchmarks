@@ -292,6 +292,28 @@ class LocalConfigTests(unittest.TestCase):
             [label for label in generate.BATCH_LABELS if label != "no_tool"],
         )
 
+    def test_notes_name_the_writer_cap_and_hard_count(self) -> None:
+        summary = {
+            "by_label": {},
+            "by_writer": {writer: {"generated": 0, "kept": 0} for writer in generate.WRITERS},
+            "disagree": {},
+            "checked": {},
+            "tiebreaks": 0,
+            "in_train": generate.empty_counts(),
+            "hard_in_train": {label: 0 for label in generate.BATCH_LABELS},
+            "targets": generate.targets_from(200, 300, 200),
+        }
+        summary["in_train"]["no_tool"]["qwen"] = 150
+        summary["in_train"]["no_tool"]["gpt"] = 150
+        summary["hard_in_train"]["no_tool"] = 32
+        summary["in_train"]["mixed"]["qwen"] = 94
+        summary["in_train"]["mixed"]["gpt"] = 100
+        summary["hard_in_train"]["mixed"] = 38
+        text = generate.render_notes(summary, [], 1)
+        self.assertIn("no_tool: 300 of 300 (qwen 150, gpt 150, cap 150, hard 32)", text)
+        self.assertIn("mixed: 194 of 200 (qwen 94, gpt 100, cap 100, hard 38)", text)
+        self.assertNotIn("half ", text)
+
     def test_progress_line_names_every_label(self) -> None:
         counts = generate.empty_counts()
         counts["no_tool"]["qwen"] = 10

@@ -39,11 +39,11 @@ Mistral was called on 0 lines.
 
 ## Lines in train.jsonl
 
-- no_tool: 300 of 300 (qwen 150, gpt 150, half 150)
-- current_time: 200 of 200 (qwen 100, gpt 100, half 100)
-- schedule_create: 200 of 200 (qwen 100, gpt 100, half 100)
-- schedule_list: 200 of 200 (qwen 100, gpt 100, half 100)
-- schedule_cancel: 200 of 200 (qwen 100, gpt 100, half 100)
-- web_search: 200 of 200 (qwen 100, gpt 100, half 100)
-- http_get: 200 of 200 (qwen 100, gpt 100, half 100)
-- mixed: 194 of 200 (qwen 94, gpt 100, half 100)
+- no_tool: 300 of 300 (qwen 150, gpt 150, cap 150, hard 32)
+- current_time: 200 of 200 (qwen 100, gpt 100, cap 100, hard 34)
+- schedule_create: 200 of 200 (qwen 100, gpt 100, cap 100, hard 50)
+- schedule_list: 200 of 200 (qwen 100, gpt 100, cap 100, hard 51)
+- schedule_cancel: 200 of 200 (qwen 100, gpt 100, cap 100, hard 40)
+- web_search: 200 of 200 (qwen 100, gpt 100, cap 100, hard 28)
+- http_get: 200 of 200 (qwen 100, gpt 100, cap 100, hard 24)
+- mixed: 194 of 200 (qwen 94, gpt 100, cap 100, hard 38)
