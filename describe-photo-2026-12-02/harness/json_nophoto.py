@@ -6,9 +6,9 @@ import urllib.request
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
-parser = argparse.ArgumentParser()
-parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
-parser.add_argument("--model", default="google/gemma-4-e4b")
+parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
+parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1", help="OpenAI-compatible API base URL")
+parser.add_argument("--model", default="google/gemma-4-e4b", help="Model id")
 args = parser.parse_args()
 SYSTEM = "You are a girl with long dark violet hair, in an open red jacket and a pink skirt."
 STAGE2 = "Who is on your left and who is on your right in this photo?"

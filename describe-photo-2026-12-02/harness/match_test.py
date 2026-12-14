@@ -19,12 +19,12 @@ from pathlib import Path
 from PIL import Image
 
 sys.stdout.reconfigure(encoding="utf-8")
-parser = argparse.ArgumentParser()
+parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
 parser.add_argument("scratch", type=Path)
 parser.add_argument("arm")
 parser.add_argument("temp", nargs="?", type=float, default=0.6)
-parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1")
-parser.add_argument("--model", default="google/gemma-4-e4b")
+parser.add_argument("--base-url", default="http://127.0.0.1:9977/v1", help="OpenAI-compatible API base URL")
+parser.add_argument("--model", default="google/gemma-4-e4b", help="Model id")
 args = parser.parse_args()
 SCRATCH = args.scratch
 ARM = args.arm
