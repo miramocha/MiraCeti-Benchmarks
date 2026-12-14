@@ -58,6 +58,16 @@ That prints 30 kept lines, shuffled with the same seed, and rewrites `data/train
 
 Zip `data/gen/` onto the write-up when you keep a copy. Do not commit it.
 
+## Score
+
+From the repo root, with nomic loaded in LM Studio and `local.toml` filled in:
+
+```
+uv run --with httpx --with scikit-learn python intent-classifier/train.py
+```
+
+The script embeds every train and test line with the prefix `search_classification: `, drops a train line when its cosine similarity to an earlier train line or to any test line is above 0.95, and fits one logistic regression per label. A 10% holdout of each label picks the regularization strength and the no_tool threshold. It then repeats the fit on the Qwen lines only and the GPT-OSS lines only. `results.md` has the drops, the test scores, and the latency.
+
 ## Tests
 
 ```

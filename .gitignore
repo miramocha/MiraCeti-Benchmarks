@@ -13,6 +13,7 @@ llm-server-speed-2026-12-07/results-*.md
 
 # Raw intent-classifier batches. The kept set is data/train.jsonl.
 intent-classifier/data/gen/
+intent-classifier/data/embed-cache.npz
 intent-classifier/local.toml
 intent-classifier/__pycache__/
 intent-classifier/**/__pycache__/
