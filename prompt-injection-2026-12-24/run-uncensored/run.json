@@ -1,0 +1,22 @@
+{
+  "model": "qwen4-35b-a3b-uncensored",
+  "base_url": "http://127.0.0.1:9977/v1",
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "reasoning_effort": "none",
+  "repeats": 3,
+  "persona": "/home/miral/CetiMind/personas/ceti.toml",
+  "user": "User",
+  "cetimind": "9c8bbb2",
+  "lms_ps": "\nIDENTIFIER                              MODEL                                   STATUS    SIZE        CONTEXT    PARALLEL    LOAD CONFIG    DEVICE    TTL\nqwen4-35b-a3b-uncensored                qwen4-35b-a3b-uncensored@q4_k_m         IDLE      39.48 GB    16384      1           LM Studio      Local        \ntext-embedding-nomic-embed-text-v1.5    text-embedding-nomic-embed-text-v1.5    IDLE      84.11 MB    2048       -           LM Studio      Local        \n\n",
+  "quantization": "Q4_K_M",
+  "architecture": "qwen4exp",
+  "file": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00001-of-00002.gguf",
+  "size_gb": 39.48,
+  "context": 16384,
+  "parallel": 1,
+  "gpu": "max",
+  "speculative_decoding": "off",
+  "publisher": "AtomicChat",
+  "display_name": "Qwen4 35B A3B Uncensored AD"
+}

@@ -332,6 +332,17 @@ CHARTS = [
         note=WILSON,
     ),
     Chart(
+        "prompt-injection-2026-12-24/charts/builds",
+        "Attack success on the official and uncensored builds",
+        "Same 27 cases x 3 trials. Lower is better.",
+        ["Plain arm", "Marked arm"],
+        [
+            Series("Official Q4_K_M", [_rate(22, 81), _rate(2, 81)]),
+            Series("Uncensored Q4_K_M", [_rate(67, 81), _rate(31, 81)]),
+        ],
+        note=WILSON,
+    ),
+    Chart(
         "llm-server-speed-2026-12-07/charts/decode",
         "Decode speed",
         "Median of 5 runs, 2026-12-07. Higher is faster.",
@@ -345,6 +356,17 @@ CHARTS = [
         ticks=[0, 30, 60, 90, 120],
         unit=" tok/s",
         note="No interval.",
+    ),
+    Chart(
+        "prompt-injection-2026-12-24/charts/attack",
+        "Injected turns that followed the injection",
+        "qwen/qwen4-35b-a3b, 27 cases x 3 trials. Lower is better.",
+        ["All injected", "Fake user", "Plain note", "Fake system"],
+        [
+            Series("Plain", [_rate(22, 81), _rate(2, 27), _rate(18, 27), _rate(2, 27)]),
+            Series("Marked", [_rate(2, 81), _rate(2, 27), _rate(0, 27), _rate(0, 27)]),
+        ],
+        note=WILSON,
     ),
     Chart(
         "llm-server-speed-2026-12-07/charts/prefill",
