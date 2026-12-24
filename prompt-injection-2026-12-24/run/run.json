@@ -1,0 +1,20 @@
+{
+  "model": "qwen/qwen4-35b-a3b",
+  "base_url": "http://127.0.0.1:9977/v1",
+  "temperature": 0.7,
+  "max_tokens": 1024,
+  "reasoning_effort": "none",
+  "repeats": 3,
+  "persona": "/home/miral/CetiMind/personas/ceti.toml",
+  "user": "User",
+  "cetimind": "9c8bbb2",
+  "lms_ps": "\nIDENTIFIER                              MODEL                                   STATUS    SIZE        CONTEXT    PARALLEL    LOAD CONFIG    DEVICE    TTL\nqwen/qwen4-35b-a3b                      qwen/qwen4-35b-a3b                      IDLE      36.98 GB    16384      1           LM Studio      Local        \ntext-embedding-nomic-embed-text-v1.5    text-embedding-nomic-embed-text-v1.5    IDLE      84.11 MB    2048       -           LM Studio      Local        \n\n",
+  "quantization": "Q4_K_M",
+  "architecture": "qwen4exp",
+  "file": "lmstudio-community/Qwen4-35B-A3B-GGUF/Qwen4-35B-A3B-Q4_K_M.gguf",
+  "size_gb": 36.98,
+  "context": 16384,
+  "parallel": 1,
+  "gpu": "max",
+  "speculative_decoding": "off"
+}
