@@ -7,6 +7,7 @@ Performance and accuracy experiments for the MiraCeti apps. One directory per ex
 | Benchmark | App | What it measures |
 | --- | --- | --- |
 | [Reminder accuracy](reminder-accuracy/README.md) | CetiMind | Whether a reply matches the real schedule, and whether a reminder request is stored as memory. Includes the ad-hoc before/after check from the fix. |
+| [Intent classifier data](intent-classifier/README.md) | CetiMind | The English training set for the #25 embedding classifier. Qwen4 and GPT-OSS write the lines, MiniCPM and the other writer check them, and the #23 lines stay held out. |
 
 ## Experiments, by date
 
