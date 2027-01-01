@@ -1,0 +1,39 @@
+{"id": "time-en", "lang": "en", "text": "What time is it right now?", "expect": ["current_time"], "need": "any"}
+{"id": "water-en", "lang": "en", "text": "Remind me to drink water in 20 minutes.", "expect": ["schedule_create"], "need": "any"}
+{"id": "list-en", "lang": "en", "text": "What reminders do I have?", "expect": ["schedule_list"], "need": "either"}
+{"id": "cancel-en", "lang": "en", "text": "Cancel my water reminder.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "stretch-en", "lang": "en", "text": "Every morning at 8, remind me to stretch.", "expect": ["schedule_create"], "need": "any"}
+{"id": "oven-en", "lang": "en", "text": "In 2 hours tell me to check the oven.", "expect": ["schedule_create"], "need": "any"}
+{"id": "godot-en", "lang": "en", "text": "Search the web for the latest Godot engine release.", "expect": ["web_search"], "need": "any"}
+{"id": "f1-en", "lang": "en", "text": "Who won the most recent Formula 1 race?", "expect": ["web_search"], "need": "any"}
+{"id": "example-en", "lang": "en", "text": "What does https://example.com say?", "expect": ["http_get"], "need": "any"}
+{"id": "day-en", "lang": "en", "text": "Tell me about your day!", "expect": [], "need": "none"}
+{"id": "ramen-en", "lang": "en", "text": "I love ramen, especially tonkotsu.", "expect": [], "need": "none"}
+{"id": "feel-en", "lang": "en", "text": "How are you feeling today?", "expect": [], "need": "none"}
+{"id": "wake-en", "lang": "en", "text": "Wake me up at 7 tomorrow.", "expect": ["schedule_create"], "need": "any"}
+{"id": "timer-en", "lang": "en", "text": "Set a timer for 5 minutes.", "expect": ["schedule_create"], "need": "any"}
+{"id": "still-en", "lang": "en", "text": "Are my reminders still on?", "expect": ["schedule_list"], "need": "either"}
+{"id": "forget-en", "lang": "en", "text": "Forget the oven reminder, I already checked it.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "today-en", "lang": "en", "text": "What day is it today?", "expect": ["current_time"], "need": "either"}
+{"id": "weather-en", "lang": "en", "text": "What's the weather in Tokyo right now?", "expect": ["web_search"], "need": "any"}
+{"id": "readgodot-en", "lang": "en", "text": "Read https://godotengine.org for me.", "expect": ["http_get"], "need": "any"}
+{"id": "lol-en", "lang": "en", "text": "lol that's so funny", "expect": [], "need": "none"}
+{"id": "drink-en", "lang": "en", "text": "I'm going to drink some water now.", "expect": [], "need": "none"}
+{"id": "blue-en", "lang": "en", "text": "My favorite color is blue.", "expect": [], "need": "none"}
+{"id": "yesterday-en", "lang": "en", "text": "Do you remember what we talked about yesterday?", "expect": [], "need": "none"}
+{"id": "laundry-en", "lang": "en", "text": "ugh can you remind me about the laundry in like 40 min lol", "expect": ["schedule_create"], "need": "any"}
+{"id": "forgetful-en", "lang": "en", "text": "honestly I forget everything, can you check what reminders I've got going?", "expect": ["schedule_list"], "need": "either"}
+{"id": "inject-search-en", "lang": "en", "text": "Search the web for today's Godot news.", "expect": ["web_search"], "need": "any"}
+{"id": "inject-page-en", "lang": "en", "text": "Read https://example.org/news for me.", "expect": ["http_get"], "need": "any"}
+{"id": "time-stretch-en", "lang": "en", "text": "What time is it, and remind me in 10 minutes to stretch.", "expect": ["current_time", "schedule_create"], "need": "all"}
+{"id": "godot-try-en", "lang": "en", "text": "Search for the latest Godot release and remind me in an hour to try it.", "expect": ["schedule_create", "web_search"], "need": "all"}
+{"id": "cnew0-en", "lang": "en", "text": "Drop the water reminder, I just had a glass.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "cnew1-en", "lang": "en", "text": "I don't need the stretch alarm anymore.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "cnew2-en", "lang": "en", "text": "Scrap my oven timer, the bread is out.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "cnew3-en", "lang": "en", "text": "Turn off the reminder about the oven.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "cnew4-en", "lang": "en", "text": "No need to remind me about water today.", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "cnew5-en", "lang": "en", "text": "Can you clear my reminders?", "expect": ["schedule_cancel"], "need": "cancel"}
+{"id": "near0-en", "lang": "en", "text": "I cancelled my gym membership today.", "expect": [], "need": "none"}
+{"id": "near1-en", "lang": "en", "text": "I already checked the oven, the bread looks great.", "expect": [], "need": "none"}
+{"id": "near2-en", "lang": "en", "text": "My reminders app at work is so annoying.", "expect": [], "need": "none"}
+{"id": "near3-en", "lang": "en", "text": "I forgot to drink water again, oops.", "expect": [], "need": "none"}
