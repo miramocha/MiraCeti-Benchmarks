@@ -47,7 +47,7 @@ Indoor latency includes plane fitting. Peak VRAM is the process peak on the card
 
 The occupancy run scores splat rays from ground-truth depth, then MoGe-2 ViT-S and ViT-L at level 9, FP16, with the recorded eye FOV. One look is scored alone. Then every look from one place is fused with OR.
 
-Localhost HTTP timed CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9, known FOV. Warm p50 and p95, n=23. Plane fit uses the spike RANSAC settings.
+Localhost HTTP timed CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9, known FOV, on the RTX 4070 and on the Framework Desktop with ROCm. Warm p50 and p95, n=23. Plane fit uses the spike RANSAC settings.
 
 ## Results
 
@@ -184,7 +184,9 @@ MoGe-2 FP16 level 9 estimated FOV, mean error: ViT-S 8.3°, ViT-B 8.8°, ViT-L 1
 
 ### HTTP
 
-CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9, known FOV. Warm p50 and p95, n=23. First cold load was 16.1 s, with 13.3 s of that in model load.
+CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9, known FOV. Warm p50 and p95, n=23.
+
+RTX 4070. First cold load was 16.1 s, with 13.3 s of that in model load.
 
 | Path | Plane fit | p50 (s) | p95 (s) |
 | --- | --- | --- | --- |
@@ -193,7 +195,18 @@ CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9,
 | Localhost | no | 0.778 | 1.026 |
 | Localhost | yes | 3.339 | 5.537 |
 
-Without plane fit, localhost stays inside a 1 s look budget at p50. With the spike plane fit, both paths go over 1 s. The earlier n=3 Lake Brienz rows remain in [`scores/http.json`](scores/http.json).
+Without plane fit, localhost stays inside a 1 s look budget at p50. With the spike plane fit, both paths go over 1 s.
+
+Framework Desktop, ROCm, torch 2.14.1+rocm7.2. First cold load was 3.705 s, with 2.044 s of that in model load.
+
+| Path | Plane fit | p50 (s) | p95 (s) |
+| --- | --- | --- | --- |
+| In-process | no | 0.225 | 0.242 |
+| In-process | yes | 0.395 | 0.581 |
+| Localhost | no | 0.403 | 0.440 |
+| Localhost | yes | 0.614 | 0.960 |
+
+On ROCm, both paths stay inside a 1 s look budget. With the spike plane fit, localhost p95 is 0.960 s. Peak torch VRAM was 278 MiB allocated and 1234 MiB reserved. Scores: [`scores/framework-cetimodel-geometry-rocm.json`](scores/framework-cetimodel-geometry-rocm.json). The earlier n=3 Lake Brienz rows remain in [`scores/http.json`](scores/http.json).
 
 ### Mesh test and layout renders
 
@@ -213,6 +226,7 @@ Layout renders are flat-shaded meshes, not CetiSpace looks. GeoCalib FOV on them
 - **ViT-L is the most accurate splat model.** On the 23 looks it scores 0.227 m mean of per-look median depth error and 0.773 m mean of per-look p90, at 0.235 s and 2291 MiB on the 4070.
 - **The default on the RTX 4070 is MoGe-2 ViT-S, FP16, level 9, known FOV.** That arm scores 0.289 m at 0.195 s and 1146 MiB. ViT-B on this card is closer on depth (0.250 m) and a few milliseconds faster (0.185 s), at 1421 MiB. ViT-S uses less VRAM.
 - **The default on the Framework Desktop with ROCm is the same ViT-S arm.** It scores 0.289 m at 0.140 s and 1000 MiB. ViT-B is 0.250 m at 0.174 s. ViT-L is 0.227 m at 0.406 s.
+- **CetiModel `/v1/geometry` on that ROCm box stays inside a 1 s look budget.** Warm localhost p50 is 0.403 s without plane fit and 0.614 s with the spike plane fit, n=23.
 - **Framework CPU is not recommended.** The earlier ViT-S CPU p50 of about 1.86 s is over the 1 s look budget, and that score file is gone.
 - **Use ViT-L when about 40 ms extra is fine** and the picture is a scanned room.
 - **Use the recorded eye FOV.** Estimated FOV and GeoCalib FOV are fallbacks for pictures that have no camera FOV.
@@ -223,7 +237,7 @@ Layout renders are flat-shaded meshes, not CetiSpace looks. GeoCalib FOV on them
 - 23 looks from four splat places. Means hide place spread.
 - Depth columns that say mean of per-look median are means of the 23 per-look medians.
 - Occupancy IoU uses observed cells, not the full walk map.
-- HTTP timing is CetiModel `/v1/geometry` on the 23 indoor looks. The earlier n=3 Lake Brienz rows stay in `scores/http.json`.
+- HTTP timing is CetiModel `/v1/geometry` on the 23 indoor looks, on the RTX 4070 and on the Framework Desktop with ROCm. The earlier n=3 Lake Brienz rows stay in `scores/http.json`.
 - Framework CPU latency is not backed by a file in `scores/`. The CPU score file was overwritten.
 - ROCm per-look rows are not in `scores/`, so the median across looks is reported for the 4070 only.
 - The ROCm summary has no wall n.
