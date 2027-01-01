@@ -1,0 +1,688 @@
+{
+  "splat": {
+    "frame_iou": 0.600094784442336,
+    "frame_precision": 0.81729997877522,
+    "frame_recall": 0.6979413338463488,
+    "place_iou": 0.6193157519068513,
+    "place_precision": 0.8040993782030157,
+    "place_recall": 0.7308695413055099,
+    "frames": [
+      {
+        "frame": "apartment-living-room-ahead",
+        "place": "apartment",
+        "observed": 1631,
+        "iou": 0.7755905511811023,
+        "precision": 0.936608557844691,
+        "recall": 0.8185595567867036
+      },
+      {
+        "frame": "apartment-sofa-ahead",
+        "place": "apartment",
+        "observed": 1346,
+        "iou": 0.755192878338279,
+        "precision": 0.9531835205992509,
+        "recall": 0.7842835130970724
+      },
+      {
+        "frame": "apartment-table-ahead",
+        "place": "apartment",
+        "observed": 768,
+        "iou": 0.7138157894736842,
+        "precision": 0.9644444444444444,
+        "recall": 0.7331081081081081
+      },
+      {
+        "frame": "apartment-window-ahead",
+        "place": "apartment",
+        "observed": 81,
+        "iou": 0.5774647887323944,
+        "precision": 0.6029411764705882,
+        "recall": 0.9318181818181818
+      },
+      {
+        "frame": "bedroom-bed-ahead",
+        "place": "bedroom",
+        "observed": 465,
+        "iou": 0.9166666666666666,
+        "precision": 0.9766355140186916,
+        "recall": 0.9372197309417041
+      },
+      {
+        "frame": "bedroom-closet-ahead",
+        "place": "bedroom",
+        "observed": 2231,
+        "iou": 0.649171270718232,
+        "precision": 0.8103448275862069,
+        "recall": 0.7654723127035831
+      },
+      {
+        "frame": "bedroom-desk-ahead",
+        "place": "bedroom",
+        "observed": 1063,
+        "iou": 0.6666666666666666,
+        "precision": 0.7958477508650519,
+        "recall": 0.8041958041958042
+      },
+      {
+        "frame": "bedroom-entrance-ahead",
+        "place": "bedroom",
+        "observed": 2499,
+        "iou": 0.6856223175965666,
+        "precision": 0.8974719101123596,
+        "recall": 0.7438882421420256
+      },
+      {
+        "frame": "bedroom-window-ahead",
+        "place": "bedroom",
+        "observed": 996,
+        "iou": 0.2537313432835821,
+        "precision": 0.9153846153846154,
+        "recall": 0.259825327510917
+      },
+      {
+        "frame": "cafe-booth-ahead",
+        "place": "cafe",
+        "observed": 4291,
+        "iou": 0.4155455904334828,
+        "precision": 0.8742138364779874,
+        "recall": 0.4419713831478537
+      },
+      {
+        "frame": "cafe-entrance-ahead",
+        "place": "cafe",
+        "observed": 3608,
+        "iou": 0.5907746895328209,
+        "precision": 0.8075990299110751,
+        "recall": 0.6875430144528561
+      },
+      {
+        "frame": "cafe-sofa-ahead",
+        "place": "cafe",
+        "observed": 3976,
+        "iou": 0.6172738436348751,
+        "precision": 0.8055555555555556,
+        "recall": 0.7253487253487253
+      },
+      {
+        "frame": "cafe-window-seat-ahead",
+        "place": "cafe",
+        "observed": 3541,
+        "iou": 0.6919263456090652,
+        "precision": 0.9012915129151291,
+        "recall": 0.7486590038314176
+      },
+      {
+        "frame": "restaurant-back-door-ahead",
+        "place": "restaurant",
+        "observed": 7719,
+        "iou": 0.596430227167362,
+        "precision": 0.7941358024691358,
+        "recall": 0.7055113792157938
+      },
+      {
+        "frame": "restaurant-bookshelf-ahead",
+        "place": "restaurant",
+        "observed": 361,
+        "iou": 0.5868263473053892,
+        "precision": 0.8,
+        "recall": 0.6877192982456141
+      },
+      {
+        "frame": "restaurant-counter-ahead",
+        "place": "restaurant",
+        "observed": 5136,
+        "iou": 0.4828578906045538,
+        "precision": 0.6355494316224595,
+        "recall": 0.6677524429967426
+      },
+      {
+        "frame": "restaurant-dining-table-ahead",
+        "place": "restaurant",
+        "observed": 1358,
+        "iou": 0.5358796296296297,
+        "precision": 0.6838995568685377,
+        "recall": 0.7123076923076923
+      },
+      {
+        "frame": "restaurant-entrance-ahead",
+        "place": "restaurant",
+        "observed": 8386,
+        "iou": 0.5032509752925878,
+        "precision": 0.7306482064191315,
+        "recall": 0.6178818520489622
+      },
+      {
+        "frame": "restaurant-kitchen-ahead",
+        "place": "restaurant",
+        "observed": 6309,
+        "iou": 0.5562805872756933,
+        "precision": 0.6541518224171006,
+        "recall": 0.7880488610102344
+      },
+      {
+        "frame": "restaurant-magazine-shelf-ahead",
+        "place": "restaurant",
+        "observed": 264,
+        "iou": 0.8625,
+        "precision": 0.92,
+        "recall": 0.9324324324324325
+      },
+      {
+        "frame": "restaurant-microwaves-ahead",
+        "place": "restaurant",
+        "observed": 3978,
+        "iou": 0.4164859002169197,
+        "precision": 0.7796954314720812,
+        "recall": 0.47203441917639827
+      },
+      {
+        "frame": "restaurant-treadmill-ahead",
+        "place": "restaurant",
+        "observed": 800,
+        "iou": 0.38191881918819187,
+        "precision": 0.7064846416382252,
+        "recall": 0.45394736842105265
+      },
+      {
+        "frame": "restaurant-window-table-ahead",
+        "place": "restaurant",
+        "observed": 2439,
+        "iou": 0.5703069236259815,
+        "precision": 0.8518123667377399,
+        "recall": 0.633122028526149
+      }
+    ],
+    "places": [
+      {
+        "frame": "apartment",
+        "place": "apartment",
+        "observed": 2360,
+        "iou": 0.7556357078449053,
+        "precision": 0.9168490153172867,
+        "recall": 0.8112294288480155
+      },
+      {
+        "frame": "bedroom",
+        "place": "bedroom",
+        "observed": 4362,
+        "iou": 0.6144728633811604,
+        "precision": 0.8181063122923588,
+        "recall": 0.7117052023121387
+      },
+      {
+        "frame": "cafe",
+        "place": "cafe",
+        "observed": 10374,
+        "iou": 0.5431292997001235,
+        "precision": 0.8087733123194116,
+        "recall": 0.6231532078526614
+      },
+      {
+        "frame": "restaurant",
+        "place": "restaurant",
+        "observed": 19539,
+        "iou": 0.564025136701216,
+        "precision": 0.6726688728830057,
+        "recall": 0.7773903262092239
+      }
+    ]
+  },
+  "models": {
+    "vits": {
+      "frame_iou": 0.30333221139199695,
+      "frame_precision": 0.6351612805519994,
+      "frame_recall": 0.38932570571090946,
+      "place_iou": 0.3599230549582766,
+      "place_precision": 0.5128143847585349,
+      "place_recall": 0.5412166424990162,
+      "frames": [
+        {
+          "frame": "apartment-living-room-ahead",
+          "place": "apartment",
+          "observed": 1631,
+          "iou": 0.47549019607843135,
+          "precision": 0.6194125159642401,
+          "recall": 0.6717451523545707
+        },
+        {
+          "frame": "apartment-sofa-ahead",
+          "place": "apartment",
+          "observed": 1346,
+          "iou": 0.410828025477707,
+          "precision": 0.5691176470588235,
+          "recall": 0.5963020030816641
+        },
+        {
+          "frame": "apartment-table-ahead",
+          "place": "apartment",
+          "observed": 768,
+          "iou": 0.36243386243386244,
+          "precision": 0.6255707762557078,
+          "recall": 0.46283783783783783
+        },
+        {
+          "frame": "apartment-window-ahead",
+          "place": "apartment",
+          "observed": 81,
+          "iou": 0.5918367346938775,
+          "precision": 0.8529411764705882,
+          "recall": 0.6590909090909091
+        },
+        {
+          "frame": "bedroom-bed-ahead",
+          "place": "bedroom",
+          "observed": 465,
+          "iou": 0.5379061371841155,
+          "precision": 0.7339901477832512,
+          "recall": 0.6681614349775785
+        },
+        {
+          "frame": "bedroom-closet-ahead",
+          "place": "bedroom",
+          "observed": 2231,
+          "iou": 0.2039911308203991,
+          "precision": 0.3898305084745763,
+          "recall": 0.2996742671009772
+        },
+        {
+          "frame": "bedroom-desk-ahead",
+          "place": "bedroom",
+          "observed": 1063,
+          "iou": 0.3713527851458886,
+          "precision": 0.6060606060606061,
+          "recall": 0.48951048951048953
+        },
+        {
+          "frame": "bedroom-entrance-ahead",
+          "place": "bedroom",
+          "observed": 2499,
+          "iou": 0.16666666666666666,
+          "precision": 0.38877755511022044,
+          "recall": 0.22584400465657742
+        },
+        {
+          "frame": "bedroom-window-ahead",
+          "place": "bedroom",
+          "observed": 996,
+          "iou": 0.0,
+          "precision": null,
+          "recall": 0.0
+        },
+        {
+          "frame": "cafe-booth-ahead",
+          "place": "cafe",
+          "observed": 4291,
+          "iou": 0.38292847503373817,
+          "precision": 0.7169930511686671,
+          "recall": 0.4511128775834658
+        },
+        {
+          "frame": "cafe-entrance-ahead",
+          "place": "cafe",
+          "observed": 3608,
+          "iou": 0.38667425968109337,
+          "precision": 0.6914460285132383,
+          "recall": 0.46730901582931866
+        },
+        {
+          "frame": "cafe-sofa-ahead",
+          "place": "cafe",
+          "observed": 3976,
+          "iou": 0.5035835533760845,
+          "precision": 0.7000524383848977,
+          "recall": 0.6421356421356421
+        },
+        {
+          "frame": "cafe-window-seat-ahead",
+          "place": "cafe",
+          "observed": 3541,
+          "iou": 0.3280922431865828,
+          "precision": 0.5093572009764036,
+          "recall": 0.4796934865900383
+        },
+        {
+          "frame": "restaurant-back-door-ahead",
+          "place": "restaurant",
+          "observed": 7719,
+          "iou": 0.3657900456422517,
+          "precision": 0.6382252559726962,
+          "recall": 0.4614751850836304
+        },
+        {
+          "frame": "restaurant-bookshelf-ahead",
+          "place": "restaurant",
+          "observed": 361,
+          "iou": 0.10616438356164383,
+          "precision": 0.8157894736842105,
+          "recall": 0.10877192982456141
+        },
+        {
+          "frame": "restaurant-counter-ahead",
+          "place": "restaurant",
+          "observed": 5136,
+          "iou": 0.3007587253414264,
+          "precision": 0.6506894287590282,
+          "recall": 0.3586681143684401
+        },
+        {
+          "frame": "restaurant-dining-table-ahead",
+          "place": "restaurant",
+          "observed": 1358,
+          "iou": 0.19546436285097193,
+          "precision": 0.39606126914660833,
+          "recall": 0.2784615384615385
+        },
+        {
+          "frame": "restaurant-entrance-ahead",
+          "place": "restaurant",
+          "observed": 8386,
+          "iou": 0.2088937093275488,
+          "precision": 0.5305785123966942,
+          "recall": 0.2562533262373603
+        },
+        {
+          "frame": "restaurant-kitchen-ahead",
+          "place": "restaurant",
+          "observed": 6309,
+          "iou": 0.42252437147255,
+          "precision": 0.654610492845787,
+          "recall": 0.5437438098382305
+        },
+        {
+          "frame": "restaurant-magazine-shelf-ahead",
+          "place": "restaurant",
+          "observed": 264,
+          "iou": 0.1036036036036036,
+          "precision": 1.0,
+          "recall": 0.1036036036036036
+        },
+        {
+          "frame": "restaurant-microwaves-ahead",
+          "place": "restaurant",
+          "observed": 3978,
+          "iou": 0.18739054290718038,
+          "precision": 0.39447004608294933,
+          "recall": 0.26306084818684694
+        },
+        {
+          "frame": "restaurant-treadmill-ahead",
+          "place": "restaurant",
+          "observed": 800,
+          "iou": 0.08096280087527352,
+          "precision": 0.9736842105263158,
+          "recall": 0.08114035087719298
+        },
+        {
+          "frame": "restaurant-window-table-ahead",
+          "place": "restaurant",
+          "observed": 2439,
+          "iou": 0.283304246655032,
+          "precision": 0.5158898305084746,
+          "recall": 0.38589540412044376
+        }
+      ],
+      "places": [
+        {
+          "frame": "apartment",
+          "place": "apartment",
+          "observed": 2360,
+          "iou": 0.4635838150289017,
+          "precision": 0.5350233488992662,
+          "recall": 0.7763794772507261
+        },
+        {
+          "frame": "bedroom",
+          "place": "bedroom",
+          "observed": 4362,
+          "iou": 0.18654884634266078,
+          "precision": 0.36786060019361083,
+          "recall": 0.2745664739884393
+        },
+        {
+          "frame": "cafe",
+          "place": "cafe",
+          "observed": 10374,
+          "iou": 0.42478906022694213,
+          "precision": 0.6016896764887698,
+          "recall": 0.5909734871483505
+        },
+        {
+          "frame": "restaurant",
+          "place": "restaurant",
+          "observed": 19539,
+          "iou": 0.3647704982346018,
+          "precision": 0.5466839134524929,
+          "recall": 0.5229471316085489
+        }
+      ]
+    },
+    "vitl": {
+      "frame_iou": 0.3079764311912735,
+      "frame_precision": 0.6435939253847822,
+      "frame_recall": 0.38715955171845035,
+      "place_iou": 0.37441192836911874,
+      "place_precision": 0.5462229336732721,
+      "place_recall": 0.5357303283313805,
+      "frames": [
+        {
+          "frame": "apartment-living-room-ahead",
+          "place": "apartment",
+          "observed": 1631,
+          "iou": 0.5576171875,
+          "precision": 0.6540664375715922,
+          "recall": 0.7908587257617729
+        },
+        {
+          "frame": "apartment-sofa-ahead",
+          "place": "apartment",
+          "observed": 1346,
+          "iou": 0.47735191637630664,
+          "precision": 0.6597110754414125,
+          "recall": 0.6332819722650231
+        },
+        {
+          "frame": "apartment-table-ahead",
+          "place": "apartment",
+          "observed": 768,
+          "iou": 0.41046831955922863,
+          "precision": 0.6898148148148148,
+          "recall": 0.5033783783783784
+        },
+        {
+          "frame": "apartment-window-ahead",
+          "place": "apartment",
+          "observed": 81,
+          "iou": 0.07547169811320754,
+          "precision": 0.3076923076923077,
+          "recall": 0.09090909090909091
+        },
+        {
+          "frame": "bedroom-bed-ahead",
+          "place": "bedroom",
+          "observed": 465,
+          "iou": 0.47924528301886793,
+          "precision": 0.7514792899408284,
+          "recall": 0.5695067264573991
+        },
+        {
+          "frame": "bedroom-closet-ahead",
+          "place": "bedroom",
+          "observed": 2231,
+          "iou": 0.19068736141906872,
+          "precision": 0.3739130434782609,
+          "recall": 0.28013029315960913
+        },
+        {
+          "frame": "bedroom-desk-ahead",
+          "place": "bedroom",
+          "observed": 1063,
+          "iou": 0.2931937172774869,
+          "precision": 0.5384615384615384,
+          "recall": 0.3916083916083916
+        },
+        {
+          "frame": "bedroom-entrance-ahead",
+          "place": "bedroom",
+          "observed": 2499,
+          "iou": 0.16638225255972697,
+          "precision": 0.3838582677165354,
+          "recall": 0.2270081490104773
+        },
+        {
+          "frame": "bedroom-window-ahead",
+          "place": "bedroom",
+          "observed": 996,
+          "iou": 0.08478260869565217,
+          "precision": 0.9512195121951219,
+          "recall": 0.0851528384279476
+        },
+        {
+          "frame": "cafe-booth-ahead",
+          "place": "cafe",
+          "observed": 4291,
+          "iou": 0.34276838108387986,
+          "precision": 0.722707423580786,
+          "recall": 0.39467408585055647
+        },
+        {
+          "frame": "cafe-entrance-ahead",
+          "place": "cafe",
+          "observed": 3608,
+          "iou": 0.3784562211981567,
+          "precision": 0.698936170212766,
+          "recall": 0.4521679284239504
+        },
+        {
+          "frame": "cafe-sofa-ahead",
+          "place": "cafe",
+          "observed": 3976,
+          "iou": 0.517988552739166,
+          "precision": 0.7753977968176254,
+          "recall": 0.6094276094276094
+        },
+        {
+          "frame": "cafe-window-seat-ahead",
+          "place": "cafe",
+          "observed": 3541,
+          "iou": 0.5140806184428492,
+          "precision": 0.6478775226165623,
+          "recall": 0.7134099616858237
+        },
+        {
+          "frame": "restaurant-back-door-ahead",
+          "place": "restaurant",
+          "observed": 7719,
+          "iou": 0.40445859872611467,
+          "precision": 0.703601108033241,
+          "recall": 0.4875239923224568
+        },
+        {
+          "frame": "restaurant-bookshelf-ahead",
+          "place": "restaurant",
+          "observed": 361,
+          "iou": 0.06802721088435375,
+          "precision": 0.6896551724137931,
+          "recall": 0.07017543859649122
+        },
+        {
+          "frame": "restaurant-counter-ahead",
+          "place": "restaurant",
+          "observed": 5136,
+          "iou": 0.27946891191709844,
+          "precision": 0.7264309764309764,
+          "recall": 0.3123416576185306
+        },
+        {
+          "frame": "restaurant-dining-table-ahead",
+          "place": "restaurant",
+          "observed": 1358,
+          "iou": 0.1637043966323667,
+          "precision": 0.2946127946127946,
+          "recall": 0.2692307692307692
+        },
+        {
+          "frame": "restaurant-entrance-ahead",
+          "place": "restaurant",
+          "observed": 8386,
+          "iou": 0.3573168031879566,
+          "precision": 0.6801517067003793,
+          "recall": 0.42948376796168175
+        },
+        {
+          "frame": "restaurant-kitchen-ahead",
+          "place": "restaurant",
+          "observed": 6309,
+          "iou": 0.451966818303452,
+          "precision": 0.704630788485607,
+          "recall": 0.5576097722020469
+        },
+        {
+          "frame": "restaurant-magazine-shelf-ahead",
+          "place": "restaurant",
+          "observed": 264,
+          "iou": 0.19369369369369369,
+          "precision": 1.0,
+          "recall": 0.19369369369369369
+        },
+        {
+          "frame": "restaurant-microwaves-ahead",
+          "place": "restaurant",
+          "observed": 3978,
+          "iou": 0.2613526570048309,
+          "precision": 0.5497967479674797,
+          "recall": 0.3325138291333743
+        },
+        {
+          "frame": "restaurant-treadmill-ahead",
+          "place": "restaurant",
+          "observed": 800,
+          "iou": 0.1323529411764706,
+          "precision": 0.7590361445783133,
+          "recall": 0.13815789473684212
+        },
+        {
+          "frame": "restaurant-window-table-ahead",
+          "place": "restaurant",
+          "observed": 2439,
+          "iou": 0.2826217678893566,
+          "precision": 0.539609644087256,
+          "recall": 0.3724247226624406
+        }
+      ],
+      "places": [
+        {
+          "frame": "apartment",
+          "place": "apartment",
+          "observed": 2360,
+          "iou": 0.4963325183374083,
+          "precision": 0.5738515901060071,
+          "recall": 0.7860600193610843
+        },
+        {
+          "frame": "bedroom",
+          "place": "bedroom",
+          "observed": 4362,
+          "iou": 0.1848151848151848,
+          "precision": 0.37449392712550605,
+          "recall": 0.26734104046242774
+        },
+        {
+          "frame": "cafe",
+          "place": "cafe",
+          "observed": 10374,
+          "iou": 0.43779160186625193,
+          "precision": 0.654042750929368,
+          "recall": 0.5697227281926736
+        },
+        {
+          "frame": "restaurant",
+          "place": "restaurant",
+          "observed": 19539,
+          "iou": 0.3787084084576299,
+          "precision": 0.5825034665322072,
+          "recall": 0.5197975253093363
+        }
+      ]
+    }
+  }
+}
