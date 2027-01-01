@@ -13,7 +13,7 @@ The candidates are MoGe-2 ViT-S, ViT-B, and ViT-L, plus GeoCalib for field of vi
 - **Models:** `microsoft/moge-2-vits-normal`, `microsoft/moge-2-vitb-normal`, `microsoft/moge-2-vitl-normal`. MoGe is pinned to `925b8ed` (moge 2.0.0). GeoCalib from `https://github.com/cvg/GeoCalib.git`.
 - **Looks:** CetiSpace `look()` pictures, 640×480 JPEG quality 0.85, vertical FOV 80°. The eye pose is the VRM head bone. Three.js looks down −Z. MoGe is OpenCV.
 - **Harness:** `bench/scene-reading` on MiraCeti branch `spike/305-scene-reading`. That code is not on MiraCeti `main` yet. Capture used a worktree CetiSpace profile on 56883/56884, with `scene_folder` pointed at the same places folder as the live room. The live Hub stack stayed on 56783/56784.
-- **AMD Linux PC:** not run.
+- **AMD Linux PC:** Framework Desktop, Ubuntu, AMD Ryzen AI Max+ 395, AMD Radeon 8060S. 2027-01-01. CPU torch 2.14.1+cpu, then ROCm torch 2.14.1+rocm7.2, HIP 7.2.53211. `rocminfo`, `rocm-smi`, and `/opt/rocm` were not installed. Torch still saw the GPU.
 
 MoGe-2 weights are CC BY-NC-SA 4.0. Photo and scan credits are in [CREDITS.md](CREDITS.md).
 
@@ -131,6 +131,43 @@ Ten room and hall looks, layout raycast ground truth. GeoCalib FOV error 17.2°,
 
 Layout renders are flat-shaded meshes, not CetiSpace looks. GeoCalib FOV on them is poor (37° mean error). Known FOV is the useful arm there.
 
+### Framework Desktop
+
+Same 23 indoor looks. The harness ran on CPU first, then on the Radeon 8060S with `--device cuda`. ROCm reports as CUDA. The earlier CPU `summary.json` was overwritten by a later GPU pass, so the CPU table below is from that CPU run. CPU occupancy was stopped and has no score.
+
+CPU, torch 2.14.1+cpu, FP32, known FOV, level 9:
+
+| Model | Depth median | Depth p90 | Floor | p50 | p95 |
+| --- | --- | --- | --- | --- | --- |
+| ViT-S | 0.289 m | 1.031 m | 6.39° | 1.86 s | 2.00 s |
+| ViT-B | 0.250 m | 0.874 m | 3.69° | 2.19 s | 2.40 s |
+| ViT-L | 0.227 m | 0.773 m | 2.60° | 3.56 s | 3.74 s |
+
+CPU GeoCalib: FOV error 10.36°, gravity 0.89°, p50 0.32 s, p95 0.37 s. Estimated FOV p50: ViT-S 1.89 s, ViT-B 2.17 s, ViT-L 3.60 s. Peak VRAM is empty on CPU.
+
+ROCm, torch 2.14.1+rocm7.2, FP16, known FOV, level 9:
+
+| Model | Depth median | Depth p90 | Floor | p50 | p95 | Peak VRAM |
+| --- | --- | --- | --- | --- | --- | --- |
+| ViT-S | 0.289 m | 1.031 m | 6.80° | 0.140 s | 0.145 s | 1000 MiB |
+| ViT-B | 0.250 m | 0.874 m | 5.07° | 0.174 s | 0.182 s | 1276 MiB |
+| ViT-L | 0.227 m | 0.773 m | 2.84° | 0.406 s | 0.445 s | 2147 MiB |
+
+ROCm GeoCalib: FOV error 10.36°, gravity 0.86°, p50 0.117 s, p95 0.135 s, peak 399 MiB. Estimated FOV p50: ViT-S 0.142 s, ViT-B 0.173 s, ViT-L 0.403 s.
+
+ROCm occupancy place IoU: splat 0.619, ViT-S 0.360, ViT-L 0.374.
+
+| Place | Splat rays | ViT-S | ViT-L |
+| --- | --- | --- | --- |
+| Apartment | 0.756 | 0.464 | 0.495 |
+| Bedroom | 0.614 | 0.187 | 0.185 |
+| Cafe | 0.543 | 0.425 | 0.438 |
+| Restaurant | 0.564 | 0.364 | 0.379 |
+
+Depth on both Framework arms matches the 4070 within a few millimeters. ROCm occupancy place IoU matches the 4070: splat 0.62, ViT-S 0.36, ViT-L 0.37. CPU p50 is 1.86 s, 2.19 s, and 3.56 s. ROCm p50 is 0.140 s, 0.174 s, and 0.406 s, against 0.20 s, 0.19 s, and 0.24 s on the 4070. ViT-B floor error is 5.07° on ROCm and 2.6° on the 4070.
+
+GPU scores are in [`scores/framework-indoor-gt-rocm-summary.json`](scores/framework-indoor-gt-rocm-summary.json) and [`scores/framework-indoor-occupancy-rocm.json`](scores/framework-indoor-occupancy-rocm.json).
+
 ### Eye check
 
 - Lake Brienz look: ViT-S, ViT-B, and ViT-L all separate the near railing, the plaza, the water, and the far mountains. Sky is masked. GeoCalib vertical FOV 73.3°, gravity within 1° of camera down.
@@ -148,4 +185,4 @@ Occupancy from pictures is a local overlay. Fused ViT-S IoU is 0.36, against a s
 
 All of these fit beside the 5.3 GiB already on the 4070. Localhost HTTP adds about 11 ms for ViT-S and 21 ms for GeoCalib.
 
-This run does not add a CetiSense scene-reading endpoint. Serving the GPU model on CetiModel is a later step. The AMD Linux PC still needs the same harness with `--device cuda|cpu|auto`.
+This run does not add a CetiSense scene-reading endpoint. Serving the GPU model on CetiModel is a later step. The Framework Desktop rerun matches the 4070 depth and occupancy. On that machine, ROCm ViT-S and ViT-B are faster than the 4070 p50, and ViT-L is slower.
