@@ -193,6 +193,21 @@ n=3, model call only (no plane fit), on 3 Lake Brienz frames (`lake_brienz-raili
 
 These rows are [`scores/http.json`](scores/http.json). Re-time the indoor looks with plane fit before this hop sets a budget.
 
+### CetiModel geometry on the Framework Desktop
+
+CetiModel `POST /v1/geometry` on the same 23 indoor looks, 2027-01-01. MoGe-2 ViT-S, FP16, resolution level 9, known FOV from the recorded eye camera. Torch 2.14.1+rocm7.2, HIP 7.2.53211, `--device geometry=rocm`. Warm p50 and p95, n=23. Plane fit uses the spike RANSAC settings: up to 6 planes, 200 iterations, 3 cm inliers, seed 0.
+
+First cold load was 3.705 s, with 2.044 s of that in model load.
+
+| Path | Plane fit | p50 (s) | p95 (s) |
+| --- | --- | --- | --- |
+| In-process | no | 0.225 | 0.242 |
+| In-process | yes | 0.395 | 0.581 |
+| Localhost | no | 0.403 | 0.440 |
+| Localhost | yes | 0.614 | 0.960 |
+
+Without plane fit, both paths stay inside a 1 s look budget. With the spike plane fit, localhost p95 is 0.960 s. Peak torch VRAM was 278 MiB allocated and 1234 MiB reserved. Scores: [`scores/framework-cetimodel-geometry-rocm.json`](scores/framework-cetimodel-geometry-rocm.json).
+
 ### Mesh test and layout renders
 
 Ten room and hall looks, layout raycast ground truth. GeoCalib FOV error 17.20°, gravity 15.83°. Close wall frames drive that mean. MoGe-2 ViT-S FP16 level 9 known FOV: mean of per-look median depth error 0.303 m, mean of per-look p90 0.731 m. ViT-L on those meshes scored 1.893 m. That ranking does not carry over to the splat rooms.
@@ -211,6 +226,7 @@ Layout renders are flat-shaded meshes, not CetiSpace looks. GeoCalib FOV on them
 - **ViT-L is the most accurate splat model.** On the 23 looks it scores 0.227 m mean of per-look median depth error and 0.773 m mean of per-look p90, at 0.235 s and 2291 MiB on the 4070.
 - **The default on the RTX 4070 is MoGe-2 ViT-S, FP16, level 9, known FOV.** That arm scores 0.289 m at 0.195 s and 1146 MiB. ViT-B on this card is closer on depth (0.250 m) and a few milliseconds faster (0.185 s), at 1421 MiB. ViT-S uses less VRAM.
 - **The default on the Framework Desktop with ROCm is the same ViT-S arm.** It scores 0.289 m at 0.140 s and 1000 MiB. ViT-B is 0.250 m at 0.174 s. ViT-L is 0.227 m at 0.406 s.
+- **CetiModel `/v1/geometry` on that ROCm box stays inside a 1 s look budget.** Warm localhost p50 is 0.403 s without plane fit and 0.614 s with the spike plane fit, n=23.
 - **Framework CPU is not recommended.** The earlier ViT-S CPU p50 of about 1.86 s is over the 1 s look budget, and that score file is gone.
 - **Use ViT-L when about 40 ms extra is fine** and the picture is a scanned room.
 - **Use the recorded eye FOV.** Estimated FOV and GeoCalib FOV are fallbacks for pictures that have no camera FOV.
@@ -222,6 +238,7 @@ Layout renders are flat-shaded meshes, not CetiSpace looks. GeoCalib FOV on them
 - Depth columns that say mean of per-look median are means of the 23 per-look medians.
 - Occupancy IoU uses observed cells, not the full walk map.
 - HTTP timing is n=3 on Lake Brienz frames, model call only, with no plane fit.
+- CetiModel `/v1/geometry` timing on the Framework Desktop is n=23 indoor looks. The 4070 CetiModel hop is not in this pack yet.
 - Framework CPU latency is not backed by a file in `scores/`. The CPU score file was overwritten.
 - ROCm per-look rows are not in `scores/`, so the median across looks is reported for the 4070 only.
 - The ROCm summary has no wall n.
