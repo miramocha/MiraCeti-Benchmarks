@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="350" viewBox="0 0 680 350" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
 <title id="t">Fused occupancy IoU by place</title>
-<desc id="d">Apartment: Splat rays 76%, ViT-S 46%; Bedroom: Splat rays 61%, ViT-S 19%; Cafe: Splat rays 54%, ViT-S 42%; Restaurant: Splat rays 56%, ViT-S 36%.</desc>
+<desc id="d">Apartment: Splat rays 75.6%, ViT-S 46.4%; Bedroom: Splat rays 61.4%, ViT-S 18.7%; Cafe: Splat rays 54.3%, ViT-S 42.5%; Restaurant: Splat rays 56.4%, ViT-S 36.4%.</desc>
 <rect width="680" height="350" rx="8" fill="#1a1a19"/>
 <text x="20" y="35" font-size="15" font-weight="600" fill="#f0efec">Fused occupancy IoU by place</text>
 <text x="20" y="55" font-size="12" fill="#c3c2b7">Cells a splat ray hit, against the 10 cm walk map. Higher is better.</text>
@@ -20,24 +20,24 @@
 <text x="590.0" y="300" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">100%</text>
 <line x1="102.0" y1="84" x2="102.0" y2="284" stroke="#383835"/>
 <text x="92.0" y="113.0" font-size="12" text-anchor="end" fill="#f0efec">Apartment</text>
-<path d="M102.0,92.0 H468.9 Q472.9,92.0 472.9,96.0 V104.0 Q472.9,108.0 468.9,108.0 H102.0 Z" fill="#3987e5"/>
-<text x="478.9" y="104.0" font-size="12" fill="#c3c2b7">76%</text>
-<path d="M102.0,110.0 H322.5 Q326.5,110.0 326.5,114.0 V122.0 Q326.5,126.0 322.5,126.0 H102.0 Z" fill="#d95926"/>
-<text x="332.5" y="122.0" font-size="12" fill="#c3c2b7">46%</text>
+<path d="M102.0,92.0 H466.9 Q470.9,92.0 470.9,96.0 V104.0 Q470.9,108.0 466.9,108.0 H102.0 Z" fill="#3987e5"/>
+<text x="476.9" y="104.0" font-size="12" fill="#c3c2b7">75.6%</text>
+<path d="M102.0,110.0 H324.4 Q328.4,110.0 328.4,114.0 V122.0 Q328.4,126.0 324.4,126.0 H102.0 Z" fill="#d95926"/>
+<text x="334.4" y="122.0" font-size="12" fill="#c3c2b7">46.4%</text>
 <text x="92.0" y="163.0" font-size="12" text-anchor="end" fill="#f0efec">Bedroom</text>
-<path d="M102.0,142.0 H395.7 Q399.7,142.0 399.7,146.0 V154.0 Q399.7,158.0 395.7,158.0 H102.0 Z" fill="#3987e5"/>
-<text x="405.7" y="154.0" font-size="12" fill="#c3c2b7">61%</text>
-<path d="M102.0,160.0 H190.7 Q194.7,160.0 194.7,164.0 V172.0 Q194.7,176.0 190.7,176.0 H102.0 Z" fill="#d95926"/>
-<text x="200.7" y="172.0" font-size="12" fill="#c3c2b7">19%</text>
+<path d="M102.0,142.0 H397.6 Q401.6,142.0 401.6,146.0 V154.0 Q401.6,158.0 397.6,158.0 H102.0 Z" fill="#3987e5"/>
+<text x="407.6" y="154.0" font-size="12" fill="#c3c2b7">61.4%</text>
+<path d="M102.0,160.0 H189.3 Q193.3,160.0 193.3,164.0 V172.0 Q193.3,176.0 189.3,176.0 H102.0 Z" fill="#d95926"/>
+<text x="199.3" y="172.0" font-size="12" fill="#c3c2b7">18.7%</text>
 <text x="92.0" y="213.0" font-size="12" text-anchor="end" fill="#f0efec">Cafe</text>
-<path d="M102.0,192.0 H361.5 Q365.5,192.0 365.5,196.0 V204.0 Q365.5,208.0 361.5,208.0 H102.0 Z" fill="#3987e5"/>
-<text x="371.5" y="204.0" font-size="12" fill="#c3c2b7">54%</text>
-<path d="M102.0,210.0 H303.0 Q307.0,210.0 307.0,214.0 V222.0 Q307.0,226.0 303.0,226.0 H102.0 Z" fill="#d95926"/>
-<text x="313.0" y="222.0" font-size="12" fill="#c3c2b7">42%</text>
+<path d="M102.0,192.0 H363.0 Q367.0,192.0 367.0,196.0 V204.0 Q367.0,208.0 363.0,208.0 H102.0 Z" fill="#3987e5"/>
+<text x="373.0" y="204.0" font-size="12" fill="#c3c2b7">54.3%</text>
+<path d="M102.0,210.0 H305.4 Q309.4,210.0 309.4,214.0 V222.0 Q309.4,226.0 305.4,226.0 H102.0 Z" fill="#d95926"/>
+<text x="315.4" y="222.0" font-size="12" fill="#c3c2b7">42.5%</text>
 <text x="92.0" y="263.0" font-size="12" text-anchor="end" fill="#f0efec">Restaurant</text>
-<path d="M102.0,242.0 H371.3 Q375.3,242.0 375.3,246.0 V254.0 Q375.3,258.0 371.3,258.0 H102.0 Z" fill="#3987e5"/>
-<text x="381.3" y="254.0" font-size="12" fill="#c3c2b7">56%</text>
-<path d="M102.0,260.0 H273.7 Q277.7,260.0 277.7,264.0 V272.0 Q277.7,276.0 273.7,276.0 H102.0 Z" fill="#d95926"/>
-<text x="283.7" y="272.0" font-size="12" fill="#c3c2b7">36%</text>
+<path d="M102.0,242.0 H373.2 Q377.2,242.0 377.2,246.0 V254.0 Q377.2,258.0 373.2,258.0 H102.0 Z" fill="#3987e5"/>
+<text x="383.2" y="254.0" font-size="12" fill="#c3c2b7">56.4%</text>
+<path d="M102.0,260.0 H275.6 Q279.6,260.0 279.6,264.0 V272.0 Q279.6,276.0 275.6,276.0 H102.0 Z" fill="#d95926"/>
+<text x="285.6" y="272.0" font-size="12" fill="#c3c2b7">36.4%</text>
 <text x="20" y="322" font-size="11" fill="#898781">No interval.</text>
 </svg>
