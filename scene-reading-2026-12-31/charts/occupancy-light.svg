@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="350" viewBox="0 0 680 350" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="t">Fused occupancy IoU by place</title>
+<desc id="d">Apartment: Splat rays 76%, ViT-S 46%; Bedroom: Splat rays 61%, ViT-S 19%; Cafe: Splat rays 54%, ViT-S 42%; Restaurant: Splat rays 56%, ViT-S 36%.</desc>
+<rect width="680" height="350" rx="8" fill="#fcfcfb"/>
+<text x="20" y="35" font-size="15" font-weight="600" fill="#0b0b0b">Fused occupancy IoU by place</text>
+<text x="20" y="55" font-size="12" fill="#52514e">Cells a splat ray hit, against the 10 cm walk map. Higher is better.</text>
+<rect x="20" y="67" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="35" y="76" font-size="12" fill="#52514e">Splat rays</text>
+<rect x="121.0" y="67" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="136.0" y="76" font-size="12" fill="#52514e">ViT-S</text>
+<line x1="102.0" y1="84" x2="102.0" y2="284" stroke="#e1e0d9"/>
+<text x="102.0" y="300" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0%</text>
+<line x1="224.0" y1="84" x2="224.0" y2="284" stroke="#e1e0d9"/>
+<text x="224.0" y="300" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">25%</text>
+<line x1="346.0" y1="84" x2="346.0" y2="284" stroke="#e1e0d9"/>
+<text x="346.0" y="300" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">50%</text>
+<line x1="468.0" y1="84" x2="468.0" y2="284" stroke="#e1e0d9"/>
+<text x="468.0" y="300" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">75%</text>
+<line x1="590.0" y1="84" x2="590.0" y2="284" stroke="#e1e0d9"/>
+<text x="590.0" y="300" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">100%</text>
+<line x1="102.0" y1="84" x2="102.0" y2="284" stroke="#c3c2b7"/>
+<text x="92.0" y="113.0" font-size="12" text-anchor="end" fill="#0b0b0b">Apartment</text>
+<path d="M102.0,92.0 H468.9 Q472.9,92.0 472.9,96.0 V104.0 Q472.9,108.0 468.9,108.0 H102.0 Z" fill="#2a78d6"/>
+<text x="478.9" y="104.0" font-size="12" fill="#52514e">76%</text>
+<path d="M102.0,110.0 H322.5 Q326.5,110.0 326.5,114.0 V122.0 Q326.5,126.0 322.5,126.0 H102.0 Z" fill="#eb6834"/>
+<text x="332.5" y="122.0" font-size="12" fill="#52514e">46%</text>
+<text x="92.0" y="163.0" font-size="12" text-anchor="end" fill="#0b0b0b">Bedroom</text>
+<path d="M102.0,142.0 H395.7 Q399.7,142.0 399.7,146.0 V154.0 Q399.7,158.0 395.7,158.0 H102.0 Z" fill="#2a78d6"/>
+<text x="405.7" y="154.0" font-size="12" fill="#52514e">61%</text>
+<path d="M102.0,160.0 H190.7 Q194.7,160.0 194.7,164.0 V172.0 Q194.7,176.0 190.7,176.0 H102.0 Z" fill="#eb6834"/>
+<text x="200.7" y="172.0" font-size="12" fill="#52514e">19%</text>
+<text x="92.0" y="213.0" font-size="12" text-anchor="end" fill="#0b0b0b">Cafe</text>
+<path d="M102.0,192.0 H361.5 Q365.5,192.0 365.5,196.0 V204.0 Q365.5,208.0 361.5,208.0 H102.0 Z" fill="#2a78d6"/>
+<text x="371.5" y="204.0" font-size="12" fill="#52514e">54%</text>
+<path d="M102.0,210.0 H303.0 Q307.0,210.0 307.0,214.0 V222.0 Q307.0,226.0 303.0,226.0 H102.0 Z" fill="#eb6834"/>
+<text x="313.0" y="222.0" font-size="12" fill="#52514e">42%</text>
+<text x="92.0" y="263.0" font-size="12" text-anchor="end" fill="#0b0b0b">Restaurant</text>
+<path d="M102.0,242.0 H371.3 Q375.3,242.0 375.3,246.0 V254.0 Q375.3,258.0 371.3,258.0 H102.0 Z" fill="#2a78d6"/>
+<text x="381.3" y="254.0" font-size="12" fill="#52514e">56%</text>
+<path d="M102.0,260.0 H273.7 Q277.7,260.0 277.7,264.0 V272.0 Q277.7,276.0 273.7,276.0 H102.0 Z" fill="#eb6834"/>
+<text x="283.7" y="272.0" font-size="12" fill="#52514e">36%</text>
+<text x="20" y="322" font-size="11" fill="#898781">No interval.</text>
+</svg>

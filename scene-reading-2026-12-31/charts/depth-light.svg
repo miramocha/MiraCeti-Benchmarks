@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="242" viewBox="0 0 680 242" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="t">Median depth error on 23 splat looks</title>
+<desc id="d">ViT-S: Median 0.29 m; ViT-B: Median 0.25 m; ViT-L: Median 0.23 m.</desc>
+<rect width="680" height="242" rx="8" fill="#fcfcfb"/>
+<text x="20" y="35" font-size="15" font-weight="600" fill="#0b0b0b">Median depth error on 23 splat looks</text>
+<text x="20" y="55" font-size="12" fill="#52514e">MoGe-2 FP16, known FOV, level 9, RTX 4070. Lower is better.</text>
+<line x1="69.0" y1="68" x2="69.0" y2="176" stroke="#e1e0d9"/>
+<text x="69.0" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0 m</text>
+<line x1="199.2" y1="68" x2="199.2" y2="176" stroke="#e1e0d9"/>
+<text x="199.2" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0.1 m</text>
+<line x1="329.5" y1="68" x2="329.5" y2="176" stroke="#e1e0d9"/>
+<text x="329.5" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0.2 m</text>
+<line x1="459.7" y1="68" x2="459.7" y2="176" stroke="#e1e0d9"/>
+<text x="459.7" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0.3 m</text>
+<line x1="590.0" y1="68" x2="590.0" y2="176" stroke="#e1e0d9"/>
+<text x="590.0" y="192" font-size="11" text-anchor="middle" fill="#898781" style="font-variant-numeric: tabular-nums">0.4 m</text>
+<line x1="69.0" y1="68" x2="69.0" y2="176" stroke="#c3c2b7"/>
+<text x="59.0" y="90.0" font-size="12" text-anchor="end" fill="#0b0b0b">ViT-S</text>
+<path d="M69.0,76.0 H442.7 Q446.7,76.0 446.7,80.0 V92.0 Q446.7,96.0 442.7,96.0 H69.0 Z" fill="#2a78d6"/>
+<text x="452.7" y="90.0" font-size="12" fill="#52514e">0.29 m</text>
+<text x="59.0" y="126.0" font-size="12" text-anchor="end" fill="#0b0b0b">ViT-B</text>
+<path d="M69.0,112.0 H390.6 Q394.6,112.0 394.6,116.0 V128.0 Q394.6,132.0 390.6,132.0 H69.0 Z" fill="#2a78d6"/>
+<text x="400.6" y="126.0" font-size="12" fill="#52514e">0.25 m</text>
+<text x="59.0" y="162.0" font-size="12" text-anchor="end" fill="#0b0b0b">ViT-L</text>
+<path d="M69.0,148.0 H364.6 Q368.6,148.0 368.6,152.0 V164.0 Q368.6,168.0 364.6,168.0 H69.0 Z" fill="#2a78d6"/>
+<text x="374.6" y="162.0" font-size="12" fill="#52514e">0.23 m</text>
+<text x="20" y="214" font-size="11" fill="#898781">No interval.</text>
+</svg>

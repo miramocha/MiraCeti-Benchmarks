@@ -369,6 +369,28 @@ CHARTS = [
         note=WILSON,
     ),
     Chart(
+        "scene-reading-2026-12-31/charts/depth",
+        "Median depth error on 23 splat looks",
+        "MoGe-2 FP16, known FOV, level 9, RTX 4070. Lower is better.",
+        ["ViT-S", "ViT-B", "ViT-L"],
+        [Series("Median", [Value(amount=0.29, label="0.29 m"), Value(amount=0.25, label="0.25 m"), Value(amount=0.23, label="0.23 m")])],
+        xmax=0.40,
+        ticks=[0, 0.10, 0.20, 0.30, 0.40],
+        unit=" m",
+        note="No interval.",
+    ),
+    Chart(
+        "scene-reading-2026-12-31/charts/occupancy",
+        "Fused occupancy IoU by place",
+        "Cells a splat ray hit, against the 10 cm walk map. Higher is better.",
+        ["Apartment", "Bedroom", "Cafe", "Restaurant"],
+        [
+            Series("Splat rays", [Value(amount=76, label="76%"), Value(amount=61, label="61%"), Value(amount=54, label="54%"), Value(amount=56, label="56%")]),
+            Series("ViT-S", [Value(amount=46, label="46%"), Value(amount=19, label="19%"), Value(amount=42, label="42%"), Value(amount=36, label="36%")]),
+        ],
+        note="No interval.",
+    ),
+    Chart(
         "llm-server-speed-2026-12-07/charts/prefill",
         "Long-prompt first-token rate",
         "Prompt tokens divided by time to first token. Median of 5 runs, 2026-12-07. Higher is faster.",
