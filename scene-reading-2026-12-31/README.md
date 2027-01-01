@@ -47,7 +47,7 @@ Indoor latency includes plane fitting. Peak VRAM is the process peak on the card
 
 The occupancy run scores splat rays from ground-truth depth, then MoGe-2 ViT-S and ViT-L at level 9, FP16, with the recorded eye FOV. One look is scored alone. Then every look from one place is fused with OR.
 
-Localhost HTTP timed GeoCalib and MoGe-2 ViT-S FP16 level 9 with known FOV, JPEG body, n=3, model call only, on 3 Lake Brienz frames (`lake_brienz-railing-current-1/2/3`). Extra time is the median of per-frame HTTP minus in-process times.
+Localhost HTTP timed CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9, known FOV. Warm p50 and p95, n=23. Plane fit uses the spike RANSAC settings.
 
 ## Results
 
@@ -184,14 +184,16 @@ MoGe-2 FP16 level 9 estimated FOV, mean error: ViT-S 8.3°, ViT-B 8.8°, ViT-L 1
 
 ### HTTP
 
-n=3, model call only (no plane fit), on 3 Lake Brienz frames (`lake_brienz-railing-current-1/2/3`), not the indoor looks.
+CetiModel `POST /v1/geometry` on the 23 indoor looks, MoGe-2 ViT-S FP16 level 9, known FOV. Warm p50 and p95, n=23. First cold load was 16.1 s, with 13.3 s of that in model load.
 
-| Model | Local p50 (s) | HTTP p50 (s) | Extra p50 (s) | Extra p95 (s) |
-| --- | --- | --- | --- | --- |
-| GeoCalib | 0.226 | 0.235 | 0.021 | 0.040 |
-| MoGe-2 ViT-S FP16 level 9, known FOV | 0.083 | 0.091 | 0.011 | 0.012 |
+| Path | Plane fit | p50 (s) | p95 (s) |
+| --- | --- | --- | --- |
+| In-process | no | 0.745 | 0.953 |
+| In-process | yes | 2.891 | 4.213 |
+| Localhost | no | 0.778 | 1.026 |
+| Localhost | yes | 3.339 | 5.537 |
 
-These rows are [`scores/http.json`](scores/http.json). Re-time the indoor looks with plane fit before this hop sets a budget.
+Without plane fit, localhost stays inside a 1 s look budget at p50. With the spike plane fit, both paths go over 1 s. The earlier n=3 Lake Brienz rows remain in [`scores/http.json`](scores/http.json).
 
 ### Mesh test and layout renders
 
@@ -221,7 +223,7 @@ Layout renders are flat-shaded meshes, not CetiSpace looks. GeoCalib FOV on them
 - 23 looks from four splat places. Means hide place spread.
 - Depth columns that say mean of per-look median are means of the 23 per-look medians.
 - Occupancy IoU uses observed cells, not the full walk map.
-- HTTP timing is n=3 on Lake Brienz frames, model call only, with no plane fit.
+- HTTP timing is CetiModel `/v1/geometry` on the 23 indoor looks. The earlier n=3 Lake Brienz rows stay in `scores/http.json`.
 - Framework CPU latency is not backed by a file in `scores/`. The CPU score file was overwritten.
 - ROCm per-look rows are not in `scores/`, so the median across looks is reported for the 4070 only.
 - The ROCm summary has no wall n.
