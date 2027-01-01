@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "machine": "Framework Desktop, AMD Radeon 8060S, Ubuntu, ROCm",
+  "issue": "MiraCeti#308",
+  "endpoint": "POST /v1/geometry",
+  "model": "moge-2-vits",
+  "resolution_level": 9,
+  "device": "rocm",
+  "torch": "2.14.1+rocm7.2",
+  "hip": "7.2.53211",
+  "fov": "known",
+  "looks": 23,
+  "frames": "scene-reading-2026-12-31/photos/indoor",
+  "script": "apps/cetimodel/scripts/geometry_latency.py",
+  "plane_fit": {
+    "max_planes": 6,
+    "ransac_iters": 200,
+    "inlier_m": 0.03,
+    "min_points": 50,
+    "seed": 0
+  },
+  "cold_load_ms": 3704.8,
+  "cold_model_load_ms": 2043.5,
+  "warm": [
+    {
+      "path": "in-process",
+      "plane_fit": false,
+      "n": 23,
+      "p50_ms": 224.8,
+      "p95_ms": 242.2
+    },
+    {
+      "path": "in-process",
+      "plane_fit": true,
+      "n": 23,
+      "p50_ms": 395.1,
+      "p95_ms": 581.0
+    },
+    {
+      "path": "localhost",
+      "plane_fit": false,
+      "n": 23,
+      "p50_ms": 403.4,
+      "p95_ms": 439.8
+    },
+    {
+      "path": "localhost",
+      "plane_fit": true,
+      "n": 23,
+      "p50_ms": 613.6,
+      "p95_ms": 960.2
+    }
+  ],
+  "peak_vram_allocated_mib": 278,
+  "peak_vram_reserved_mib": 1234
+}
